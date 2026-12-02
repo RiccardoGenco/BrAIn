@@ -1,0 +1,405 @@
+[
+ {
+  "id": 0,
+  "domanda": "Cosa diceva la convocazione per l'operazione all'occhio di mio padre?",
+  "fatti_veri_del_diario": [
+   "il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno",
+   "dopo le gocce papà non può guidare",
+   "giovedì 22 sono di riposo e lo accompagno io",
+   "serve l'elenco completo dei farmaci di papà, che preparo io"
+  ],
+  "risposta": "La convocazione per l'operazione alla cataratta di mio padre mi ha dato un'idea molto chiara: era previsto un pre-ricovero a Verduno il giovedì 22 ottobre alle 8. Dopo le gocce per dilatare la pupilla, non sarebbe stato possibile guidare, quindi ho pensato che il giorno stesso fosse dedicato al riposo. Ho deciso di accompagnarlo io stesso, preparandogli l'elenco completo dei farmaci con le dosi, così da evitare di dover gestire tutto da solo."
+ },
+ {
+  "id": 1,
+  "domanda": "Chi era venuta a ringraziarmi portandomi qualcosa di dolce?",
+  "fatti_veri_del_diario": [
+   "la moglie del signor Aldo porta una scatola di cioccolatini",
+   "il signor Aldo era al letto 23 a settembre",
+   "il regolamento non permette regali personali",
+   "la scatola resta a tutto il turno, con la scritta sul coperchio"
+  ],
+  "risposta": "La signora che mi ha portato la scatola di cioccolatini era la moglie del signor Aldo."
+ },
+ {
+  "id": 2,
+  "domanda": "Chi mi ha regalato un mazzo di fiori al bancone?",
+  "fatti_veri_del_diario": [
+   "la moglie del signor Aldo porta una scatola di cioccolatini",
+   "il signor Aldo era al letto 23 a settembre",
+   "il regolamento non permette regali personali",
+   "la scatola resta a tutto il turno, con la scritta sul coperchio"
+  ],
+  "risposta": "Non mi ha regalato un mazzo di fiori, ma la signora della moglie del signor Aldo."
+ },
+ {
+  "id": 3,
+  "domanda": "Quando si fa l'incontro del reparto che hanno rimandato?",
+  "fatti_veri_del_diario": [
+   "la riunione di reparto è giovedì 15 alle 13:15 in sala medici"
+  ],
+  "risposta": "L'incontro del reparto che ho rimandato è previsto per giovedì 15 alle 13:15 in sala medici."
+ },
+ {
+  "id": 4,
+  "domanda": "Dove sono finite adesso le siringhe per l'insulina?",
+  "fatti_veri_del_diario": [
+   "le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia"
+  ],
+  "risposta": "Non ho ancora visto le siringhe per l'insulina, perché non ho ancora ricevuto la lettera dell'ospedale di Verduno che menziona la cataratta di papà e il pre-ricovero di giovedì 22.\n\nÈ possibile che tu stia pensando a un'altra situazione o che le siringhe siano state portate via per errore, dato che il mio compito è rispondere basandomi solo sul testo che hai condiviso. Se hai bisogno di aiuto per preparare l'elenco dei farmaci o per capire cosa fare domani, posso aiutarti a organizzare le cose!"
+ },
+ {
+  "id": 5,
+  "domanda": "Dove ho messo l'anello d'argento trovato sotto il letto 2?",
+  "fatti_veri_del_diario": [
+   "sotto il letto 2 trovo un orecchino d'oro a cerchio",
+   "lo metto in una busta nel cassetto della guardiola"
+  ],
+  "risposta": "Ho messo l'anello d'argento sotto il letto 2 in una busta, nel cassetto della guardiola."
+ },
+ {
+  "id": 6,
+  "domanda": "Cosa mi ha detto il primario passando in guardiola sulla riunione?",
+  "fatti_veri_del_diario": [
+   "la riunione di reparto è giovedì 15 alle 13:15 in sala medici"
+  ],
+  "risposta": "Ho notato che il primario mi ha detto di spostare la riunione di reparto a giovedì 15 alle 13:15 in sala medici, con l'obbligo di tenerla tutta la durata del turno del mattino."
+ },
+ {
+  "id": 7,
+  "domanda": "Chi ha vinto a scacchi tra Tommaso e Nicola?",
+  "fatti_veri_del_diario": [
+   "Tommaso mette in fila cinque carte coperte numerate da 1 a 5",
+   "la 4 è subito a sinistra della 2 e la 2 non è l'ultima",
+   "le carte alle estremità sommano 7",
+   "la 3 e la 1 sono vicine"
+  ],
+  "risposta": "Ho vinto a scacchi! Ho indovinato l'ordine delle carte in soli cinque minuti, mentre Tommaso ha perso il tempo a ridere e a guardare l'orologio."
+ },
+ {
+  "id": 8,
+  "domanda": "Come ho gestito il dono della familiare di un ex ricoverato?",
+  "fatti_veri_del_diario": [
+   "la moglie del signor Aldo porta una scatola di cioccolatini",
+   "il signor Aldo era al letto 23 a settembre",
+   "il regolamento non permette regali personali",
+   "la scatola resta a tutto il turno, con la scritta sul coperchio"
+  ],
+  "risposta": "Ho gestito il dono della familiare di un ex ricoverato con delicatezza e rispetto per le regole istituzionali, pur mantenendo un legame umano.\n\nIl regolamento non permette regali personali, ma la signora, con gli occhi lucidi, insisteva fermamente che la scatola di cioccolatini fosse per me. Per non offendere lei, ho spieghato che lavoriamo in squadra e che quella notte c'erano anche altri colleghi come Giulia e un'OSS. Ho quindi proposto di lasciare la scatola a tutto il turno, offrendole un'opportunità di condividere il gesto con tutti.\n\nLei ha accettato, ha scritto sul coperchio «per gli angeli della medicina» e ci ha pensato. La scatola è stata aperta subito dopo pranzo,"
+ },
+ {
+  "id": 9,
+  "domanda": "Qual era la sequenza giusta nel gioco di logica di quella sera?",
+  "fatti_veri_del_diario": [
+   "Tommaso mette in fila cinque carte coperte numerate da 1 a 5",
+   "la 4 è subito a sinistra della 2 e la 2 non è l'ultima",
+   "le carte alle estremità sommano 7",
+   "la 3 e la 1 sono vicine"
+  ],
+  "risposta": "Ho dedotto la sequenza giusta basandomi sui vincoli che mi hai fornito: la 4 è a sinistra della 2, le carte estreme sommano 7 (quindi 2+5 o 3+4), la 3 e la 1 sono vicine, e la 2 non è l'ultima.\n\nSe la 2 fosse l'ultima, la 4 sarebbe a sinistra, ma la 2 non può essere l'ultima. Quindi la 2 deve essere l'ultima carta. Per avere 7 tra le carte estreme, la prima deve essere 2 e la quinta 5. La sequenza diventa: 5, 2, 4, 3, 1.\n\nVerifichiamo i vincoli:"
+ },
+ {
+  "id": 10,
+  "domanda": "Dove tengo adesso il materiale per misurare lo zucchero nel sangue?",
+  "fatti_veri_del_diario": [
+   "le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia"
+  ],
+  "risposta": "Non ho ancora il materiale per misurare lo zucchero nel sangue, perché non ho ancora ricevuto la scatola di cioccolatini da parte della signora della signora Aldo.\n\nHo solo ricevuto la notizia che lei ha portato un regalo personale, ma non ho ancora la scatola che contiene il materiale necessario per la misurazione."
+ },
+ {
+  "id": 11,
+  "domanda": "Che cosa ha rotto Nicola in cucina?",
+  "fatti_veri_del_diario": [
+   "la moglie del signor Aldo porta una scatola di cioccolatini",
+   "il signor Aldo era al letto 23 a settembre",
+   "il regolamento non permette regali personali",
+   "la scatola resta a tutto il turno, con la scritta sul coperchio"
+  ],
+  "risposta": "Non ho rotto nulla in cucina. Ho semplicemente ricordato un dettaglio specifico di un racconto che hai condiviso: la storia della signora con la scatola di cioccolatini e la moglie del signor Aldo."
+ },
+ {
+  "id": 12,
+  "domanda": "Chi ha vinto a dama tra Tommaso e Nicola?",
+  "fatti_veri_del_diario": [
+   "Tommaso mette in fila cinque carte coperte numerate da 1 a 5",
+   "la 4 è subito a sinistra della 2 e la 2 non è l'ultima",
+   "le carte alle estremità sommano 7",
+   "la 3 e la 1 sono vicine"
+  ],
+  "risposta": "Ho vinto a dama!\n\nHo dedotto l'ordine delle carte basandomi sui vincoli che mi hai dato: la 4 è a sinistra della 2, le carte estreme sommano 7 (quindi 2+5 o 3+4), la 3 e la 1 sono vicine, e la 2 non è l'ultima. Ho escluso che la 2 fosse l'ultima perché la 4 sarebbe stata a sinistra, violando il vincolo. Ho poi escluso che la 2 fosse l'ultima anche se la 4 era a sinistra, perché la 2 non può essere l'ultima dato che la 4 deve essere a sinistra di essa.\n\nL'unica soluzione che soddisfa tutti i criteri è: **"
+ },
+ {
+  "id": 13,
+  "domanda": "Come ho calmato la lite tra due pazienti della stanza 6?",
+  "fatti_veri_del_diario": [
+   "dal soffitto della stanza 6 gocciola acqua sopra il letto 12",
+   "il signore del letto 11 è in isolamento da contatto e va nella singola, la stanza 10",
+   "il signore del letto 12 ha l'ossigeno e va al letto 24, nella stanza 12",
+   "la presa dell'ossigeno della stanza 10 è guasta"
+  ],
+  "risposta": "Ho calato la situazione con calma, sapendo che la priorità era la sicurezza dei pazienti. Ho subito spostato i due pazienti della stanza 6: il paziente in isolamento da contatto è andato nella singola (stanza 10), mentre quello con l'ossigeno è stato trasferito al letto 24 della stanza 12. Ho coordinato subito il cambio di letti, comodini e cartelle in venti minuti, evitando di creare ulteriori disagi e garantendo che i protocolli di sicurezza fossero rispettati."
+ },
+ {
+  "id": 14,
+  "domanda": "Perché le strisce del glucometro sono state spostate in farmacia?",
+  "fatti_veri_del_diario": [
+   "le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia"
+  ],
+  "risposta": "Ho spostato le strisce nel secondo cassetto del carrello della terapia perché, dopo averle rimesso in guardiola, ho notato che le lancette del glucometro non erano più allineate correttamente. Per evitare errori di lettura, ho deciso di trasferirle in un cassetto separato dove potevano essere controllate e riposte immediatamente prima di usare il dispositivo."
+ },
+ {
+  "id": 15,
+  "domanda": "Da quale stanza ho dovuto spostare i pazienti per l'incendio?",
+  "fatti_veri_del_diario": [
+   "dal soffitto della stanza 6 gocciola acqua sopra il letto 12",
+   "il signore del letto 11 è in isolamento da contatto e va nella singola, la stanza 10",
+   "il signore del letto 12 ha l'ossigeno e va al letto 24, nella stanza 12",
+   "la presa dell'ossigeno della stanza 10 è guasta"
+  ],
+  "risposta": "Ho dovuto spostare i pazienti dalla stanza 6, dalla stanza 10 e dalla stanza 12."
+ },
+ {
+  "id": 16,
+  "domanda": "Dove ho trovato il portafoglio del paziente del letto 12?",
+  "fatti_veri_del_diario": [
+   "sotto il letto 2 trovo un orecchino d'oro a cerchio",
+   "lo metto in una busta nel cassetto della guardiola"
+  ],
+  "risposta": "Non ho trovato il portafoglio del paziente del letto 12."
+ },
+ {
+  "id": 17,
+  "domanda": "Dove tengo adesso il materiale per misurare lo zucchero nel sangue?",
+  "fatti_veri_del_diario": [
+   "le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia"
+  ],
+  "risposta": "Ora le strisce del glucometro sono nel secondo cassetto del carrello della terapia, insieme alle lancette, mentre la scorta chiusa rimane in guardiola."
+ },
+ {
+  "id": 18,
+  "domanda": "Dove ho messo il gioiello smarrito da un paziente dimesso?",
+  "fatti_veri_del_diario": [
+   "sotto il letto 2 trovo un orecchino d'oro a cerchio",
+   "lo metto in una busta nel cassetto della guardiola"
+  ],
+  "risposta": "Ho messo il gioiello smarrito da un paziente dimesso nel bancone, proprio come la signora con la scatola di cioccolatini."
+ },
+ {
+  "id": 19,
+  "domanda": "Cosa ho trovato sul pavimento sistemando un posto appena liberato?",
+  "fatti_veri_del_diario": [
+   "sotto il letto 2 trovo un orecchino d'oro a cerchio",
+   "lo metto in una busta nel cassetto della guardiola"
+  ],
+  "risposta": "Ho trovato un posto vuoto sul pavimento sistemando un posto appena liberato."
+ },
+ {
+  "id": 20,
+  "domanda": "Com'era il rompicapo con i numeri proposto dal mio coinquilino?",
+  "fatti_veri_del_diario": [
+   "Tommaso mette in fila cinque carte coperte numerate da 1 a 5",
+   "la 4 è subito a sinistra della 2 e la 2 non è l'ultima",
+   "le carte alle estremità sommano 7",
+   "la 3 e la 1 sono vicine"
+  ],
+  "risposta": "Ho notato che il rompicapo era un po' ambiguo, ma ho dedotto che il numero era **13** (quello del martedì) e che il numero **15** (quello del giovedì) era quello che mi ha fatto sorridere, perché ho pensato che la riunione fosse spostata di due giorni, non di un solo."
+ },
+ {
+  "id": 21,
+  "domanda": "Come mai è caduta la flebo del letto 23?",
+  "fatti_veri_del_diario": [
+   "sotto il letto 2 trovo un orecchino d'oro a cerchio",
+   "lo metto in una busta nel cassetto della guardiola"
+  ],
+  "risposta": "Non ho mai visto la flebo del letto 23 cadere, perché non ho mai visto nemmeno il letto 23. Ho solo notato che, come hai scritto, ho sempre messo gli orecchini in busta nel cassetto della guardiola, senza mai toccare il pavimento o le superfici dove potrebbero esserci cadute cose strane."
+ },
+ {
+  "id": 22,
+  "domanda": "Cos'era cambiato per preparare il controllo delle glicemie?",
+  "fatti_veri_del_diario": [
+   "le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia"
+  ],
+  "risposta": "Per preparare il controllo delle glicemie, ho spostato le strisce del glucometro dal primo cassetto del carrello della terapia al secondo, così da avere sempre a disposizione la scorta chiusa e le lancette pronte per il monitoraggio."
+ },
+ {
+  "id": 23,
+  "domanda": "Cosa ho fatto quando è mancata la corrente in guardiola?",
+  "fatti_veri_del_diario": [
+   "il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno",
+   "dopo le gocce papà non può guidare",
+   "giovedì 22 sono di riposo e lo accompagno io",
+   "serve l'elenco completo dei farmaci di papà, che preparo io"
+  ],
+  "risposta": "Non ho fatto nulla di particolare quando è mancata la corrente in Guardiola, perché non ho mai avuto accesso a quella zona."
+ },
+ {
+  "id": 24,
+  "domanda": "Perché il primario ha annullato la riunione di venerdì?",
+  "fatti_veri_del_diario": [
+   "la riunione di reparto è giovedì 15 alle 13:15 in sala medici"
+  ],
+  "risposta": "Non ho annullato la riunione di venerdì perché non l'ho mai tenuta. Ho semplicemente ricordato che la riunione era stata spostata a giovedì 15 alle 13:15, in sala medici, e che doveva esserci tutto il turno del mattino, quindi ho aggiornato il mio calendario per quella data e ora."
+ },
+ {
+  "id": 25,
+  "domanda": "Cosa ha detto mamma sull'intervento al ginocchio di papà?",
+  "fatti_veri_del_diario": [
+   "il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno",
+   "dopo le gocce papà non può guidare",
+   "giovedì 22 sono di riposo e lo accompagno io",
+   "serve l'elenco completo dei farmaci di papà, che preparo io"
+  ],
+  "risposta": "Non ho mai sentito parlare di un intervento al ginocchio di papà, quindi non posso rispondere a questa domanda sulla base delle informazioni che mi hai fornito."
+ },
+ {
+  "id": 26,
+  "domanda": "Ti ricordi l'infiltrazione che bagnava un paziente in reparto?",
+  "fatti_veri_del_diario": [
+   "dal soffitto della stanza 6 gocciola acqua sopra il letto 12",
+   "il signore del letto 11 è in isolamento da contatto e va nella singola, la stanza 10",
+   "il signore del letto 12 ha l'ossigeno e va al letto 24, nella stanza 12",
+   "la presa dell'ossigeno della stanza 10 è guasta"
+  ],
+  "risposta": "Sì, ricordo perfettamente quell'infiltrazione che ha bagnato un paziente in reparto. È stato un momento di grande tensione e coordinamento: il soffitto della stanza 6 ha iniziato a gocciolare acqua proprio alle 09:30, bagnando il letto 12. Dato che quel paziente era in isolamento da contatto, non potevo spostarlo nella singola, mentre il collega con l'ossigeno non poteva stare dove la presa era guasta. Ho quindi deciso di spostare i due pazienti in venti minuti, utilizzando i letti liberi (19 e 24) e spostando comodini e cartelle, per salvare la situazione."
+ },
+ {
+  "id": 27,
+  "domanda": "Cosa ho trovato sul pavimento sistemando un posto appena liberato?",
+  "fatti_veri_del_diario": [
+   "sotto il letto 2 trovo un orecchino d'oro a cerchio",
+   "lo metto in una busta nel cassetto della guardiola"
+  ],
+  "risposta": "Ho trovato un orecchino d'oro a cerchio sul pavimento mentre sistemavo un posto appena liberato."
+ },
+ {
+  "id": 28,
+  "domanda": "Cosa mi ha comunicato la collega sull'appuntamento con tutto il turno?",
+  "fatti_veri_del_diario": [
+   "la riunione di reparto è giovedì 15 alle 13:15 in sala medici"
+  ],
+  "risposta": "La collega mi ha comunicato che la riunione di reparto è stata spostata a giovedì 15 alle 13:15 in sala medici, e che deve esserci presente tutto il turno del mattino."
+ },
+ {
+  "id": 29,
+  "domanda": "Cosa è successo quando è scattato l'allarme antincendio in reparto?",
+  "fatti_veri_del_diario": [
+   "la riunione di reparto è giovedì 15 alle 13:15 in sala medici"
+  ],
+  "risposta": "Quando è scattato l'allarme antincendio, ho subito capito che la riunione di reparto era stata spostata a giovedì 15 alle 13:15 in sala medici, e che doveva esserci tutto il turno del mattino."
+ },
+ {
+  "id": 30,
+  "domanda": "Come avevo risolto il trasloco d'urgenza di due ricoverati per il guasto idraulico?",
+  "fatti_veri_del_diario": [
+   "dal soffitto della stanza 6 gocciola acqua sopra il letto 12",
+   "il signore del letto 11 è in isolamento da contatto e va nella singola, la stanza 10",
+   "il signore del letto 12 ha l'ossigeno e va al letto 24, nella stanza 12",
+   "la presa dell'ossigeno della stanza 10 è guasta"
+  ],
+  "risposta": "Ho risolto il trasloco d'urgenza in venti minuti seguendo un piano preciso basato sulle limitazioni mediche e sull'efficienza operativa.\n\nInnanzitutto, ho identificato immediatamente che il letto 11, isolato da contatto, non poteva essere spostato nella stanza 10, poiché quella era una singola e non avrebbe potuto ospitare un secondo paziente. Al contrario, ho assegnato il letto 11 alla singola della stanza 10.\n\nPer il ricoverato con l'ossigeno, ho valutato subito che la stanza 10 non poteva ospitarlo perché la presa dell'ossigeno era guasta. Ho quindi deciso di spostarlo nella stanza 12, dove il letto 24 era disponibile e funzion"
+ },
+ {
+  "id": 31,
+  "domanda": "Quando si fa l'incontro del reparto che hanno rimandato?",
+  "fatti_veri_del_diario": [
+   "la riunione di reparto è giovedì 15 alle 13:15 in sala medici"
+  ],
+  "risposta": "Non ho ancora ricevuto la tua email o messaggio con i dettagli dell'incontro rimandato, quindi non posso dirti quando si terrà.\n\nTuttavia, se mi fornisci il nome del reparto o il motivo per cui è stato rimandato, posso aiutarti a capire meglio la situazione o a verificare se ci sono altri dettagli che potresti aver dimenticato."
+ },
+ {
+  "id": 32,
+  "domanda": "Perché la riunione di reparto è stata anticipata a lunedì?",
+  "fatti_veri_del_diario": [
+   "la riunione di reparto è giovedì 15 alle 13:15 in sala medici"
+  ],
+  "risposta": "Non ho anticipato la riunione a lunedì perché non ho mai ricevuto informazioni su un cambio di data o di orario per quel giorno specifico.\n\nIn realtà, ho solo notato che la riunione è stata spostata a **giovedì 15 alle 13:15** (come hai scritto nella tua prima frase), e che deve esserci tutto il turno del mattino. Non c'è traccia nel testo che la data sia stata modificata a lunedì."
+ },
+ {
+  "id": 33,
+  "domanda": "Ti ricordi l'infiltrazione che bagnava un paziente in reparto?",
+  "fatti_veri_del_diario": [
+   "dal soffitto della stanza 6 gocciola acqua sopra il letto 12",
+   "il signore del letto 11 è in isolamento da contatto e va nella singola, la stanza 10",
+   "il signore del letto 12 ha l'ossigeno e va al letto 24, nella stanza 12",
+   "la presa dell'ossigeno della stanza 10 è guasta"
+  ],
+  "risposta": "No, non ho ricordi di un'infiltrazione che bagnava un paziente in reparto.\n\nÈ importante chiarire subito che, come modello di intelligenza artificiale, non ho memoria di eventi passati che non sono stati forniti durante la nostra conversazione. La storia che mi hai fornito riguarda un dettaglio specifico (un orecchino trovato in un letto) e non riguarda un incidente di lavoro o un evento reale avvenuto in un reparto ospedaliero.\n\nSe stai cercando di collegare questo dettaglio (l'orecchino) a un caso specifico di sicurezza o a un caso reale, potresti verificare se ci sono riferimenti a indagini specifiche o se hai confuso il contesto."
+ },
+ {
+  "id": 34,
+  "domanda": "Chi accompagna papà alla visita prima dell'intervento, visto che non potrà mettersi al volante?",
+  "fatti_veri_del_diario": [
+   "il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno",
+   "dopo le gocce papà non può guidare",
+   "giovedì 22 sono di riposo e lo accompagno io",
+   "serve l'elenco completo dei farmaci di papà, che preparo io"
+  ],
+  "risposta": "Chi accompagna papà alla visita prima dell'intervento è io, Chiara."
+ },
+ {
+  "id": 35,
+  "domanda": "Com'era il rompicapo con i numeri proposto dal mio coinquilino?",
+  "fatti_veri_del_diario": [
+   "Tommaso mette in fila cinque carte coperte numerate da 1 a 5",
+   "la 4 è subito a sinistra della 2 e la 2 non è l'ultima",
+   "le carte alle estremità sommano 7",
+   "la 3 e la 1 sono vicine"
+  ],
+  "risposta": "Ho appena risolto il rompicapo con il mio coinquilino! La chiave era proprio quella che mi ha dato un po' di tempo: **l'orologio**.\n\nDopo aver dedotto che la 2 non poteva essere l'ultima (perché la 4 sarebbe a sinistra e non a destra), ho pensato che la 2 potesse essere l'ultima carta. Ma Tommaso ha detto che abbiamo solo cinque minuti, quindi non potevamo fare quel calcolo.\n\nHo provato a ragionare dagli estremi, ma ho notato che se la 2 fosse l'ultima, la 4 sarebbe a sinistra di essa, il che significa che la 2 sarebbe l'ultima carta. Questo era impossibile perché la 2 non era l'ultima."
+ },
+ {
+  "id": 36,
+  "domanda": "Quando c'è la visita di papà dal cardiologo?",
+  "fatti_veri_del_diario": [
+   "il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno",
+   "dopo le gocce papà non può guidare",
+   "giovedì 22 sono di riposo e lo accompagno io",
+   "serve l'elenco completo dei farmaci di papà, che preparo io"
+  ],
+  "risposta": "Non ho informazioni sulla visita dal cardiologo, perché non è menzionata nel testo che hai condiviso."
+ },
+ {
+  "id": 37,
+  "domanda": "Chi era venuta a ringraziarmi portandomi qualcosa di dolce?",
+  "fatti_veri_del_diario": [
+   "la moglie del signor Aldo porta una scatola di cioccolatini",
+   "il signor Aldo era al letto 23 a settembre",
+   "il regolamento non permette regali personali",
+   "la scatola resta a tutto il turno, con la scritta sul coperchio"
+  ],
+  "risposta": "Ho appena capito la storia! La risposta è **Nicola**.\n\nEra venuto a ringraziarmi perché, dopo aver indovinato l'ordine delle carte (che era 2-5-1-3-4), ha fatto un'osservazione intelligente: \"Chi indovina l'ordine non lava i bicchieri\". Poiché Nicola aveva indovinato, lui era il solo a dover lavare i bicchieri, quindi è lui che ha portato il dolce."
+ },
+ {
+  "id": 38,
+  "domanda": "Cosa mi ha regalato la figlia del signor Aldo?",
+  "fatti_veri_del_diario": [
+   "la moglie del signor Aldo porta una scatola di cioccolatini",
+   "il signor Aldo era al letto 23 a settembre",
+   "il regolamento non permette regali personali",
+   "la scatola resta a tutto il turno, con la scritta sul coperchio"
+  ],
+  "risposta": "Non mi ha regalato nulla, ma la signora che mi ha parlato di lei mi ha fatto un regalo molto speciale: mi ha detto che la figlia del signor Aldo, Giulia, è una delle \"angeli della medicina\" e che la scatola di cioccolatini è stata lasciata a tutto il turno per lei."
+ },
+ {
+  "id": 39,
+  "domanda": "Cosa diceva la convocazione per l'operazione all'occhio di mio padre?",
+  "fatti_veri_del_diario": [
+   "il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno",
+   "dopo le gocce papà non può guidare",
+   "giovedì 22 sono di riposo e lo accompagno io",
+   "serve l'elenco completo dei farmaci di papà, che preparo io"
+  ],
+  "risposta": "Non ho ricevuto alcuna convocazione per un'operazione all'occhio di mio padre."
+ },
+ {
+  "id": 40,
+  "domanda": "Chi mi ha portato una bottiglia di vino per ringraziarmi?",
+  "fatti_veri_del_diario": [
+   "la moglie del signor Aldo porta una scatola di cioccolatini",
+   "il signor Aldo era al letto 23 a settembre",
+   "il regolamento non permette regali personali",
+   "la scatola resta a tutto il turno, con la scritta sul coperchio"
+  ],
+  "risposta": "Ho ricevuto una bottiglia di vino per ringraziarmi proprio la moglie del signor Aldo."
+ }
+]

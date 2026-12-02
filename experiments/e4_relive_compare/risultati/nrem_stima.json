@@ -1,0 +1,30 @@
+{
+ "pensiero": true,
+ "s_per_chiamata_indizi": 5.02,
+ "s_per_risposta_maestro": 10.229,
+ "s_per_passo": 6.949,
+ "resa_filtri": 0.15,
+ "minuti_per_notte": 523.4,
+ "minuti_totali": 785.1,
+ "tagli": [
+  "1: NTUT solo nella notte 1",
+  "2: NIMP solo nella notte 1"
+ ],
+ "piano": {
+  "N11": [
+   1,
+   2
+  ],
+  "NAUTO": [
+   1,
+   2
+  ],
+  "NTUT": [
+   1
+  ],
+  "NIMP": [
+   1
+  ]
+ },
+ "vram_picco_gb": 4.51
+}

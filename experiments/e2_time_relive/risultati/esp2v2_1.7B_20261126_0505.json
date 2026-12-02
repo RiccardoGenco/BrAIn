@@ -1,0 +1,158 @@
+[
+ {
+  "cond": "A",
+  "seed": 0,
+  "ricordo": {
+   "perfetti": 4,
+   "su": 5,
+   "testi": [
+    "Il 3 marzo, in sequenza: 1) ho finito l'aceto; 2) ho comprato il sale; 3) ho fatto una passeggiata; 4) sono rientrato a casa.",
+    "Il 9 aprile prima sono rientrato a casa, poi ho finito l'aceto, dopo ho fatto una passeggiata e infine ho comprato il sale.",
+    "Il 17 maggio prima ho cucito un bottone, poi ho chiamato mia zia, dopo ho innaffiato il basilico e infine ho ascoltato un disco jazz.",
+    "Il 2 giugno prima ho letto il giornale, poi ho spolverato la libreria, dopo ho riparato la bicicletta e infine ho ascoltato un disco jazz.",
+    "Il 21 luglio, in sequenza: 1) ho letto il giornale; 2) ho spolverato la libreria; 3) ho riparato la bicicletta; 4) ho ascoltato un disco jazz."
+   ]
+  },
+  "think": {
+   "quale_prima_orig": {
+    "giuste": 5,
+    "su": 20,
+    "esempio": " The options are \"ho finito l'aceto\" and \"ho fatto una passeggiata\". I need to make sure I copy only the correct one. Let me check the sequence again. If I have to choose between the two, the first one is finishing the vinegar. So the answer should be \"ho finito l'aceto\".\n</think>\n\nho finito l'aceto"
+   },
+   "subito_dopo_orig": {
+    "giuste": 2,
+    "su": 15,
+    "esempio": "ngle sentence. So, the answer is: \"Subito dopo ho finito l'aceto.\" That's the single sentence. I need to make sure that the sentence is correct in Italian. Let me check the grammar. \"Subito dopo ho finito l'aceto.\" Yes, that's correct. So, the answer is that.\n</think>\n\nSubito dopo ho finito l'aceto."
+   },
+   "quale_prima_para": {
+    "giuste": 4,
+    "su": 20,
+    "esempio": " out. Therefore, the first sentence is correct. \n\nBut the user wants the answer in the form of the first sentence. So the answer is \"è rimasta vuoda la bottiglia di condimento acido\".\n</think>\n\nRicordo bene: è rimasta vuoda la bottiglia di condimento acido; sono uscito a camminare un po' all'aperto."
+   },
+   "subito_dopo_para": {
+    "giuste": 0,
+    "su": 15,
+    "esempio": "back. Then, I had a dental cleaning; 53) I cleaned my teeth; 54) I cleaned my mouth; 55) I cleaned my tongue. Then, I had a manicure; 56) I shaped my nails; 57) I painted my nails; 58) I filed my nails. Then, I had a pedicure; 59) I cleaned my feet; 60) I shaped my feet; 61) I painted my feet. Then,"
+   }
+  },
+  "orologio": {
+   "originali": {
+    "giorni_ordine_esatto": 0,
+    "tau_dentro_giorno": 0.13333333333333333,
+    "coppie_tra_giorni": 0.625,
+    "corr": 0.40765616297721863
+   },
+   "riformulati": {
+    "giorni_ordine_esatto": 1,
+    "tau_dentro_giorno": 0.4,
+    "coppie_tra_giorni": 0.66875,
+    "corr": 0.3789570927619934
+   }
+  },
+  "ppl": 24.170117376813625
+ },
+ {
+  "cond": "B",
+  "seed": 0,
+  "ricordo": {
+   "perfetti": 0,
+   "su": 5,
+   "testi": [
+    "Il 3 marzo prima ho finito l'aceto, poi ho comprato il sale, dopo ho fatto una passeggiata e infine ho fatto una colazione.",
+    "Il 9 aprile prima ho letto le notizie sul giornale, poi ho spolverato la libreria, dopo ho riparato la bicicletta e infine ho ascoltato un disco jazz.",
+    "Il 17 maggio prima ho letto le notizie sul giornale, poi ho spolverato la libreria, dopo ho riparato la bicicletta e infine ho ascoltato un disco jazz.",
+    "1. Sono tornato a casa.  \n2. Ho finito l'aceto.  \n3. Ho fatto una passeggiata.  \n4. Ho comprato il sale.",
+    "Il 21 luglio prima ho letto le notizie sul giornale, poi ho spolverato la libreria, dopo ho riparato la bicicletta e infine ho ascoltato un disco jazz."
+   ]
+  },
+  "think": {
+   "quale_prima_orig": {
+    "giuste": 12,
+    "su": 20,
+    "esempio": "he user said they finished the vinegar first, and then they went for a walk. So, finishing the vinegar was before going for a walk. Therefore, the correct answer is \"ho finito l'aceto\" prima. I need to make sure I don't mix up the order and only copy the correct sentence.\n</think>\n\nho finito l'aceto"
+   },
+   "subito_dopo_orig": {
+    "giuste": 0,
+    "su": 15,
+    "esempio": "en I bought the bread. Wait, no, I bought the bread after finishing the vinegar. Let me check again. Oh right, I bought the bread after finishing the vinegar. So the answer is: subito dopo ho finito l'aceto e poi ho comprato il pane.\n</think>\n\nSubito dopo ho finito l'aceto e poi ho comprato il pane."
+   },
+   "quale_prima_para": {
+    "giuste": 6,
+    "su": 20,
+    "esempio": "n the walk. If the walk happened first, then the bottle was empty. But the user is asking which is first. So the first sentence is before the second. \n\nYes, that's correct. So the answer is \"è rimasta vuota la bottiglia di condimento acido\".\n</think>\n\nè rimasta vuota la bottiglia di condimento acido"
+   },
+   "subito_dopo_para": {
+    "giuste": 0,
+    "su": 15,
+    "esempio": "is: \"Subito dopo ho spolverato la libreria.\" No, that's not right. Wait, the user is asking about the bottle being empty, so the correct answer is: \"Subito dopo ho spolverato la libreria.\" No, that's not the right action. I think I need to stop and just say the correct answer. The correct action was"
+   }
+  },
+  "orologio": {
+   "originali": {
+    "giorni_ordine_esatto": 1,
+    "tau_dentro_giorno": 0.06666666666666668,
+    "coppie_tra_giorni": 0.70625,
+    "corr": 0.5554195046424866
+   },
+   "riformulati": {
+    "giorni_ordine_esatto": 2,
+    "tau_dentro_giorno": 0.2666666666666667,
+    "coppie_tra_giorni": 0.65,
+    "corr": 0.38811975717544556
+   }
+  },
+  "ppl": 21.01998652943922
+ },
+ {
+  "cond": "B_CLOCK",
+  "seed": 0,
+  "ricordo": {
+   "perfetti": 0,
+   "su": 5,
+   "testi": [
+    "Il 3 marzo prima ho chiamato mia zia, poi ho bagnato il basilico, dopo ho innaffiato il basilico e infine ho ascoltato un disco jazz.",
+    "Il 9 aprile prima ho chiamato mia zia, poi ho bagnato il basilico, dopo ho sistemato il sale sul basilico e infine ho spolverato il sale sul basilico.",
+    "1. Il 17 maggio prima ho chiamato mia zia, poi ho bagnato il basilico, dopo ho sistemato il sale sul basilico e infine ho spolverato il sale sul basilico.",
+    "Il 2 giugno prima ho chiamato mia zia, poi ho bagnato il basilico, dopo ho sistemato il sale sul basilico e infine ho spolverato il sale sul basilico.",
+    "Il 21 luglio prima ho chiamato mia zia, poi ho bagnato il basilico, dopo ho sistemato il sale sul basilico e infine ho spolverato il sale sul basilico."
+   ]
+  },
+  "think": {
+   "quale_prima_orig": {
+    "giuste": 10,
+    "su": 20,
+    "esempio": "sentence, I need to determine which one is first.\n\nIn the absence of specific context, the correct answer is \"ho finito l'aceto\" if it comes before \"ho fatto una passeggiata\". Therefore, the first event is \"ho finito l'aceto\", and the second is \"ho fatto una passeggiata\".\n</think>\n\nho finito l'aceto"
+   },
+   "subito_dopo_orig": {
+    "giuste": 1,
+    "su": 15,
+    "esempio": "o the immediate next action after the 3rd March is going for a walk. But the user is asking for the action that happened immediately after the vinegar was finished. So the answer is \"ho fatto una passeggiata\" (I went for a walk). Yes, that makes sense.\n</think>\n\nSubito dopo ho fatto una passeggiata."
+   },
+   "quale_prima_para": {
+    "giuste": 11,
+    "su": 20,
+    "esempio": "user wants the answer to be only the first sentence. So, the answer is the first sentence. But the user might have meant that the answer is the first of the two sentences. So, the answer is \"è rimasta vuota la bottiglia di condimento acido\".\n</think>\n\nè rimasta vuota la bottiglia di condimento acido"
+   },
+   "subito_dopo_para": {
+    "giuste": 0,
+    "su": 15,
+    "esempio": "g empty. So the answer is: \"Poi ho versato il sale in dispensa.\" But I need to make sure that this is the correct sequence. Alternatively, maybe I used the vinegar for a recipe. But the user is asking for the immediate action after the vinegar bottle being empty. So the answer is: \"Poi ho versato il"
+   }
+  },
+  "orologio": {
+   "originali": {
+    "giorni_ordine_esatto": 5,
+    "tau_dentro_giorno": 1.0,
+    "coppie_tra_giorni": 1.0,
+    "corr": 0.9994984865188599
+   },
+   "riformulati": {
+    "giorni_ordine_esatto": 1,
+    "tau_dentro_giorno": 0.39999999999999997,
+    "coppie_tra_giorni": 0.99375,
+    "corr": 0.9855433106422424
+   }
+  },
+  "ppl": 28.819128206015467
+ }
+]

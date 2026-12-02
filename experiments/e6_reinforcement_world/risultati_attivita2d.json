@@ -1,0 +1,294 @@
+{
+ "strato_2B": 12,
+ "oracolo": {
+  "cat_A": {
+   "un essere a quattro zampe": 1.0,
+   "un esemplare selvatico": 1.0,
+   "una piccola rivendita": 1.0,
+   "un punto vendita": 1.0,
+   "un individuo": 1.0,
+   "un passante": 0.111,
+   "un passaggio fra le case": 0.167,
+   "un vicolo": 1.0
+  },
+  "cat_A_media": 0.785,
+  "cat_B": {
+   "un quadrupede": 1.0,
+   "un essere peloso": 1.0,
+   "uno stand di merci": 1.0,
+   "un'edicola": 1.0,
+   "un signore": 1.0,
+   "uno sconosciuto": 1.0,
+   "una mulattiera": 1.0,
+   "un camminamento": 1.0
+  },
+  "cat_B_media": 1.0,
+  "col_A": {
+   "color vermiglio": 1.0,
+   "color corallo": 1.0,
+   "color salvia": 0.229,
+   "color oliva": 0.354,
+   "color indaco": 0.583,
+   "color cobalto": 0.5
+  },
+  "col_A_media": 0.611,
+  "col_B": {
+   "color rubino": 1.0,
+   "color carminio": 1.0,
+   "color menta": 0.833,
+   "color muschio": 0.208,
+   "color zaffiro": 0.0,
+   "color oltremare": 0.292
+  },
+  "col_B_media": 0.556
+ },
+ "2B": {
+  "convalida": {
+   "('media', 'ridge', 0, 0.0)": 0.785,
+   "('media', 'rete', 16, 0.001)": 0.752,
+   "('media', 'rete', 16, 0.1)": 0.755,
+   "('media', 'rete', 64, 0.001)": 0.739,
+   "('media', 'rete', 64, 0.1)": 0.745,
+   "('attn', 'lineare', 0, 0.001)": 0.72,
+   "('attn', 'lineare', 0, 0.1)": 0.726,
+   "('attn', 'rete', 16, 0.001)": 0.734,
+   "('attn', 'rete', 16, 0.1)": 0.742,
+   "('attn', 'rete', 64, 0.001)": 0.729,
+   "('attn', 'rete', 64, 0.1)": 0.735
+  },
+  "scelta": [
+   "media",
+   "ridge",
+   0,
+   0.0
+  ],
+  "riferimento": {
+   "N160_giorno": {
+    "primaria": 0.877,
+    "dentro": 0.753,
+    "paure": 0.344,
+    "per_seme": [
+     0.843,
+     0.928,
+     0.818,
+     0.931,
+     0.918,
+     0.869,
+     0.866,
+     0.845
+    ],
+    "semi_sopra_065": 8
+   },
+   "N160_A": {
+    "primaria": 0.707,
+    "dentro": 0.592,
+    "paure": 0.357,
+    "per_seme": [
+     0.587,
+     0.792,
+     0.626,
+     0.664,
+     0.774,
+     0.786,
+     0.731,
+     0.696
+    ],
+    "semi_sopra_065": 6
+   },
+   "N160_B": {
+    "primaria": 0.723,
+    "dentro": 0.611,
+    "paure": 0.405,
+    "per_seme": [
+     0.618,
+     0.781,
+     0.684,
+     0.798,
+     0.763,
+     0.789,
+     0.759,
+     0.596
+    ],
+    "semi_sopra_065": 6,
+    "bootstrap_5_95": [
+     0.678,
+     0.778
+    ]
+   },
+   "N800_giorno": {
+    "primaria": 0.933,
+    "dentro": 0.842,
+    "paure": 0.363,
+    "per_seme": [
+     0.92,
+     0.972,
+     0.888,
+     0.974,
+     0.961,
+     0.947,
+     0.89,
+     0.91
+    ],
+    "semi_sopra_065": 8
+   },
+   "N800_A": {
+    "primaria": 0.671,
+    "dentro": 0.606,
+    "paure": 0.409,
+    "per_seme": [
+     0.594,
+     0.758,
+     0.656,
+     0.651,
+     0.684,
+     0.664,
+     0.665,
+     0.693
+    ],
+    "semi_sopra_065": 7
+   },
+   "N800_B": {
+    "primaria": 0.689,
+    "dentro": 0.591,
+    "paure": 0.476,
+    "per_seme": [
+     0.578,
+     0.752,
+     0.623,
+     0.777,
+     0.7,
+     0.71,
+     0.734,
+     0.643
+    ],
+    "semi_sopra_065": 5
+   }
+  }
+ },
+ "verdetto_2B": "GENERALIZZA SOLO PER CATEGORIA (non PASSA)",
+ "embedder": {
+  "convalida": {
+   "('media', 'ridge', 0, 0.0)": 0.771,
+   "('media', 'rete', 16, 0.001)": 0.732,
+   "('media', 'rete', 16, 0.1)": 0.735,
+   "('media', 'rete', 64, 0.001)": 0.733,
+   "('media', 'rete', 64, 0.1)": 0.739,
+   "('attn', 'lineare', 0, 0.001)": 0.75,
+   "('attn', 'lineare', 0, 0.1)": 0.751,
+   "('attn', 'rete', 16, 0.001)": 0.723,
+   "('attn', 'rete', 16, 0.1)": 0.73,
+   "('attn', 'rete', 64, 0.001)": 0.742,
+   "('attn', 'rete', 64, 0.1)": 0.747
+  },
+  "scelta": [
+   "media",
+   "ridge",
+   0,
+   0.0
+  ],
+  "riferimento": {
+   "N160_giorno": {
+    "primaria": 0.867,
+    "dentro": 0.731,
+    "paure": 0.363,
+    "per_seme": [
+     0.846,
+     0.927,
+     0.78,
+     0.922,
+     0.919,
+     0.859,
+     0.857,
+     0.828
+    ],
+    "semi_sopra_065": 8
+   },
+   "N160_A": {
+    "primaria": 0.688,
+    "dentro": 0.563,
+    "paure": 0.36,
+    "per_seme": [
+     0.614,
+     0.742,
+     0.796,
+     0.657,
+     0.596,
+     0.633,
+     0.714,
+     0.751
+    ],
+    "semi_sopra_065": 5
+   },
+   "N160_B": {
+    "primaria": 0.697,
+    "dentro": 0.58,
+    "paure": 0.292,
+    "per_seme": [
+     0.654,
+     0.708,
+     0.702,
+     0.802,
+     0.676,
+     0.655,
+     0.703,
+     0.675
+    ],
+    "semi_sopra_065": 8,
+    "bootstrap_5_95": [
+     0.664,
+     0.743
+    ]
+   },
+   "N800_giorno": {
+    "primaria": 0.922,
+    "dentro": 0.814,
+    "paure": 0.383,
+    "per_seme": [
+     0.91,
+     0.976,
+     0.879,
+     0.963,
+     0.963,
+     0.908,
+     0.89,
+     0.885
+    ],
+    "semi_sopra_065": 8
+   },
+   "N800_A": {
+    "primaria": 0.661,
+    "dentro": 0.553,
+    "paure": 0.356,
+    "per_seme": [
+     0.67,
+     0.757,
+     0.742,
+     0.65,
+     0.503,
+     0.515,
+     0.756,
+     0.694
+    ],
+    "semi_sopra_065": 5
+   },
+   "N800_B": {
+    "primaria": 0.71,
+    "dentro": 0.587,
+    "paure": 0.282,
+    "per_seme": [
+     0.64,
+     0.692,
+     0.767,
+     0.809,
+     0.656,
+     0.713,
+     0.791,
+     0.61
+    ],
+    "semi_sopra_065": 6
+   }
+  }
+ },
+ "secondi": 363,
+ "vram_gb": 4.53
+}

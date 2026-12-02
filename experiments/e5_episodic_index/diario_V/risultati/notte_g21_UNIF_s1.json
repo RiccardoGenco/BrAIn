@@ -1,0 +1,406 @@
+{
+ "stat": {
+  "nome": "g21_UNIF_s1",
+  "rank": 16,
+  "esempi_diario": 480,
+  "esempi_ripasso": 31,
+  "passi": 120,
+  "secondi_gpu": 356.2,
+  "s_per_passo": 2.968,
+  "token_visti": 236463,
+  "loss_iniziale": 1.3216,
+  "loss_finale": 0.0254,
+  "norma_grad_mediana": 0.977,
+  "vram_picco_gb": 4.04,
+  "tagliati": 0,
+  "token_episodi": 137539,
+  "ripassi": {
+   "G21-B-818": 23,
+   "G21-D-uso0": 23,
+   "G21-D-uso1": 23,
+   "G21-D-colazione": 23,
+   "G21-D-pranzo": 23,
+   "G21-C-324": 23,
+   "G21-D-uso2": 23,
+   "G21-A-810": 23,
+   "G21-E-709": 22,
+   "G21-B-492": 22,
+   "G21-C-249": 22,
+   "G21-B-054": 22,
+   "G21-C-358": 22,
+   "G21-D-abitudine3": 22,
+   "G21-D-cena": 22,
+   "G21-D-uso3": 22
+  }
+ },
+ "risposte": [
+  {
+   "id": "21-0",
+   "p": 0.9526,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-1",
+   "p": 0.0032,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-2",
+   "p": 0.0004,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-3",
+   "p": 0.9859,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-4",
+   "p": 0.3208,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-5",
+   "p": 0.0067,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-6",
+   "p": 0.0953,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-7",
+   "p": 0.0003,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-8",
+   "p": 0.9998,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-9",
+   "p": 0.001,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-10",
+   "p": 0.0,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-11",
+   "p": 0.0013,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-12",
+   "p": 0.0002,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-13",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-14",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-15",
+   "p": 0.9948,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-16",
+   "p": 0.018,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-17",
+   "p": 0.9994,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-18",
+   "p": 0.133,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-19",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-20",
+   "p": 0.0159,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-21",
+   "p": 0.0373,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-22",
+   "p": 0.9999,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-23",
+   "p": 0.0006,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-24",
+   "p": 0.0022,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-25",
+   "p": 0.0,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-26",
+   "p": 0.9999,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-27",
+   "p": 0.2227,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-28",
+   "p": 0.018,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-29",
+   "p": 0.989,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-30",
+   "p": 0.0086,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-31",
+   "p": 0.5622,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-32",
+   "p": 0.8176,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-33",
+   "p": 0.9964,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-34",
+   "p": 0.8176,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-35",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-36",
+   "p": 0.0059,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-37",
+   "p": 0.5622,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-38",
+   "p": 0.2018,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-39",
+   "p": 0.0331,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-40",
+   "p": 0.9998,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-41",
+   "p": 0.4073,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-42",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-43",
+   "p": 0.9964,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-44",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-45",
+   "p": 0.9995,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "21-46",
+   "p": 0.0006,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-47",
+   "p": 0.0,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-48",
+   "p": 0.0,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-49",
+   "p": 0.0,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-50",
+   "p": 0.0,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-51",
+   "p": 0.0,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "21-1",
+   "p": 0.0022,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": true
+  },
+  {
+   "id": "21-2",
+   "p": 0.0159,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": true
+  },
+  {
+   "id": "21-4",
+   "p": 0.2689,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": true
+  },
+  {
+   "id": "21-6",
+   "p": 0.3775,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": true
+  },
+  {
+   "id": "21-13",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": true
+  },
+  {
+   "id": "21-15",
+   "p": 0.9924,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": true
+  },
+  {
+   "id": "21-17",
+   "p": 0.9797,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": true
+  },
+  {
+   "id": "21-29",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false
+  }
+ ]
+}

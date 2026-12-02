@@ -1,0 +1,11 @@
+{
+ "cond": "PAM",
+ "notte": 1,
+ "ppl": 13.265,
+ "ppl_pensieri_base": 1.366,
+ "intrusioni": 0,
+ "intrusioni_su": 12,
+ "aritmetica_ok": 12,
+ "aritmetica_su": 12,
+ "tagliati_salute": 6
+}

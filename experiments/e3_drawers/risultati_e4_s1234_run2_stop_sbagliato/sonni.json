@@ -1,0 +1,210 @@
+[
+ {
+  "nome": "monolite",
+  "rank": 32,
+  "esempi": 297,
+  "passi": 80,
+  "secondi": 65.0,
+  "loss_finale": 0.0788
+ },
+ {
+  "nome": "ramo_cucina",
+  "rank": 8,
+  "esempi": 74,
+  "passi": 58,
+  "secondi": 41.2,
+  "loss_finale": 0.0792
+ },
+ {
+  "nome": "ramo_lavoro",
+  "rank": 8,
+  "esempi": 74,
+  "passi": 59,
+  "secondi": 45.4,
+  "loss_finale": 0.0756
+ },
+ {
+  "nome": "ramo_sport",
+  "rank": 8,
+  "esempi": 74,
+  "passi": 62,
+  "secondi": 53.0,
+  "loss_finale": 0.0794
+ },
+ {
+  "nome": "ramo_viaggi",
+  "rank": 8,
+  "esempi": 74,
+  "passi": 59,
+  "secondi": 53.3,
+  "loss_finale": 0.0764
+ },
+ {
+  "nome": "radice",
+  "rank": 8,
+  "esempi": 92,
+  "passi": 52,
+  "secondi": 45.3,
+  "loss_finale": 0.0795
+ },
+ {
+  "nome": "ep_cucina_0",
+  "rank": 2,
+  "esempi": 18,
+  "passi": 44,
+  "secondi": 48.1,
+  "loss_finale": 0.0738
+ },
+ {
+  "nome": "ep_cucina_1",
+  "rank": 2,
+  "esempi": 18,
+  "passi": 45,
+  "secondi": 35.5,
+  "loss_finale": 0.0781
+ },
+ {
+  "nome": "ep_cucina_2",
+  "rank": 2,
+  "esempi": 18,
+  "passi": 45,
+  "secondi": 50.0,
+  "loss_finale": 0.0758
+ },
+ {
+  "nome": "ep_cucina_3",
+  "rank": 2,
+  "esempi": 18,
+  "passi": 44,
+  "secondi": 32.0,
+  "loss_finale": 0.0739
+ },
+ {
+  "nome": "ep_lavoro_0",
+  "rank": 2,
+  "esempi": 18,
+  "passi": 45,
+  "secondi": 35.6,
+  "loss_finale": 0.0786
+ },
+ {
+  "nome": "ep_lavoro_1",
+  "rank": 2,
+  "esempi": 18,
+  "passi": 44,
+  "secondi": 33.0,
+  "loss_finale": 0.078
+ },
+ {
+  "nome": "ep_lavoro_2",
+  "rank": 2,
+  "esempi": 18,
+  "passi": 44,
+  "secondi": 51.2,
+  "loss_finale": 0.0761
+ },
+ {
+  "nome": "ep_lavoro_3",
+  "rank": 2,
+  "esempi": 18,
+  "passi": 44,
+  "secondi": 38.5,
+  "loss_finale": 0.0772
+ },
+ {
+  "nome": "ep_sport_0",
+  "rank": 2,
+  "esempi": 18,
+  "passi": 44,
+  "secondi": 39.7,
+  "loss_finale": 0.0795
+ },
+ {
+  "nome": "ep_sport_1",
+  "rank": 2,
+  "esempi": 18,
+  "passi": 44,
+  "secondi": 27.6,
+  "loss_finale": 0.0798
+ },
+ {
+  "nome": "ep_sport_2",
+  "rank": 2,
+  "esempi": 18,
+  "passi": 45,
+  "secondi": 28.8,
+  "loss_finale": 0.077
+ },
+ {
+  "nome": "ep_sport_3",
+  "rank": 2,
+  "esempi": 18,
+  "passi": 45,
+  "secondi": 32.8,
+  "loss_finale": 0.0799
+ },
+ {
+  "nome": "ep_viaggi_0",
+  "rank": 2,
+  "esempi": 18,
+  "passi": 45,
+  "secondi": 34.4,
+  "loss_finale": 0.0756
+ },
+ {
+  "nome": "ep_viaggi_1",
+  "rank": 2,
+  "esempi": 18,
+  "passi": 44,
+  "secondi": 33.6,
+  "loss_finale": 0.0738
+ },
+ {
+  "nome": "ep_viaggi_2",
+  "rank": 2,
+  "esempi": 18,
+  "passi": 46,
+  "secondi": 38.6,
+  "loss_finale": 0.0753
+ },
+ {
+  "nome": "ep_viaggi_3",
+  "rank": 2,
+  "esempi": 18,
+  "passi": 45,
+  "secondi": 31.8,
+  "loss_finale": 0.0771
+ },
+ {
+  "nome": "auto_0",
+  "rank": 8,
+  "esempi": 74,
+  "passi": 59,
+  "secondi": 45.6,
+  "loss_finale": 0.0764
+ },
+ {
+  "nome": "auto_1",
+  "rank": 8,
+  "esempi": 74,
+  "passi": 59,
+  "secondi": 42.7,
+  "loss_finale": 0.0756
+ },
+ {
+  "nome": "auto_2",
+  "rank": 8,
+  "esempi": 111,
+  "passi": 65,
+  "secondi": 52.1,
+  "loss_finale": 0.074
+ },
+ {
+  "nome": "auto_3",
+  "rank": 8,
+  "esempi": 37,
+  "passi": 38,
+  "secondi": 36.3,
+  "loss_finale": 0.08
+ }
+]

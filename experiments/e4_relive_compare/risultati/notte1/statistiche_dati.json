@@ -1,0 +1,151 @@
+{
+ "notte": 1,
+ "seme_dati": 1,
+ "T_con_radici_di_altri_eventi": {
+  "e09": [
+   "#mett"
+  ],
+  "e02": [
+   "guard"
+  ],
+  "e26": [
+   "#ping"
+  ],
+  "e04": [
+   "ambul"
+  ],
+  "e30": [
+   "porta"
+  ],
+  "e21": [
+   "#mett"
+  ],
+  "e27": [
+   "quadr"
+  ],
+  "e34": [
+   "carta"
+  ],
+  "e12": [
+   "#spend"
+  ]
+ },
+ "domande_T_sovrapposte": 40,
+ "diari": [
+  "14 luglio: ho cambiato la gomma della bici | ho tradotto una ricetta dal francese | ho pagato la bolletta della luce | ho dipinto un vaso",
+  "9 gennaio (R): ho portato il cane dal veterinario | ho comprato i francobolli | ho preparato una torta | ho sistemato l'armadio",
+  "25 settembre (R): ho aggiornato il computer | ho montato una mensola | ho riordinato i cassetti della scrivania | ho incontrato un vecchio compagno di scuola",
+  "19 aprile: ho letto il giornale | ho rinnovato la carta d'identità | ho fatto benzina | ho innaffiato le piante",
+  "12 agosto: ho misurato la pressione | ho preso in prestito un libro in biblioteca | ho tagliato l'erba del giardino | ho visitato una mostra di quadri",
+  "3 ottobre (R): ho lucidato le scarpe | ho restituito il trapano al vicino | ho fatto la spesa al mercato | ho pulito il frigorifero",
+  "23 maggio: ho ritirato gli occhiali nuovi | ho cercato le chiavi perse | ho spedito un pacco | ho fatto un puzzle",
+  "21 febbraio (R): ho imparato una canzone alla chitarra | ho cucito un bottone | ho ascoltato un disco di jazz | ho svuotato la cantina"
+ ],
+ "T_non_prima_alternativa": {
+  "e09": 2,
+  "e05": 2,
+  "e29": 2,
+  "e31": 2,
+  "e07": 2,
+  "e43": 2,
+  "e02": 2,
+  "e40": 2,
+  "e28": 2,
+  "e42": 2,
+  "e24": 2,
+  "e19": 2,
+  "e04": 2,
+  "e30": 2,
+  "e23": 2,
+  "e21": 2,
+  "e18": 2,
+  "e13": 2,
+  "e38": 2,
+  "e20": 2,
+  "e47": 2,
+  "e03": 2,
+  "e27": 2,
+  "e16": 2,
+  "e34": 2,
+  "e12": 2
+ },
+ "E": {
+  "esempi": 88,
+  "con_pensiero": 88,
+  "con_forme_S": 0,
+  "token_bersaglio_medi": 79.2,
+  "token_totali_max": 141,
+  "oltre_max_len": 0
+ },
+ "EC": {
+  "esempi": 88,
+  "con_pensiero": 88,
+  "con_forme_S": 0,
+  "token_bersaglio_medi": 111.1,
+  "token_totali_max": 196,
+  "oltre_max_len": 0
+ },
+ "ECR": {
+  "esempi": 88,
+  "con_pensiero": 88,
+  "con_forme_S": 18,
+  "token_bersaglio_medi": 114.8,
+  "token_totali_max": 224,
+  "oltre_max_len": 0
+ },
+ "MCT": {
+  "esempi": 88,
+  "con_pensiero": 88,
+  "con_forme_S": 0,
+  "token_bersaglio_medi": 80.0,
+  "token_totali_max": 195,
+  "oltre_max_len": 0
+ },
+ "PAM": {
+  "esempi": 88,
+  "con_pensiero": 0,
+  "con_forme_S": 0,
+  "token_bersaglio_medi": 50.1,
+  "token_totali_max": 101,
+  "oltre_max_len": 0
+ },
+ "MIX": {
+  "esempi": 88,
+  "con_pensiero": 64,
+  "con_forme_S": 18,
+  "token_bersaglio_medi": 92.3,
+  "token_totali_max": 224,
+  "oltre_max_len": 0
+ },
+ "test": {
+  "domande": 176,
+  "per_tipo": {
+   "ordine_T": 96,
+   "ordine_C": 32,
+   "sino_T": 32,
+   "racconto_-": 16
+  },
+  "lettere_giuste": {
+   "A": 80,
+   "B": 80
+  },
+  "ordine_T_coppie_viste": 48,
+  "ordine_T_coppie_mai_viste": 48,
+  "ordine_T_per_distanza": {
+   "1": 48,
+   "2": 32,
+   "3": 16
+  },
+  "ordine_T_diari_R": 48,
+  "sino": {
+   "vero": 16,
+   "altro_giorno": 8,
+   "mai": 8
+  }
+ },
+ "avvisi_radici4": [
+  "e30: T «ho frugato in casa per ritrovare quelle della porta» e C/S hanno in comune ['port']",
+  "e34: T «ho abbozzato su carta le vie del rione» e C/S hanno in comune ['cart']",
+  "e12: T «ho speso soldi per un paracqua» e C/S hanno in comune ['para']"
+ ]
+}

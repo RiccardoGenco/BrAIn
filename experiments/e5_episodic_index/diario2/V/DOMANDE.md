@@ -1,0 +1,128 @@
+# Domande
+
+- A01 | Quale sigla compariva sullo schermo della caldaia bloccata? | E10 | E07
+- A01 | Secondo il proprietario, chi deve pagare i ricambi guasti? | il proprietario | gli inquilini
+- A02 | Chi si occupa ogni sera di cucina e rifiuti? | Tommaso | Lorenzo
+- A02 | Quanto versa ciascuno al mese per i prodotti di pulizia? | venti euro | quindici euro
+- A03 | Dove finisce il paziente in isolamento? | nella stanza singola numero 10 | nella stanza doppia numero 12
+- A03 | Perché il paziente con l'ossigeno non va nella singola? | la presa dell'ossigeno lì non funziona | la stanza è riservata alle donne
+- A04 | In quale ospedale si fa il pre-ricovero di papà? | Verduno | Alba
+- A04 | Che cosa si incarica di preparare Lorenzo per la visita? | la lista dei farmaci con le dosi | la copia della tessera sanitaria
+- A05 | In che giorno si celebra il battesimo del nipote? | domenica 8 novembre | sabato 7 novembre
+- A05 | Che cosa vuole evitare Lorenzo il venerdì prima del battesimo? | una notte di lavoro | un turno di pomeriggio
+- A06 | Con chi lavora Ilaria il giovedì in cui Lorenzo riposa? | con Giulia | con Patrizia
+- A06 | Da quali stanze parte Ilaria? | dalla 1 alla 4 | dalla 5 alla 8
+- A07 | A che ora deve cominciare la seconda parte della preparazione? | alle 5 | alle 6
+- A07 | Con quale ritmo Lorenzo fa bere il paziente? | un bicchiere ogni dieci minuti | un bicchiere ogni quarto d'ora
+- A08 | Quale regalo scelgono per Giulia? | uno zaino da trekking | un buono per le terme
+- A08 | Quanto mette inizialmente ciascuno dei nove colleghi? | 18 euro | 16 euro
+- A09 | Quante unità di rapida per una glicemia fra 201 e 250? | sei | quattro
+- A09 | Oltre quale valore bisogna anche avvisare il medico? | 250 | 300
+- A10 | Quanto costa il pezzo nuovo della caldaia? | 70 euro | 60 euro
+- A10 | Quando torna l'idraulico a montare il pezzo? | martedì 20 alle 16:30 | lunedì 19 alle 10
+- A11 | Quale lavatrice compra Lorenzo? | quella da 8 chili in classe A | quella da 7 chili in classe C
+- A11 | In quale fascia oraria arriva la consegna? | fra le 10 e le 12 | fra le 14 e le 16
+- A12 | Quanti crediti formativi mancano a Lorenzo? | 32 | 28
+- A12 | Da quale corso decide di partire? | quello sulla sepsi | quello sulla comunicazione
+- A13 | Chi andrà a ritirare la raccomandata? | il coinquilino Tommaso | Lorenzo stesso il sabato
+- A13 | Che documento di Lorenzo serve allegare alla delega? | la fotocopia della carta d'identità | la fotocopia del codice fiscale
+- A14 | In che giorno della settimana la mamma può andare da Chiara? | il martedì | il giovedì
+- A14 | A quale condizione la mamma porta da mangiare? | se Chiara lo chiede entro il lunedì sera | se Chiara lo chiede la mattina stessa
+- A15 | Dove cena Lorenzo la domenica dopo la notte del sabato? | da Sara | dai genitori
+- A15 | Cosa fa Lorenzo nei giorni di riposo infrasettimanali? | va a prendere Sara all'uscita da scuola | accompagna Sara in palestra
+- A16 | Con quale treno parte Lorenzo il mercoledì sera? | quello delle 22:10 | quello delle 21:10
+- A16 | Chi guiderà al ritorno dall'ospedale? | Lorenzo | il papà
+- A17 | Fino a che ora può restare la figlia con il permesso? | fino alle 21 | fino alle 22
+- A17 | Che cosa beve la signora del letto 14? | solo acqua frizzante | solo tè tiepido
+- A18 | Come entrano in macchina i pannelli lunghi due metri? | con il sedile del passeggero ribaltato | con il portellone lasciato aperto
+- A18 | Come raggiunge Sara il venditore? | in tram | a piedi
+- A19 | Quanto chiede l'agenzia per la polizza dello scooter? | 335 euro | 298 euro
+- A19 | Che cosa scoraggia Lorenzo dall'offerta online? | una franchigia di 250 euro | l'assenza del carro attrezzi a pagamento
+- A20 | A che cosa è allergica Ilaria? | al lattice | al cerotto di carta
+- A20 | Chi registra la terapia finché Ilaria non ha l'accesso? | Lorenzo, con il suo nome | Patrizia, a fine turno
+- A21 | Quanto paga ciascuno con dodici partecipanti? | 13,50 euro | 14,50 euro
+- A21 | Quanto restituisce Lorenzo a chi aveva già pagato? | 4,50 euro a testa | 3,50 euro a testa
+- A22 | Quando è l'appuntamento all'anagrafe? | martedì 27 ottobre alle 15:10 | mercoledì 11 novembre alle 8:40
+- A22 | Come si pagano i 22,21 euro della carta d'identità? | solo con bancomat o carta | solo in contanti
+- A23 | Perché Lorenzo rinuncia al dado per il risotto? | spesso contiene glutine | è troppo salato per Elena
+- A23 | Quanto riso compra per la cena? | mezzo chilo | un chilo
+- A24 | Di quanto sarà il bonifico dell'affitto di novembre? | 690 euro | 760 euro
+- A24 | Quanto darà Tommaso a Lorenzo per novembre? | 410 euro | 380 euro
+- A25 | Dove si ritira la carta nuova? | in filiale | a casa per posta
+- A25 | Come riceverà Lorenzo il nuovo PIN? | nell'app della banca | in una lettera separata
+- A26 | Dove va rifatto l'elettrocardiogramma di papà? | alla Casa della Salute di Bra | all'ospedale di Verduno
+- A26 | Entro quando va spedito il referto? | entro mercoledì 28 | entro venerdì 30
+- A27 | A che ora viene il perito dell'assicurazione? | lunedì alle 9:30 | lunedì alle 11
+- A27 | Che cosa deve mandare Lorenzo all'amministratore? | foto della macchia e della doccia e dati del contratto | foto della caldaia e copia della bolletta
+- A28 | Quanti perni mancano per i ripiani? | sedici | dodici
+- A28 | Quando monterà Lorenzo la libreria? | martedì dopo il turno | lunedì mattina
+- A29 | Che tipo di abbonamento sceglie Lorenzo? | il mensile, solo nei mesi freddi | l'annuale, per tutto l'anno
+- A29 | Dove intende caricare l'abbonamento? | in tabaccheria | alla biglietteria della stazione
+- A30 | Quanto deve Tommaso per la luce? | 54 euro | 74 euro
+- A30 | Perché il conguaglio tocca solo a Lorenzo? | riguarda un periodo in cui viveva da solo | riguarda la sua stanza
+- B01 | Dove vive il nipote della signora Ines? | a Genova | a Savona
+- B02 | Quanto ci mette il fratello dalla stazione alla villa a piedi? | venticinque minuti | quindici minuti
+- B03 | Dove era ricoverato il signor Aldo a settembre? | al letto 23 | al letto 13
+- B04 | Quanto fanno insieme le due carte ai lati? | 7 | 8
+- B05 | Quanto costa la prima ora di sosta? | 2 euro | 1,20 euro
+- B06 | Quando ha l'esame di recupero Noemi? | lunedì 9 novembre | lunedì 16 novembre
+- B07 | Dove viene portata la ragazza caduta? | al pronto soccorso del CTO | alla guardia medica
+- B08 | Quante rose compra la cliente del problema? | 6 | 8
+- B09 | Dove lavora il marito di Federica? | a Novara | a Vercelli
+- B10 | Ogni quanto si danno il cambio i figli del malato? | ogni tre ore | ogni due ore
+- B11 | Quanto deve pagare in tutto il signore alla castagnata? | 19 euro | 21 euro
+- B12 | Di quanto denaro dispone Davide? | 55.000 euro | 62.000 euro
+- B13 | Quale collega può sostituire Giulia? | Ottavio | Cinzia
+- B14 | Che cosa rimette giù la ragazza alla cassa? | le mele | il formaggio
+- B15 | Quanto costa al mese il nido privato? | 540 euro | 530 euro
+- B16 | Quanti gettoni ci sono nella busta blu? | 6 | 12
+- B17 | Quanto resta in più a Gino dopo le spese di viaggio? | 118 euro | 148 euro
+- B18 | Quanti millesimi di ascensore ha l'appartamento? | 41 | 48
+- B19 | Quale coppia di giocatori consiglia Lorenzo? | Bassi e Gallo | Riva e Ferri
+- B20 | A che età arriverebbe il pareggio per papà? | a 96 anni | a 89 anni
+- B21 | Quale risposta scrive la squadra? | venerdì | giovedì
+- B22 | Chi siede al terzo posto? | Furio | Bruno
+- B23 | Quante gocce al minuto servono? | 42 | 40
+- B24 | Entro quando chiede la consegna la panetteria? | venerdì 6 novembre | venerdì 13 novembre
+- B25 | Quanti anni ha il signore con il bastone? | ottantadue | settantotto
+- B26 | Quanti agnolotti si ricavano da una sfoglia? | 45 | 30
+- B27 | Quale rata prevede il mutuo a tasso fisso? | 767 euro | 726 euro
+- B28 | Come si chiama la gallina più anziana? | Carmela | Concetta
+- B29 | A che ora parte il treno per Sant'Ambrogio? | alle 8:12 | alle 9:12
+- B30 | Quanto costa a testa il viaggio con gli alberghi? | 2.820 euro | 2.365 euro
+- C01 | Qual è la combinazione dell'armadietto? | 4-1-7 | 1-1-2
+- C02 | Come si riconosce la chiave della cantina? | ha un bollino rosso | ha un bollino verde
+- C03 | Per chi arriva un pacco mercoledì mattina? | per Tommaso | per Sara
+- C04 | Dove si trovano ora le strisce per la glicemia? | nel secondo cassetto del carrello | nell'armadio della guardiola
+- C05 | A che ora è la riunione di reparto? | alle 13:15 | alle 14:15
+- C06 | Dove si ricarica la chiavetta del caffè? | alla cassa del bar al piano terra | al distributore stesso con le monete
+- C07 | Quando vuole indietro il libro Giulia? | lunedì 19 mattina | martedì 20 mattina
+- C08 | Che numero chiamare di notte per il medico di guardia? | 4412 | 4421
+- C09 | Su quale campo si gioca giovedì 22? | il campo 3, al coperto | il campo 1, all'aperto
+- C10 | In che fascia si ritirano le divise pulite? | dalle 13 alle 14 | dalle 7 alle 8
+- C11 | Dove si legge la password del wi-fi? | sull'etichetta sotto il router | sul retro del contratto
+- C12 | In quale via abita ora Chiara? | via Padova | via Torino
+- C13 | Quando è la visita di idoneità? | venerdì 23 alle 15 | giovedì 22 alle 15
+- C14 | Quando è chiusa la farmacia vicino a casa? | il lunedì pomeriggio | il sabato pomeriggio
+- C15 | Dove sta adesso il bidone della carta? | a sinistra del portone | in fondo al cortile
+- C16 | Quale pulsante del citofono è quello di casa? | il terzo dal basso | il secondo dall'alto
+- C17 | In quale scomparto va il detersivo? | in quello di sinistra | in quello centrale
+- C18 | Su quale ripiano del frigo stanno le insuline? | quello più alto | quello più basso
+- C19 | Entro quando va restituita la Panda? | venerdì entro le 13 | venerdì entro le 18
+- C20 | Che cosa serve a papà dopo l'intervento? | occhiali da sole avvolgenti | un collirio lubrificante
+- C21 | Chi paga la spesa la settimana prossima? | Lorenzo | Tommaso
+- C22 | Che cosa controlla Lorenzo martedì 27 alle 9? | il carrello delle urgenze | il frigo dei farmaci
+- C23 | Dove si trovano i flaconi per emocoltura? | nello scaffale B in basso, in magazzino | nello scaffale A in alto, in guardiola
+- C24 | Quante ore dura la notte del cambio d'ora? | nove | sette
+- C25 | Dove si trova il bancomat funzionante più vicino? | in via Berthollet | in corso Marconi
+- C26 | Quale microonde si può usare in reparto? | quello della sala medici | quello della cucinetta
+- C27 | Dove si incontrano Lorenzo e Chiara mercoledì? | all'uscita di via Sacchi di Porta Nuova | davanti alla stazione di Porta Susa
+- C28 | Quale tasto si tiene premuto per cambiare l'ora? | quello con l'orologio | quello con la fiamma
+- C29 | Per quale letto arriva il materasso? | il 27 | il 21
+- C30 | In che fascia passa il tecnico della fibra? | fra le 14 e le 18 | fra le 9 e le 13
+- E01 | Dove viene lasciato l'orecchino trovato? | nel cassetto della guardiola | nell'armadietto dello spogliatoio
+- E02 | Dove si sposta il mercato del mercoledì? | in corso Marconi | in piazza Nizza
+- E04 | Che cosa viene rubato dalla bici? | la sella | la ruota davanti
+- E05 | Che danno subisce il telefono? | una crepa sottile nell'angolo | lo schermo completamente nero
+- E07 | Che cosa succede martedì 27 ottobre? | uno sciopero dei trasporti | una giornata di chiusura del Comune
+- E09 | In quale negozio si può usare il premio vinto? | una libreria | un negozio di sport

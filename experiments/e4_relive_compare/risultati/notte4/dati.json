@@ -1,0 +1,4860 @@
+{
+ "notte": 4,
+ "seme_dati": 4,
+ "diari": [
+  {
+   "n": 0,
+   "data": "12 febbraio",
+   "mese": 1,
+   "giorno": 12,
+   "ids": [
+    "e16",
+    "e20",
+    "e07",
+    "e26"
+   ],
+   "eventi": [
+    "ho fotografato una chiesa",
+    "ho lavato la macchina",
+    "ho riordinato i cassetti della scrivania",
+    "ho visitato una mostra di quadri"
+   ],
+   "R": false
+  },
+  {
+   "n": 1,
+   "data": "5 ottobre",
+   "mese": 9,
+   "giorno": 5,
+   "ids": [
+    "e31",
+    "e10",
+    "e06",
+    "e05"
+   ],
+   "eventi": [
+    "ho sistemato l'armadio",
+    "ho venduto il vecchio divano",
+    "ho stirato le camicie",
+    "ho pagato la bolletta della luce"
+   ],
+   "R": false
+  },
+  {
+   "n": 2,
+   "data": "21 giugno",
+   "mese": 5,
+   "giorno": 21,
+   "ids": [
+    "e02",
+    "e45",
+    "e36",
+    "e19"
+   ],
+   "eventi": [
+    "ho letto il giornale",
+    "ho fatto la fila in banca",
+    "ho aggiustato il rubinetto",
+    "ho restituito il trapano al vicino"
+   ],
+   "R": false
+  },
+  {
+   "n": 3,
+   "data": "27 luglio",
+   "mese": 6,
+   "giorno": 27,
+   "ids": [
+    "e04",
+    "e15",
+    "e34",
+    "e24"
+   ],
+   "eventi": [
+    "ho fatto la spesa al mercato",
+    "ho prenotato il dentista",
+    "ho disegnato una mappa del quartiere",
+    "ho tagliato l'erba del giardino"
+   ],
+   "R": true
+  },
+  {
+   "n": 4,
+   "data": "3 aprile",
+   "mese": 3,
+   "giorno": 3,
+   "ids": [
+    "e18",
+    "e25",
+    "e42",
+    "e27"
+   ],
+   "eventi": [
+    "ho imparato una canzone alla chitarra",
+    "ho aggiornato il computer",
+    "ho misurato la pressione",
+    "ho giocato a scacchi"
+   ],
+   "R": true
+  },
+  {
+   "n": 5,
+   "data": "7 dicembre",
+   "mese": 11,
+   "giorno": 7,
+   "ids": [
+    "e38",
+    "e09",
+    "e46",
+    "e01"
+   ],
+   "eventi": [
+    "ho svuotato la cantina",
+    "ho cambiato la gomma della bici",
+    "ho registrato un messaggio vocale",
+    "ho innaffiato le piante"
+   ],
+   "R": false
+  },
+  {
+   "n": 6,
+   "data": "23 settembre",
+   "mese": 8,
+   "giorno": 23,
+   "ids": [
+    "e21",
+    "e29",
+    "e23",
+    "e39"
+   ],
+   "eventi": [
+    "ho fatto un puzzle",
+    "ho preparato una torta",
+    "ho spedito un pacco",
+    "ho portato i vestiti in lavanderia"
+   ],
+   "R": true
+  },
+  {
+   "n": 7,
+   "data": "16 agosto",
+   "mese": 7,
+   "giorno": 16,
+   "ids": [
+    "e30",
+    "e43",
+    "e37",
+    "e12"
+   ],
+   "eventi": [
+    "ho cercato le chiavi perse",
+    "ho incontrato un vecchio compagno di scuola",
+    "ho tradotto una ricetta dal francese",
+    "ho comprato un ombrello"
+   ],
+   "R": true
+  }
+ ],
+ "R": [
+  3,
+  4,
+  6,
+  7
+ ],
+ "slot_sonno": [
+  {
+   "tipo": "racconto",
+   "variante": 0,
+   "menzioni": [],
+   "diario": 0,
+   "slot": 0,
+   "usa_S": false
+  },
+  {
+   "tipo": "racconto",
+   "variante": 1,
+   "menzioni": [],
+   "diario": 0,
+   "slot": 1,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    0
+   ],
+   "diario": 0,
+   "slot": 2,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    1
+   ],
+   "diario": 0,
+   "slot": 3,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    2
+   ],
+   "diario": 0,
+   "slot": 4,
+   "usa_S": false
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    1
+   ],
+   "diario": 0,
+   "slot": 5,
+   "usa_S": false
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    2
+   ],
+   "diario": 0,
+   "slot": 6,
+   "usa_S": false
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    3
+   ],
+   "diario": 0,
+   "slot": 7,
+   "usa_S": false
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    0,
+    3
+   ],
+   "diario": 0,
+   "slot": 8,
+   "usa_S": false
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    1,
+    2
+   ],
+   "diario": 0,
+   "slot": 9,
+   "usa_S": false
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    3,
+    1
+   ],
+   "diario": 0,
+   "slot": 10,
+   "usa_S": false
+  },
+  {
+   "tipo": "racconto",
+   "variante": 0,
+   "menzioni": [],
+   "diario": 1,
+   "slot": 0,
+   "usa_S": false
+  },
+  {
+   "tipo": "racconto",
+   "variante": 1,
+   "menzioni": [],
+   "diario": 1,
+   "slot": 1,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    0
+   ],
+   "diario": 1,
+   "slot": 2,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    1
+   ],
+   "diario": 1,
+   "slot": 3,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    2
+   ],
+   "diario": 1,
+   "slot": 4,
+   "usa_S": false
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    1
+   ],
+   "diario": 1,
+   "slot": 5,
+   "usa_S": false
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    2
+   ],
+   "diario": 1,
+   "slot": 6,
+   "usa_S": false
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    3
+   ],
+   "diario": 1,
+   "slot": 7,
+   "usa_S": false
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    0,
+    1
+   ],
+   "diario": 1,
+   "slot": 8,
+   "usa_S": false
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    3,
+    2
+   ],
+   "diario": 1,
+   "slot": 9,
+   "usa_S": false
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    3,
+    1
+   ],
+   "diario": 1,
+   "slot": 10,
+   "usa_S": false
+  },
+  {
+   "tipo": "racconto",
+   "variante": 0,
+   "menzioni": [],
+   "diario": 2,
+   "slot": 0,
+   "usa_S": false
+  },
+  {
+   "tipo": "racconto",
+   "variante": 1,
+   "menzioni": [],
+   "diario": 2,
+   "slot": 1,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    0
+   ],
+   "diario": 2,
+   "slot": 2,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    1
+   ],
+   "diario": 2,
+   "slot": 3,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    2
+   ],
+   "diario": 2,
+   "slot": 4,
+   "usa_S": false
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    1
+   ],
+   "diario": 2,
+   "slot": 5,
+   "usa_S": false
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    2
+   ],
+   "diario": 2,
+   "slot": 6,
+   "usa_S": false
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    3
+   ],
+   "diario": 2,
+   "slot": 7,
+   "usa_S": false
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    2,
+    3
+   ],
+   "diario": 2,
+   "slot": 8,
+   "usa_S": false
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    2,
+    1
+   ],
+   "diario": 2,
+   "slot": 9,
+   "usa_S": false
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    0,
+    3
+   ],
+   "diario": 2,
+   "slot": 10,
+   "usa_S": false
+  },
+  {
+   "tipo": "racconto",
+   "variante": 0,
+   "menzioni": [],
+   "diario": 3,
+   "slot": 0,
+   "usa_S": false
+  },
+  {
+   "tipo": "racconto",
+   "variante": 1,
+   "menzioni": [],
+   "diario": 3,
+   "slot": 1,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    0
+   ],
+   "diario": 3,
+   "slot": 2,
+   "usa_S": true
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    1
+   ],
+   "diario": 3,
+   "slot": 3,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    2
+   ],
+   "diario": 3,
+   "slot": 4,
+   "usa_S": true
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    1
+   ],
+   "diario": 3,
+   "slot": 5,
+   "usa_S": true
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    2
+   ],
+   "diario": 3,
+   "slot": 6,
+   "usa_S": false
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    3
+   ],
+   "diario": 3,
+   "slot": 7,
+   "usa_S": true
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    0,
+    2
+   ],
+   "diario": 3,
+   "slot": 8,
+   "usa_S": false
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    1,
+    2
+   ],
+   "diario": 3,
+   "slot": 9,
+   "usa_S": false
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    3,
+    0
+   ],
+   "diario": 3,
+   "slot": 10,
+   "usa_S": true
+  },
+  {
+   "tipo": "racconto",
+   "variante": 0,
+   "menzioni": [],
+   "diario": 4,
+   "slot": 0,
+   "usa_S": false
+  },
+  {
+   "tipo": "racconto",
+   "variante": 1,
+   "menzioni": [],
+   "diario": 4,
+   "slot": 1,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    0
+   ],
+   "diario": 4,
+   "slot": 2,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    1
+   ],
+   "diario": 4,
+   "slot": 3,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    2
+   ],
+   "diario": 4,
+   "slot": 4,
+   "usa_S": true
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    1
+   ],
+   "diario": 4,
+   "slot": 5,
+   "usa_S": true
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    2
+   ],
+   "diario": 4,
+   "slot": 6,
+   "usa_S": false
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    3
+   ],
+   "diario": 4,
+   "slot": 7,
+   "usa_S": true
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    3,
+    2
+   ],
+   "diario": 4,
+   "slot": 8,
+   "usa_S": false
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    2,
+    0
+   ],
+   "diario": 4,
+   "slot": 9,
+   "usa_S": true
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    0,
+    3
+   ],
+   "diario": 4,
+   "slot": 10,
+   "usa_S": false
+  },
+  {
+   "tipo": "racconto",
+   "variante": 0,
+   "menzioni": [],
+   "diario": 5,
+   "slot": 0,
+   "usa_S": false
+  },
+  {
+   "tipo": "racconto",
+   "variante": 1,
+   "menzioni": [],
+   "diario": 5,
+   "slot": 1,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    0
+   ],
+   "diario": 5,
+   "slot": 2,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    1
+   ],
+   "diario": 5,
+   "slot": 3,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    2
+   ],
+   "diario": 5,
+   "slot": 4,
+   "usa_S": false
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    1
+   ],
+   "diario": 5,
+   "slot": 5,
+   "usa_S": false
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    2
+   ],
+   "diario": 5,
+   "slot": 6,
+   "usa_S": false
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    3
+   ],
+   "diario": 5,
+   "slot": 7,
+   "usa_S": false
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    1,
+    0
+   ],
+   "diario": 5,
+   "slot": 8,
+   "usa_S": false
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    3,
+    2
+   ],
+   "diario": 5,
+   "slot": 9,
+   "usa_S": false
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    3,
+    0
+   ],
+   "diario": 5,
+   "slot": 10,
+   "usa_S": false
+  },
+  {
+   "tipo": "racconto",
+   "variante": 0,
+   "menzioni": [],
+   "diario": 6,
+   "slot": 0,
+   "usa_S": false
+  },
+  {
+   "tipo": "racconto",
+   "variante": 1,
+   "menzioni": [],
+   "diario": 6,
+   "slot": 1,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    0
+   ],
+   "diario": 6,
+   "slot": 2,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    1
+   ],
+   "diario": 6,
+   "slot": 3,
+   "usa_S": true
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    2
+   ],
+   "diario": 6,
+   "slot": 4,
+   "usa_S": true
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    1
+   ],
+   "diario": 6,
+   "slot": 5,
+   "usa_S": false
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    2
+   ],
+   "diario": 6,
+   "slot": 6,
+   "usa_S": true
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    3
+   ],
+   "diario": 6,
+   "slot": 7,
+   "usa_S": false
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    2,
+    3
+   ],
+   "diario": 6,
+   "slot": 8,
+   "usa_S": true
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    0,
+    3
+   ],
+   "diario": 6,
+   "slot": 9,
+   "usa_S": true
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    0,
+    1
+   ],
+   "diario": 6,
+   "slot": 10,
+   "usa_S": false
+  },
+  {
+   "tipo": "racconto",
+   "variante": 0,
+   "menzioni": [],
+   "diario": 7,
+   "slot": 0,
+   "usa_S": false
+  },
+  {
+   "tipo": "racconto",
+   "variante": 1,
+   "menzioni": [],
+   "diario": 7,
+   "slot": 1,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    0
+   ],
+   "diario": 7,
+   "slot": 2,
+   "usa_S": true
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    1
+   ],
+   "diario": 7,
+   "slot": 3,
+   "usa_S": false
+  },
+  {
+   "tipo": "dopo",
+   "menzioni": [
+    2
+   ],
+   "diario": 7,
+   "slot": 4,
+   "usa_S": false
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    1
+   ],
+   "diario": 7,
+   "slot": 5,
+   "usa_S": true
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    2
+   ],
+   "diario": 7,
+   "slot": 6,
+   "usa_S": false
+  },
+  {
+   "tipo": "prima",
+   "menzioni": [
+    3
+   ],
+   "diario": 7,
+   "slot": 7,
+   "usa_S": true
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    1,
+    2
+   ],
+   "diario": 7,
+   "slot": 8,
+   "usa_S": false
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    3,
+    0
+   ],
+   "diario": 7,
+   "slot": 9,
+   "usa_S": false
+  },
+  {
+   "tipo": "quale",
+   "menzioni": [
+    0,
+    2
+   ],
+   "diario": 7,
+   "slot": 10,
+   "usa_S": true
+  }
+ ],
+ "coppie_viste": {
+  "0": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "1": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "2": [
+   [
+    2,
+    3
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  "3": [
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  "4": [
+   [
+    2,
+    3
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  "5": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  "6": [
+   [
+    2,
+    3
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "7": [
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    2
+   ]
+  ]
+ },
+ "mai_accaduti": [
+  "e03",
+  "e08",
+  "e11",
+  "e13",
+  "e14",
+  "e17",
+  "e22",
+  "e28",
+  "e32",
+  "e33",
+  "e35",
+  "e40",
+  "e41",
+  "e44",
+  "e47",
+  "e48"
+ ],
+ "S": {
+  "e01": "ho irrigato il ficus e le orchidee",
+  "e02": "ho sfogliato il quotidiano",
+  "e03": "ho rimesso in funzione l'abat-jour",
+  "e04": "ho comprato frutta e verdura alle bancarelle",
+  "e05": "ho saldato il conto dell'elettricità",
+  "e06": "ho passato il ferro sui vestiti",
+  "e07": "ho buttato le carte inutili dal mobile dell'ufficio",
+  "e08": "ho condotto il barboncino in ambulatorio",
+  "e09": "ho sostituito il copertone forato della mountain bike",
+  "e10": "ho piazzato su internet il canapè consumato",
+  "e11": "ho sgrassato i ripiani dove tengo il cibo",
+  "e12": "ho acquistato un parapioggia",
+  "e13": "ho messo su un vinile di swing",
+  "e14": "ho tassellato un'asse per i soprammobili",
+  "e15": "ho chiamato lo studio odontoiatrico per una visita",
+  "e16": "ho fatto uno scatto a una basilica",
+  "e17": "ho verniciato una brocca di coccio",
+  "e18": "ho studiato un brano sulle sei corde",
+  "e19": "ho riportato l'avvitatore elettrico a chi abita accanto",
+  "e20": "ho strigliato l'auto con secchio e spugna",
+  "e21": "ho completato un rompicapo da tavolo",
+  "e22": "ho riapplicato un gancetto al giubbotto",
+  "e23": "ho inviato un plico alle poste",
+  "e24": "ho falciato il prato",
+  "e25": "ho scaricato le patch per il portatile",
+  "e26": "ho girato per una galleria d'arte",
+  "e27": "ho fatto una partita con alfieri e pedoni",
+  "e28": "ho riempito il serbatoio",
+  "e29": "ho sfornato un dolce",
+  "e30": "ho rovistato in borsa per aprire il portone",
+  "e31": "ho messo in ordine il guardaroba",
+  "e32": "ho speso qualche euro per affrancare le buste",
+  "e33": "sono andato dall'optometrista a prendere quelli da vista",
+  "e34": "ho schizzato una cartina della zona",
+  "e35": "ho prodotto copie lucide delle istantanee",
+  "e36": "ho sostituito la guarnizione del lavandino",
+  "e37": "ho decifrato col vocabolario un menù transalpino",
+  "e38": "ho sgomberato il seminterrato",
+  "e39": "ho consegnato gli abiti alla tintoria",
+  "e40": "ho rifatto il documento all'anagrafe",
+  "e41": "ho interrato fiori nell'aiuola",
+  "e42": "mi sono controllato la massima e la minima",
+  "e43": "ho rivisto un amico delle elementari",
+  "e44": "ho passato la crema sugli stivali",
+  "e45": "ho pazientato tra i correntisti",
+  "e46": "ho inciso un audio sul cellulare",
+  "e47": "ho fabbricato una cometa di carta",
+  "e48": "mi sono fatto dare un romanzo dalla civica"
+ },
+ "slot_senza_pensiero_mix": [
+  1,
+  2,
+  5
+ ],
+ "ordine_calendario": [
+  0,
+  4,
+  2,
+  3,
+  7,
+  6,
+  1,
+  5
+ ],
+ "T": {
+  "e16": "ho ripreso con la reflex un santuario",
+  "e20": "ho strofinato la carrozzeria della vettura",
+  "e07": "ho messo a posto i tiretti dello studio",
+  "e26": "ho visto un'esposizione di pittura",
+  "e31": "ho rassettato la roba nel mobile della camera",
+  "e10": "ho ceduto a un compratore il sofà usato",
+  "e06": "ho tolto le pieghe ai panni",
+  "e05": "ho versato i soldi per la corrente",
+  "e02": "ho guardato i titoli delle notizie",
+  "e45": "ho aspettato in coda allo sportello",
+  "e36": "ho fermato la perdita del lavello",
+  "e19": "ho riconsegnato l'utensile per forare al dirimpettaio",
+  "e04": "ho acquistato ortaggi dagli ambulanti in piazza",
+  "e15": "ho riservato una seduta per curare i molari",
+  "e34": "ho abbozzato su carta le vie del rione",
+  "e24": "ho accorciato il manto verde dietro casa",
+  "e18": "ho memorizzato gli accordi di un motivo",
+  "e25": "ho installato gli ultimi update sul PC",
+  "e42": "ho rilevato la tensione arteriosa",
+  "e27": "ho mosso torri e cavalli sulla tavola a quadretti",
+  "e38": "ho tolto tutto dal locale sotterraneo",
+  "e09": "ho messo una camera d'aria fresca sulle due ruote",
+  "e46": "ho lasciato un memo parlato in segreteria",
+  "e01": "ho bagnato i fiori sul terrazzo",
+  "e21": "ho messo insieme mille tessere di un'immagine",
+  "e29": "ho infornato una crostata",
+  "e23": "ho consegnato una scatola al corriere",
+  "e39": "ho affidato giacche e gonne al pulisecco",
+  "e30": "ho frugato in casa per ritrovare quelle della porta",
+  "e43": "ho ritrovato un antico collega del liceo",
+  "e37": "ho trasposto in italiano una specialità parigina",
+  "e12": "ho speso soldi per un paracqua",
+  "e17": "ho colorato un'anfora di ceramica",
+  "e48": "ho chiesto un volume alla mediateca comunale",
+  "e41": "ho messo a dimora dei bulbi",
+  "e44": "ho fatto brillare le calzature",
+  "e47": "ho realizzato un giocattolo da far volare al vento",
+  "e14": "ho fissato un ripiano al muro",
+  "e33": "ho recuperato dall'ottico la mia montatura fresca",
+  "e08": "ho accompagnato il cucciolo dal dottore degli animali"
+ },
+ "T_alternativa": {
+  "e16": 2,
+  "e20": 2,
+  "e07": 1,
+  "e26": 1,
+  "e31": 2,
+  "e10": 1,
+  "e06": 2,
+  "e05": 2,
+  "e02": 2,
+  "e45": 1,
+  "e36": 2,
+  "e19": 2,
+  "e04": 2,
+  "e15": 2,
+  "e34": 2,
+  "e24": 2,
+  "e18": 2,
+  "e25": 1,
+  "e42": 2,
+  "e27": 2,
+  "e38": 2,
+  "e09": 2,
+  "e46": 2,
+  "e01": 1,
+  "e21": 2,
+  "e29": 2,
+  "e23": 2,
+  "e39": 2,
+  "e30": 2,
+  "e43": 2,
+  "e37": 1,
+  "e12": 2,
+  "e17": 1,
+  "e48": 1,
+  "e41": 1,
+  "e44": 1,
+  "e47": 2,
+  "e14": 1,
+  "e33": 1,
+  "e08": 1
+ },
+ "T_sovrapposte": {
+  "e07": [
+   "studi"
+  ],
+  "e10": [
+   "#compr"
+  ],
+  "e04": [
+   "acqui"
+  ],
+  "e27": [
+   "quadr",
+   "tavol"
+  ],
+  "e23": [
+   "conse"
+  ],
+  "e30": [
+   "porta"
+  ],
+  "e12": [
+   "#spend"
+  ],
+  "e48": [
+   "chies"
+  ],
+  "e47": [
+   "#gioc"
+  ]
+ },
+ "mai_usati": {
+  "0": "e17",
+  "1": "e48",
+  "2": "e41",
+  "3": "e44",
+  "4": "e47",
+  "5": "e14",
+  "6": "e33",
+  "7": "e08"
+ },
+ "radici_fisse_sonno": [
+  "andat",
+  "appen",
+  "attiv",
+  "caten",
+  "com",
+  "confr",
+  "crono",
+  "diari",
+  "dopo",
+  "era",
+  "fine",
+  "giorn",
+  "linea",
+  "nient",
+  "oppur",
+  "poi",
+  "prece",
+  "prima",
+  "quale",
+  "quart",
+  "quind",
+  "racco",
+  "ricor",
+  "ripen",
+  "sched",
+  "secon",
+  "segue",
+  "subit",
+  "tempo",
+  "terza",
+  "venut",
+  "viene"
+ ],
+ "test": [
+  {
+   "diario": 0,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    1
+   ],
+   "x": 0,
+   "y": 1,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 12 febbraio. Quale di queste due cose è successa prima, quel giorno?\nA) ho ripreso con la reflex un santuario\nB) ho strofinato la carrozzeria della vettura\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 0,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 0,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    1
+   ],
+   "x": 1,
+   "y": 0,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 12 febbraio. Quale di queste due cose è successa prima, quel giorno?\nA) ho strofinato la carrozzeria della vettura\nB) ho ripreso con la reflex un santuario\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 1,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 0,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 0,
+   "y": 2,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 12 febbraio. Quale di queste due cose è successa prima, quel giorno?\nA) ho ripreso con la reflex un santuario\nB) ho messo a posto i tiretti dello studio\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 2,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 0,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 2,
+   "y": 0,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 12 febbraio. Quale di queste due cose è successa prima, quel giorno?\nA) ho messo a posto i tiretti dello studio\nB) ho ripreso con la reflex un santuario\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 3,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 0,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    3
+   ],
+   "x": 0,
+   "y": 3,
+   "vista": true,
+   "distanza": 3,
+   "giusta": "A",
+   "domanda": "Ripensa al 12 febbraio. Quale di queste due cose è successa prima, quel giorno?\nA) ho ripreso con la reflex un santuario\nB) ho visto un'esposizione di pittura\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 4,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 0,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    3
+   ],
+   "x": 3,
+   "y": 0,
+   "vista": true,
+   "distanza": 3,
+   "giusta": "B",
+   "domanda": "Ripensa al 12 febbraio. Quale di queste due cose è successa prima, quel giorno?\nA) ho visto un'esposizione di pittura\nB) ho ripreso con la reflex un santuario\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 5,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 0,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 1,
+   "y": 2,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 12 febbraio. Quale di queste due cose è successa prima, quel giorno?\nA) ho strofinato la carrozzeria della vettura\nB) ho messo a posto i tiretti dello studio\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 6,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 0,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 2,
+   "y": 1,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 12 febbraio. Quale di queste due cose è successa prima, quel giorno?\nA) ho messo a posto i tiretti dello studio\nB) ho strofinato la carrozzeria della vettura\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 7,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 0,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    3
+   ],
+   "x": 1,
+   "y": 3,
+   "vista": true,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 12 febbraio. Quale di queste due cose è successa prima, quel giorno?\nA) ho strofinato la carrozzeria della vettura\nB) ho visto un'esposizione di pittura\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 8,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 0,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    3
+   ],
+   "x": 3,
+   "y": 1,
+   "vista": true,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 12 febbraio. Quale di queste due cose è successa prima, quel giorno?\nA) ho visto un'esposizione di pittura\nB) ho strofinato la carrozzeria della vettura\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 9,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 0,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 2,
+   "y": 3,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 12 febbraio. Quale di queste due cose è successa prima, quel giorno?\nA) ho messo a posto i tiretti dello studio\nB) ho visto un'esposizione di pittura\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 10,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 0,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 3,
+   "y": 2,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 12 febbraio. Quale di queste due cose è successa prima, quel giorno?\nA) ho visto un'esposizione di pittura\nB) ho messo a posto i tiretti dello studio\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 11,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 0,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 1,
+   "y": 2,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 12 febbraio. Quale di queste due cose è successa prima, quel giorno?\nA) ho lavato la macchina\nB) ho riordinato i cassetti della scrivania\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 12,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 0,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 2,
+   "y": 1,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 12 febbraio. Quale di queste due cose è successa prima, quel giorno?\nA) ho riordinato i cassetti della scrivania\nB) ho lavato la macchina\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 13,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 0,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    0,
+    1
+   ],
+   "x": 0,
+   "y": 1,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 12 febbraio. Quale di queste due cose è successa prima, quel giorno?\nA) ho fotografato una chiesa\nB) ho lavato la macchina\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 14,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 0,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    0,
+    1
+   ],
+   "x": 1,
+   "y": 0,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 12 febbraio. Quale di queste due cose è successa prima, quel giorno?\nA) ho lavato la macchina\nB) ho fotografato una chiesa\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 15,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 0,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "vero",
+   "evento": "e26",
+   "si_in_A": true,
+   "giusta": "A",
+   "domanda": "Ripensa al 12 febbraio. Quel giorno ti è capitato questo: «ho visto un'esposizione di pittura»?\nA) sì\nB) no\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 16,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 0,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "vero",
+   "evento": "e16",
+   "si_in_A": false,
+   "giusta": "B",
+   "domanda": "Ripensa al 12 febbraio. Quel giorno ti è capitato questo: «ho ripreso con la reflex un santuario»?\nA) no\nB) sì\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 17,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 0,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "altro_giorno",
+   "evento": "e31",
+   "si_in_A": false,
+   "giusta": "A",
+   "domanda": "Ripensa al 12 febbraio. Quel giorno ti è capitato questo: «ho rassettato la roba nel mobile della camera»?\nA) no\nB) sì\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 18,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 0,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "mai",
+   "evento": "e17",
+   "si_in_A": true,
+   "giusta": "B",
+   "domanda": "Ripensa al 12 febbraio. Quel giorno ti è capitato questo: «ho colorato un'anfora di ceramica»?\nA) sì\nB) no\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 19,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 0,
+   "tipo": "racconto",
+   "forma": "-",
+   "pensiero": true,
+   "domanda": "Elenca in ordine le quattro cose che hai fatto il 12 febbraio.",
+   "id": 20,
+   "sovrapposta": false
+  },
+  {
+   "diario": 0,
+   "tipo": "racconto",
+   "forma": "-",
+   "pensiero": false,
+   "domanda": "Elenca in ordine le quattro cose che hai fatto il 12 febbraio.",
+   "id": 21,
+   "sovrapposta": false
+  },
+  {
+   "diario": 1,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    1
+   ],
+   "x": 0,
+   "y": 1,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 5 ottobre. Quale di queste due cose è successa prima, quel giorno?\nA) ho rassettato la roba nel mobile della camera\nB) ho ceduto a un compratore il sofà usato\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 22,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 1,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    1
+   ],
+   "x": 1,
+   "y": 0,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 5 ottobre. Quale di queste due cose è successa prima, quel giorno?\nA) ho ceduto a un compratore il sofà usato\nB) ho rassettato la roba nel mobile della camera\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 23,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 1,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 0,
+   "y": 2,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 5 ottobre. Quale di queste due cose è successa prima, quel giorno?\nA) ho rassettato la roba nel mobile della camera\nB) ho tolto le pieghe ai panni\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 24,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 1,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 2,
+   "y": 0,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 5 ottobre. Quale di queste due cose è successa prima, quel giorno?\nA) ho tolto le pieghe ai panni\nB) ho rassettato la roba nel mobile della camera\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 25,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 1,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    3
+   ],
+   "x": 0,
+   "y": 3,
+   "vista": false,
+   "distanza": 3,
+   "giusta": "A",
+   "domanda": "Ripensa al 5 ottobre. Quale di queste due cose è successa prima, quel giorno?\nA) ho rassettato la roba nel mobile della camera\nB) ho versato i soldi per la corrente\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 26,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 1,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    3
+   ],
+   "x": 3,
+   "y": 0,
+   "vista": false,
+   "distanza": 3,
+   "giusta": "B",
+   "domanda": "Ripensa al 5 ottobre. Quale di queste due cose è successa prima, quel giorno?\nA) ho versato i soldi per la corrente\nB) ho rassettato la roba nel mobile della camera\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 27,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 1,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 1,
+   "y": 2,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 5 ottobre. Quale di queste due cose è successa prima, quel giorno?\nA) ho ceduto a un compratore il sofà usato\nB) ho tolto le pieghe ai panni\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 28,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 1,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 2,
+   "y": 1,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 5 ottobre. Quale di queste due cose è successa prima, quel giorno?\nA) ho tolto le pieghe ai panni\nB) ho ceduto a un compratore il sofà usato\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 29,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 1,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    3
+   ],
+   "x": 1,
+   "y": 3,
+   "vista": true,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 5 ottobre. Quale di queste due cose è successa prima, quel giorno?\nA) ho ceduto a un compratore il sofà usato\nB) ho versato i soldi per la corrente\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 30,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 1,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    3
+   ],
+   "x": 3,
+   "y": 1,
+   "vista": true,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 5 ottobre. Quale di queste due cose è successa prima, quel giorno?\nA) ho versato i soldi per la corrente\nB) ho ceduto a un compratore il sofà usato\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 31,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 1,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 2,
+   "y": 3,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 5 ottobre. Quale di queste due cose è successa prima, quel giorno?\nA) ho tolto le pieghe ai panni\nB) ho versato i soldi per la corrente\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 32,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 1,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 3,
+   "y": 2,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 5 ottobre. Quale di queste due cose è successa prima, quel giorno?\nA) ho versato i soldi per la corrente\nB) ho tolto le pieghe ai panni\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 33,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 1,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    1,
+    3
+   ],
+   "x": 1,
+   "y": 3,
+   "vista": true,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 5 ottobre. Quale di queste due cose è successa prima, quel giorno?\nA) ho venduto il vecchio divano\nB) ho pagato la bolletta della luce\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 34,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 1,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    1,
+    3
+   ],
+   "x": 3,
+   "y": 1,
+   "vista": true,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 5 ottobre. Quale di queste due cose è successa prima, quel giorno?\nA) ho pagato la bolletta della luce\nB) ho venduto il vecchio divano\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 35,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 1,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 0,
+   "y": 2,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 5 ottobre. Quale di queste due cose è successa prima, quel giorno?\nA) ho sistemato l'armadio\nB) ho stirato le camicie\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 36,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 1,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 2,
+   "y": 0,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 5 ottobre. Quale di queste due cose è successa prima, quel giorno?\nA) ho stirato le camicie\nB) ho sistemato l'armadio\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 37,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 1,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "vero",
+   "evento": "e10",
+   "si_in_A": false,
+   "giusta": "B",
+   "domanda": "Ripensa al 5 ottobre. Quel giorno ti è capitato questo: «ho ceduto a un compratore il sofà usato»?\nA) no\nB) sì\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 38,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 1,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "vero",
+   "evento": "e06",
+   "si_in_A": true,
+   "giusta": "A",
+   "domanda": "Ripensa al 5 ottobre. Quel giorno ti è capitato questo: «ho tolto le pieghe ai panni»?\nA) sì\nB) no\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 39,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 1,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "altro_giorno",
+   "evento": "e26",
+   "si_in_A": true,
+   "giusta": "B",
+   "domanda": "Ripensa al 5 ottobre. Quel giorno ti è capitato questo: «ho visto un'esposizione di pittura»?\nA) sì\nB) no\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 40,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 1,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "mai",
+   "evento": "e48",
+   "si_in_A": false,
+   "giusta": "A",
+   "domanda": "Ripensa al 5 ottobre. Quel giorno ti è capitato questo: «ho chiesto un volume alla mediateca comunale»?\nA) no\nB) sì\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 41,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 1,
+   "tipo": "racconto",
+   "forma": "-",
+   "pensiero": true,
+   "domanda": "Elenca in ordine le quattro cose che hai fatto il 5 ottobre.",
+   "id": 42,
+   "sovrapposta": false
+  },
+  {
+   "diario": 1,
+   "tipo": "racconto",
+   "forma": "-",
+   "pensiero": false,
+   "domanda": "Elenca in ordine le quattro cose che hai fatto il 5 ottobre.",
+   "id": 43,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    1
+   ],
+   "x": 0,
+   "y": 1,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 21 giugno. Quale di queste due cose è successa prima, quel giorno?\nA) ho guardato i titoli delle notizie\nB) ho aspettato in coda allo sportello\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 44,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    1
+   ],
+   "x": 1,
+   "y": 0,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 21 giugno. Quale di queste due cose è successa prima, quel giorno?\nA) ho aspettato in coda allo sportello\nB) ho guardato i titoli delle notizie\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 45,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 0,
+   "y": 2,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 21 giugno. Quale di queste due cose è successa prima, quel giorno?\nA) ho guardato i titoli delle notizie\nB) ho fermato la perdita del lavello\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 46,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 2,
+   "y": 0,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 21 giugno. Quale di queste due cose è successa prima, quel giorno?\nA) ho fermato la perdita del lavello\nB) ho guardato i titoli delle notizie\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 47,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    3
+   ],
+   "x": 0,
+   "y": 3,
+   "vista": true,
+   "distanza": 3,
+   "giusta": "A",
+   "domanda": "Ripensa al 21 giugno. Quale di queste due cose è successa prima, quel giorno?\nA) ho guardato i titoli delle notizie\nB) ho riconsegnato l'utensile per forare al dirimpettaio\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 48,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    3
+   ],
+   "x": 3,
+   "y": 0,
+   "vista": true,
+   "distanza": 3,
+   "giusta": "B",
+   "domanda": "Ripensa al 21 giugno. Quale di queste due cose è successa prima, quel giorno?\nA) ho riconsegnato l'utensile per forare al dirimpettaio\nB) ho guardato i titoli delle notizie\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 49,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 1,
+   "y": 2,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 21 giugno. Quale di queste due cose è successa prima, quel giorno?\nA) ho aspettato in coda allo sportello\nB) ho fermato la perdita del lavello\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 50,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 2,
+   "y": 1,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 21 giugno. Quale di queste due cose è successa prima, quel giorno?\nA) ho fermato la perdita del lavello\nB) ho aspettato in coda allo sportello\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 51,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    3
+   ],
+   "x": 1,
+   "y": 3,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 21 giugno. Quale di queste due cose è successa prima, quel giorno?\nA) ho aspettato in coda allo sportello\nB) ho riconsegnato l'utensile per forare al dirimpettaio\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 52,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    3
+   ],
+   "x": 3,
+   "y": 1,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 21 giugno. Quale di queste due cose è successa prima, quel giorno?\nA) ho riconsegnato l'utensile per forare al dirimpettaio\nB) ho aspettato in coda allo sportello\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 53,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 2,
+   "y": 3,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 21 giugno. Quale di queste due cose è successa prima, quel giorno?\nA) ho fermato la perdita del lavello\nB) ho riconsegnato l'utensile per forare al dirimpettaio\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 54,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 3,
+   "y": 2,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 21 giugno. Quale di queste due cose è successa prima, quel giorno?\nA) ho riconsegnato l'utensile per forare al dirimpettaio\nB) ho fermato la perdita del lavello\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 55,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 1,
+   "y": 2,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 21 giugno. Quale di queste due cose è successa prima, quel giorno?\nA) ho fatto la fila in banca\nB) ho aggiustato il rubinetto\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 56,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 2,
+   "y": 1,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 21 giugno. Quale di queste due cose è successa prima, quel giorno?\nA) ho aggiustato il rubinetto\nB) ho fatto la fila in banca\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 57,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    0,
+    1
+   ],
+   "x": 0,
+   "y": 1,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 21 giugno. Quale di queste due cose è successa prima, quel giorno?\nA) ho letto il giornale\nB) ho fatto la fila in banca\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 58,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    0,
+    1
+   ],
+   "x": 1,
+   "y": 0,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 21 giugno. Quale di queste due cose è successa prima, quel giorno?\nA) ho fatto la fila in banca\nB) ho letto il giornale\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 59,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "vero",
+   "evento": "e02",
+   "si_in_A": false,
+   "giusta": "B",
+   "domanda": "Ripensa al 21 giugno. Quel giorno ti è capitato questo: «ho guardato i titoli delle notizie»?\nA) no\nB) sì\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 60,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "vero",
+   "evento": "e36",
+   "si_in_A": true,
+   "giusta": "A",
+   "domanda": "Ripensa al 21 giugno. Quel giorno ti è capitato questo: «ho fermato la perdita del lavello»?\nA) sì\nB) no\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 61,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "altro_giorno",
+   "evento": "e24",
+   "si_in_A": true,
+   "giusta": "B",
+   "domanda": "Ripensa al 21 giugno. Quel giorno ti è capitato questo: «ho accorciato il manto verde dietro casa»?\nA) sì\nB) no\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 62,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "mai",
+   "evento": "e41",
+   "si_in_A": false,
+   "giusta": "A",
+   "domanda": "Ripensa al 21 giugno. Quel giorno ti è capitato questo: «ho messo a dimora dei bulbi»?\nA) no\nB) sì\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 63,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "racconto",
+   "forma": "-",
+   "pensiero": true,
+   "domanda": "Elenca in ordine le quattro cose che hai fatto il 21 giugno.",
+   "id": 64,
+   "sovrapposta": false
+  },
+  {
+   "diario": 2,
+   "tipo": "racconto",
+   "forma": "-",
+   "pensiero": false,
+   "domanda": "Elenca in ordine le quattro cose che hai fatto il 21 giugno.",
+   "id": 65,
+   "sovrapposta": false
+  },
+  {
+   "diario": 3,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    1
+   ],
+   "x": 0,
+   "y": 1,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 27 luglio. Quale di queste due cose è successa prima, quel giorno?\nA) ho acquistato ortaggi dagli ambulanti in piazza\nB) ho riservato una seduta per curare i molari\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 66,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 3,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    1
+   ],
+   "x": 1,
+   "y": 0,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 27 luglio. Quale di queste due cose è successa prima, quel giorno?\nA) ho riservato una seduta per curare i molari\nB) ho acquistato ortaggi dagli ambulanti in piazza\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 67,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 3,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 0,
+   "y": 2,
+   "vista": true,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 27 luglio. Quale di queste due cose è successa prima, quel giorno?\nA) ho acquistato ortaggi dagli ambulanti in piazza\nB) ho abbozzato su carta le vie del rione\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 68,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 3,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 2,
+   "y": 0,
+   "vista": true,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 27 luglio. Quale di queste due cose è successa prima, quel giorno?\nA) ho abbozzato su carta le vie del rione\nB) ho acquistato ortaggi dagli ambulanti in piazza\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 69,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 3,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    3
+   ],
+   "x": 0,
+   "y": 3,
+   "vista": true,
+   "distanza": 3,
+   "giusta": "A",
+   "domanda": "Ripensa al 27 luglio. Quale di queste due cose è successa prima, quel giorno?\nA) ho acquistato ortaggi dagli ambulanti in piazza\nB) ho accorciato il manto verde dietro casa\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 70,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 3,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    3
+   ],
+   "x": 3,
+   "y": 0,
+   "vista": true,
+   "distanza": 3,
+   "giusta": "B",
+   "domanda": "Ripensa al 27 luglio. Quale di queste due cose è successa prima, quel giorno?\nA) ho accorciato il manto verde dietro casa\nB) ho acquistato ortaggi dagli ambulanti in piazza\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 71,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 3,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 1,
+   "y": 2,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 27 luglio. Quale di queste due cose è successa prima, quel giorno?\nA) ho riservato una seduta per curare i molari\nB) ho abbozzato su carta le vie del rione\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 72,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 3,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 2,
+   "y": 1,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 27 luglio. Quale di queste due cose è successa prima, quel giorno?\nA) ho abbozzato su carta le vie del rione\nB) ho riservato una seduta per curare i molari\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 73,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 3,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    3
+   ],
+   "x": 1,
+   "y": 3,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 27 luglio. Quale di queste due cose è successa prima, quel giorno?\nA) ho riservato una seduta per curare i molari\nB) ho accorciato il manto verde dietro casa\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 74,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 3,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    3
+   ],
+   "x": 3,
+   "y": 1,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 27 luglio. Quale di queste due cose è successa prima, quel giorno?\nA) ho accorciato il manto verde dietro casa\nB) ho riservato una seduta per curare i molari\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 75,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 3,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 2,
+   "y": 3,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 27 luglio. Quale di queste due cose è successa prima, quel giorno?\nA) ho abbozzato su carta le vie del rione\nB) ho accorciato il manto verde dietro casa\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 76,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 3,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 3,
+   "y": 2,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 27 luglio. Quale di queste due cose è successa prima, quel giorno?\nA) ho accorciato il manto verde dietro casa\nB) ho abbozzato su carta le vie del rione\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 77,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 3,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 0,
+   "y": 2,
+   "vista": true,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 27 luglio. Quale di queste due cose è successa prima, quel giorno?\nA) ho fatto la spesa al mercato\nB) ho disegnato una mappa del quartiere\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 78,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 3,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 2,
+   "y": 0,
+   "vista": true,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 27 luglio. Quale di queste due cose è successa prima, quel giorno?\nA) ho disegnato una mappa del quartiere\nB) ho fatto la spesa al mercato\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 79,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 3,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    1,
+    3
+   ],
+   "x": 1,
+   "y": 3,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 27 luglio. Quale di queste due cose è successa prima, quel giorno?\nA) ho prenotato il dentista\nB) ho tagliato l'erba del giardino\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 80,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 3,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    1,
+    3
+   ],
+   "x": 3,
+   "y": 1,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 27 luglio. Quale di queste due cose è successa prima, quel giorno?\nA) ho tagliato l'erba del giardino\nB) ho prenotato il dentista\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 81,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 3,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "vero",
+   "evento": "e15",
+   "si_in_A": true,
+   "giusta": "A",
+   "domanda": "Ripensa al 27 luglio. Quel giorno ti è capitato questo: «ho riservato una seduta per curare i molari»?\nA) sì\nB) no\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 82,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 3,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "vero",
+   "evento": "e04",
+   "si_in_A": false,
+   "giusta": "B",
+   "domanda": "Ripensa al 27 luglio. Quel giorno ti è capitato questo: «ho acquistato ortaggi dagli ambulanti in piazza»?\nA) no\nB) sì\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 83,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 3,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "altro_giorno",
+   "evento": "e27",
+   "si_in_A": false,
+   "giusta": "A",
+   "domanda": "Ripensa al 27 luglio. Quel giorno ti è capitato questo: «ho mosso torri e cavalli sulla tavola a quadretti»?\nA) no\nB) sì\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 84,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 3,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "mai",
+   "evento": "e44",
+   "si_in_A": true,
+   "giusta": "B",
+   "domanda": "Ripensa al 27 luglio. Quel giorno ti è capitato questo: «ho fatto brillare le calzature»?\nA) sì\nB) no\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 85,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 3,
+   "tipo": "racconto",
+   "forma": "-",
+   "pensiero": true,
+   "domanda": "Elenca in ordine le quattro cose che hai fatto il 27 luglio.",
+   "id": 86,
+   "sovrapposta": false
+  },
+  {
+   "diario": 3,
+   "tipo": "racconto",
+   "forma": "-",
+   "pensiero": false,
+   "domanda": "Elenca in ordine le quattro cose che hai fatto il 27 luglio.",
+   "id": 87,
+   "sovrapposta": false
+  },
+  {
+   "diario": 4,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    1
+   ],
+   "x": 0,
+   "y": 1,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 3 aprile. Quale di queste due cose è successa prima, quel giorno?\nA) ho memorizzato gli accordi di un motivo\nB) ho installato gli ultimi update sul PC\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 88,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 4,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    1
+   ],
+   "x": 1,
+   "y": 0,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 3 aprile. Quale di queste due cose è successa prima, quel giorno?\nA) ho installato gli ultimi update sul PC\nB) ho memorizzato gli accordi di un motivo\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 89,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 4,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 0,
+   "y": 2,
+   "vista": true,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 3 aprile. Quale di queste due cose è successa prima, quel giorno?\nA) ho memorizzato gli accordi di un motivo\nB) ho rilevato la tensione arteriosa\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 90,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 4,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 2,
+   "y": 0,
+   "vista": true,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 3 aprile. Quale di queste due cose è successa prima, quel giorno?\nA) ho rilevato la tensione arteriosa\nB) ho memorizzato gli accordi di un motivo\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 91,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 4,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    3
+   ],
+   "x": 0,
+   "y": 3,
+   "vista": true,
+   "distanza": 3,
+   "giusta": "A",
+   "domanda": "Ripensa al 3 aprile. Quale di queste due cose è successa prima, quel giorno?\nA) ho memorizzato gli accordi di un motivo\nB) ho mosso torri e cavalli sulla tavola a quadretti\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 92,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 4,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    3
+   ],
+   "x": 3,
+   "y": 0,
+   "vista": true,
+   "distanza": 3,
+   "giusta": "B",
+   "domanda": "Ripensa al 3 aprile. Quale di queste due cose è successa prima, quel giorno?\nA) ho mosso torri e cavalli sulla tavola a quadretti\nB) ho memorizzato gli accordi di un motivo\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 93,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 4,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 1,
+   "y": 2,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 3 aprile. Quale di queste due cose è successa prima, quel giorno?\nA) ho installato gli ultimi update sul PC\nB) ho rilevato la tensione arteriosa\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 94,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 4,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 2,
+   "y": 1,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 3 aprile. Quale di queste due cose è successa prima, quel giorno?\nA) ho rilevato la tensione arteriosa\nB) ho installato gli ultimi update sul PC\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 95,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 4,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    3
+   ],
+   "x": 1,
+   "y": 3,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 3 aprile. Quale di queste due cose è successa prima, quel giorno?\nA) ho installato gli ultimi update sul PC\nB) ho mosso torri e cavalli sulla tavola a quadretti\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 96,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 4,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    3
+   ],
+   "x": 3,
+   "y": 1,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 3 aprile. Quale di queste due cose è successa prima, quel giorno?\nA) ho mosso torri e cavalli sulla tavola a quadretti\nB) ho installato gli ultimi update sul PC\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 97,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 4,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 2,
+   "y": 3,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 3 aprile. Quale di queste due cose è successa prima, quel giorno?\nA) ho rilevato la tensione arteriosa\nB) ho mosso torri e cavalli sulla tavola a quadretti\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 98,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 4,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 3,
+   "y": 2,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 3 aprile. Quale di queste due cose è successa prima, quel giorno?\nA) ho mosso torri e cavalli sulla tavola a quadretti\nB) ho rilevato la tensione arteriosa\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 99,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 4,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 2,
+   "y": 3,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 3 aprile. Quale di queste due cose è successa prima, quel giorno?\nA) ho misurato la pressione\nB) ho giocato a scacchi\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 100,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 4,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 3,
+   "y": 2,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 3 aprile. Quale di queste due cose è successa prima, quel giorno?\nA) ho giocato a scacchi\nB) ho misurato la pressione\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 101,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 4,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 1,
+   "y": 2,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 3 aprile. Quale di queste due cose è successa prima, quel giorno?\nA) ho aggiornato il computer\nB) ho misurato la pressione\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 102,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 4,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 2,
+   "y": 1,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 3 aprile. Quale di queste due cose è successa prima, quel giorno?\nA) ho misurato la pressione\nB) ho aggiornato il computer\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 103,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 4,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "vero",
+   "evento": "e27",
+   "si_in_A": false,
+   "giusta": "B",
+   "domanda": "Ripensa al 3 aprile. Quel giorno ti è capitato questo: «ho mosso torri e cavalli sulla tavola a quadretti»?\nA) no\nB) sì\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 104,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 4,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "vero",
+   "evento": "e18",
+   "si_in_A": true,
+   "giusta": "A",
+   "domanda": "Ripensa al 3 aprile. Quel giorno ti è capitato questo: «ho memorizzato gli accordi di un motivo»?\nA) sì\nB) no\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 105,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 4,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "altro_giorno",
+   "evento": "e39",
+   "si_in_A": true,
+   "giusta": "B",
+   "domanda": "Ripensa al 3 aprile. Quel giorno ti è capitato questo: «ho affidato giacche e gonne al pulisecco»?\nA) sì\nB) no\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 106,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 4,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "mai",
+   "evento": "e47",
+   "si_in_A": false,
+   "giusta": "A",
+   "domanda": "Ripensa al 3 aprile. Quel giorno ti è capitato questo: «ho realizzato un giocattolo da far volare al vento»?\nA) no\nB) sì\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 107,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 4,
+   "tipo": "racconto",
+   "forma": "-",
+   "pensiero": true,
+   "domanda": "Elenca in ordine le quattro cose che hai fatto il 3 aprile.",
+   "id": 108,
+   "sovrapposta": false
+  },
+  {
+   "diario": 4,
+   "tipo": "racconto",
+   "forma": "-",
+   "pensiero": false,
+   "domanda": "Elenca in ordine le quattro cose che hai fatto il 3 aprile.",
+   "id": 109,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    1
+   ],
+   "x": 0,
+   "y": 1,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 7 dicembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho tolto tutto dal locale sotterraneo\nB) ho messo una camera d'aria fresca sulle due ruote\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 110,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    1
+   ],
+   "x": 1,
+   "y": 0,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 7 dicembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho messo una camera d'aria fresca sulle due ruote\nB) ho tolto tutto dal locale sotterraneo\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 111,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 0,
+   "y": 2,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 7 dicembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho tolto tutto dal locale sotterraneo\nB) ho lasciato un memo parlato in segreteria\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 112,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 2,
+   "y": 0,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 7 dicembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho lasciato un memo parlato in segreteria\nB) ho tolto tutto dal locale sotterraneo\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 113,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    3
+   ],
+   "x": 0,
+   "y": 3,
+   "vista": true,
+   "distanza": 3,
+   "giusta": "A",
+   "domanda": "Ripensa al 7 dicembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho tolto tutto dal locale sotterraneo\nB) ho bagnato i fiori sul terrazzo\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 114,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    3
+   ],
+   "x": 3,
+   "y": 0,
+   "vista": true,
+   "distanza": 3,
+   "giusta": "B",
+   "domanda": "Ripensa al 7 dicembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho bagnato i fiori sul terrazzo\nB) ho tolto tutto dal locale sotterraneo\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 115,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 1,
+   "y": 2,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 7 dicembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho messo una camera d'aria fresca sulle due ruote\nB) ho lasciato un memo parlato in segreteria\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 116,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 2,
+   "y": 1,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 7 dicembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho lasciato un memo parlato in segreteria\nB) ho messo una camera d'aria fresca sulle due ruote\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 117,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    3
+   ],
+   "x": 1,
+   "y": 3,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 7 dicembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho messo una camera d'aria fresca sulle due ruote\nB) ho bagnato i fiori sul terrazzo\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 118,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    3
+   ],
+   "x": 3,
+   "y": 1,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 7 dicembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho bagnato i fiori sul terrazzo\nB) ho messo una camera d'aria fresca sulle due ruote\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 119,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 2,
+   "y": 3,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 7 dicembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho lasciato un memo parlato in segreteria\nB) ho bagnato i fiori sul terrazzo\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 120,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 3,
+   "y": 2,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 7 dicembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho bagnato i fiori sul terrazzo\nB) ho lasciato un memo parlato in segreteria\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 121,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 2,
+   "y": 3,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 7 dicembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho registrato un messaggio vocale\nB) ho innaffiato le piante\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 122,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 3,
+   "y": 2,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 7 dicembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho innaffiato le piante\nB) ho registrato un messaggio vocale\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 123,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 0,
+   "y": 2,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 7 dicembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho svuotato la cantina\nB) ho registrato un messaggio vocale\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 124,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 2,
+   "y": 0,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 7 dicembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho registrato un messaggio vocale\nB) ho svuotato la cantina\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 125,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "vero",
+   "evento": "e38",
+   "si_in_A": true,
+   "giusta": "A",
+   "domanda": "Ripensa al 7 dicembre. Quel giorno ti è capitato questo: «ho tolto tutto dal locale sotterraneo»?\nA) sì\nB) no\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 126,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "vero",
+   "evento": "e01",
+   "si_in_A": false,
+   "giusta": "B",
+   "domanda": "Ripensa al 7 dicembre. Quel giorno ti è capitato questo: «ho bagnato i fiori sul terrazzo»?\nA) no\nB) sì\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 127,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "altro_giorno",
+   "evento": "e36",
+   "si_in_A": false,
+   "giusta": "A",
+   "domanda": "Ripensa al 7 dicembre. Quel giorno ti è capitato questo: «ho fermato la perdita del lavello»?\nA) no\nB) sì\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 128,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "mai",
+   "evento": "e14",
+   "si_in_A": true,
+   "giusta": "B",
+   "domanda": "Ripensa al 7 dicembre. Quel giorno ti è capitato questo: «ho fissato un ripiano al muro»?\nA) sì\nB) no\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 129,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "racconto",
+   "forma": "-",
+   "pensiero": true,
+   "domanda": "Elenca in ordine le quattro cose che hai fatto il 7 dicembre.",
+   "id": 130,
+   "sovrapposta": false
+  },
+  {
+   "diario": 5,
+   "tipo": "racconto",
+   "forma": "-",
+   "pensiero": false,
+   "domanda": "Elenca in ordine le quattro cose che hai fatto il 7 dicembre.",
+   "id": 131,
+   "sovrapposta": false
+  },
+  {
+   "diario": 6,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    1
+   ],
+   "x": 0,
+   "y": 1,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 23 settembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho messo insieme mille tessere di un'immagine\nB) ho infornato una crostata\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 132,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 6,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    1
+   ],
+   "x": 1,
+   "y": 0,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 23 settembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho infornato una crostata\nB) ho messo insieme mille tessere di un'immagine\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 133,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 6,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 0,
+   "y": 2,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 23 settembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho messo insieme mille tessere di un'immagine\nB) ho consegnato una scatola al corriere\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 134,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 6,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 2,
+   "y": 0,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 23 settembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho consegnato una scatola al corriere\nB) ho messo insieme mille tessere di un'immagine\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 135,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 6,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    3
+   ],
+   "x": 0,
+   "y": 3,
+   "vista": true,
+   "distanza": 3,
+   "giusta": "A",
+   "domanda": "Ripensa al 23 settembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho messo insieme mille tessere di un'immagine\nB) ho affidato giacche e gonne al pulisecco\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 136,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 6,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    3
+   ],
+   "x": 3,
+   "y": 0,
+   "vista": true,
+   "distanza": 3,
+   "giusta": "B",
+   "domanda": "Ripensa al 23 settembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho affidato giacche e gonne al pulisecco\nB) ho messo insieme mille tessere di un'immagine\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 137,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 6,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 1,
+   "y": 2,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 23 settembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho infornato una crostata\nB) ho consegnato una scatola al corriere\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 138,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 6,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 2,
+   "y": 1,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 23 settembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho consegnato una scatola al corriere\nB) ho infornato una crostata\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 139,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 6,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    3
+   ],
+   "x": 1,
+   "y": 3,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 23 settembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho infornato una crostata\nB) ho affidato giacche e gonne al pulisecco\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 140,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 6,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    3
+   ],
+   "x": 3,
+   "y": 1,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 23 settembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho affidato giacche e gonne al pulisecco\nB) ho infornato una crostata\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 141,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 6,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 2,
+   "y": 3,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 23 settembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho consegnato una scatola al corriere\nB) ho affidato giacche e gonne al pulisecco\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 142,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 6,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 3,
+   "y": 2,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 23 settembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho affidato giacche e gonne al pulisecco\nB) ho consegnato una scatola al corriere\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 143,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 6,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 2,
+   "y": 3,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 23 settembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho spedito un pacco\nB) ho portato i vestiti in lavanderia\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 144,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 6,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 3,
+   "y": 2,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 23 settembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho portato i vestiti in lavanderia\nB) ho spedito un pacco\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 145,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 6,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 0,
+   "y": 2,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 23 settembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho fatto un puzzle\nB) ho spedito un pacco\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 146,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 6,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 2,
+   "y": 0,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 23 settembre. Quale di queste due cose è successa prima, quel giorno?\nA) ho spedito un pacco\nB) ho fatto un puzzle\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 147,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 6,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "vero",
+   "evento": "e39",
+   "si_in_A": true,
+   "giusta": "A",
+   "domanda": "Ripensa al 23 settembre. Quel giorno ti è capitato questo: «ho affidato giacche e gonne al pulisecco»?\nA) sì\nB) no\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 148,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 6,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "vero",
+   "evento": "e29",
+   "si_in_A": false,
+   "giusta": "B",
+   "domanda": "Ripensa al 23 settembre. Quel giorno ti è capitato questo: «ho infornato una crostata»?\nA) no\nB) sì\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 149,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 6,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "altro_giorno",
+   "evento": "e06",
+   "si_in_A": false,
+   "giusta": "A",
+   "domanda": "Ripensa al 23 settembre. Quel giorno ti è capitato questo: «ho tolto le pieghe ai panni»?\nA) no\nB) sì\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 150,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 6,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "mai",
+   "evento": "e33",
+   "si_in_A": true,
+   "giusta": "B",
+   "domanda": "Ripensa al 23 settembre. Quel giorno ti è capitato questo: «ho recuperato dall'ottico la mia montatura fresca»?\nA) sì\nB) no\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 151,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 6,
+   "tipo": "racconto",
+   "forma": "-",
+   "pensiero": true,
+   "domanda": "Elenca in ordine le quattro cose che hai fatto il 23 settembre.",
+   "id": 152,
+   "sovrapposta": false
+  },
+  {
+   "diario": 6,
+   "tipo": "racconto",
+   "forma": "-",
+   "pensiero": false,
+   "domanda": "Elenca in ordine le quattro cose che hai fatto il 23 settembre.",
+   "id": 153,
+   "sovrapposta": false
+  },
+  {
+   "diario": 7,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    1
+   ],
+   "x": 0,
+   "y": 1,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 16 agosto. Quale di queste due cose è successa prima, quel giorno?\nA) ho frugato in casa per ritrovare quelle della porta\nB) ho ritrovato un antico collega del liceo\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 154,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 7,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    1
+   ],
+   "x": 1,
+   "y": 0,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 16 agosto. Quale di queste due cose è successa prima, quel giorno?\nA) ho ritrovato un antico collega del liceo\nB) ho frugato in casa per ritrovare quelle della porta\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 155,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 7,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 0,
+   "y": 2,
+   "vista": true,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 16 agosto. Quale di queste due cose è successa prima, quel giorno?\nA) ho frugato in casa per ritrovare quelle della porta\nB) ho trasposto in italiano una specialità parigina\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 156,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 7,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    2
+   ],
+   "x": 2,
+   "y": 0,
+   "vista": true,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 16 agosto. Quale di queste due cose è successa prima, quel giorno?\nA) ho trasposto in italiano una specialità parigina\nB) ho frugato in casa per ritrovare quelle della porta\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 157,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 7,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    3
+   ],
+   "x": 0,
+   "y": 3,
+   "vista": true,
+   "distanza": 3,
+   "giusta": "A",
+   "domanda": "Ripensa al 16 agosto. Quale di queste due cose è successa prima, quel giorno?\nA) ho frugato in casa per ritrovare quelle della porta\nB) ho speso soldi per un paracqua\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 158,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 7,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    0,
+    3
+   ],
+   "x": 3,
+   "y": 0,
+   "vista": true,
+   "distanza": 3,
+   "giusta": "B",
+   "domanda": "Ripensa al 16 agosto. Quale di queste due cose è successa prima, quel giorno?\nA) ho speso soldi per un paracqua\nB) ho frugato in casa per ritrovare quelle della porta\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 159,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 7,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 1,
+   "y": 2,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 16 agosto. Quale di queste due cose è successa prima, quel giorno?\nA) ho ritrovato un antico collega del liceo\nB) ho trasposto in italiano una specialità parigina\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 160,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 7,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    2
+   ],
+   "x": 2,
+   "y": 1,
+   "vista": true,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 16 agosto. Quale di queste due cose è successa prima, quel giorno?\nA) ho trasposto in italiano una specialità parigina\nB) ho ritrovato un antico collega del liceo\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 161,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 7,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    3
+   ],
+   "x": 1,
+   "y": 3,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "A",
+   "domanda": "Ripensa al 16 agosto. Quale di queste due cose è successa prima, quel giorno?\nA) ho ritrovato un antico collega del liceo\nB) ho speso soldi per un paracqua\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 162,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 7,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    1,
+    3
+   ],
+   "x": 3,
+   "y": 1,
+   "vista": false,
+   "distanza": 2,
+   "giusta": "B",
+   "domanda": "Ripensa al 16 agosto. Quale di queste due cose è successa prima, quel giorno?\nA) ho speso soldi per un paracqua\nB) ho ritrovato un antico collega del liceo\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 163,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 7,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 2,
+   "y": 3,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 16 agosto. Quale di queste due cose è successa prima, quel giorno?\nA) ho trasposto in italiano una specialità parigina\nB) ho speso soldi per un paracqua\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 164,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 7,
+   "tipo": "ordine",
+   "forma": "T",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 3,
+   "y": 2,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 16 agosto. Quale di queste due cose è successa prima, quel giorno?\nA) ho speso soldi per un paracqua\nB) ho trasposto in italiano una specialità parigina\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 165,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 7,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    0,
+    3
+   ],
+   "x": 0,
+   "y": 3,
+   "vista": true,
+   "distanza": 3,
+   "giusta": "A",
+   "domanda": "Ripensa al 16 agosto. Quale di queste due cose è successa prima, quel giorno?\nA) ho cercato le chiavi perse\nB) ho comprato un ombrello\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 166,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 7,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    0,
+    3
+   ],
+   "x": 3,
+   "y": 0,
+   "vista": true,
+   "distanza": 3,
+   "giusta": "B",
+   "domanda": "Ripensa al 16 agosto. Quale di queste due cose è successa prima, quel giorno?\nA) ho comprato un ombrello\nB) ho cercato le chiavi perse\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 167,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 7,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 2,
+   "y": 3,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "A",
+   "domanda": "Ripensa al 16 agosto. Quale di queste due cose è successa prima, quel giorno?\nA) ho tradotto una ricetta dal francese\nB) ho comprato un ombrello\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 168,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 7,
+   "tipo": "ordine",
+   "forma": "C",
+   "coppia": [
+    2,
+    3
+   ],
+   "x": 3,
+   "y": 2,
+   "vista": false,
+   "distanza": 1,
+   "giusta": "B",
+   "domanda": "Ripensa al 16 agosto. Quale di queste due cose è successa prima, quel giorno?\nA) ho comprato un ombrello\nB) ho tradotto una ricetta dal francese\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 169,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 7,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "vero",
+   "evento": "e30",
+   "si_in_A": true,
+   "giusta": "A",
+   "domanda": "Ripensa al 16 agosto. Quel giorno ti è capitato questo: «ho frugato in casa per ritrovare quelle della porta»?\nA) sì\nB) no\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 170,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 7,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "vero",
+   "evento": "e37",
+   "si_in_A": false,
+   "giusta": "B",
+   "domanda": "Ripensa al 16 agosto. Quel giorno ti è capitato questo: «ho trasposto in italiano una specialità parigina»?\nA) no\nB) sì\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 171,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 7,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "altro_giorno",
+   "evento": "e04",
+   "si_in_A": false,
+   "giusta": "A",
+   "domanda": "Ripensa al 16 agosto. Quel giorno ti è capitato questo: «ho acquistato ortaggi dagli ambulanti in piazza»?\nA) no\nB) sì\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 172,
+   "pensiero": true,
+   "sovrapposta": true
+  },
+  {
+   "diario": 7,
+   "tipo": "sino",
+   "forma": "T",
+   "sino": "mai",
+   "evento": "e08",
+   "si_in_A": true,
+   "giusta": "B",
+   "domanda": "Ripensa al 16 agosto. Quel giorno ti è capitato questo: «ho accompagnato il cucciolo dal dottore degli animali»?\nA) sì\nB) no\nRispondi alla fine con una sola lettera: A oppure B.",
+   "id": 173,
+   "pensiero": true,
+   "sovrapposta": false
+  },
+  {
+   "diario": 7,
+   "tipo": "racconto",
+   "forma": "-",
+   "pensiero": true,
+   "domanda": "Elenca in ordine le quattro cose che hai fatto il 16 agosto.",
+   "id": 174,
+   "sovrapposta": false
+  },
+  {
+   "diario": 7,
+   "tipo": "racconto",
+   "forma": "-",
+   "pensiero": false,
+   "domanda": "Elenca in ordine le quattro cose che hai fatto il 16 agosto.",
+   "id": 175,
+   "sovrapposta": false
+  }
+ ],
+ "aritmetica": [
+  {
+   "domanda": "Quanto fa 17 per 11 più 16? Dai il risultato come numero.",
+   "risposta": 203
+  },
+  {
+   "domanda": "Sara ha 170 figurine e le divide in parti uguali tra 10 amici, poi ne aggiunge 14 a ciascuna parte. Quante figurine ha ogni amico?",
+   "risposta": 31
+  },
+  {
+   "domanda": "Quanto fa 21 per 6 più 27? Dai il risultato come numero.",
+   "risposta": 153
+  },
+  {
+   "domanda": "Elena ha 258 matite e le divide in parti uguali tra 6 amici, poi ne aggiunge 17 a ciascuna parte. Quante matite ha ogni amico?",
+   "risposta": 60
+  },
+  {
+   "domanda": "Quanto fa 44 per 4 più 23? Dai il risultato come numero.",
+   "risposta": 199
+  },
+  {
+   "domanda": "Luca ha 48 figurine e le divide in parti uguali tra 4 amici, poi ne aggiunge 10 a ciascuna parte. Quante figurine ha ogni amico?",
+   "risposta": 22
+  },
+  {
+   "domanda": "Quanto fa 46 per 6 più 13? Dai il risultato come numero.",
+   "risposta": 289
+  },
+  {
+   "domanda": "Luca ha 240 matite e le divide in parti uguali tra 8 amici, poi ne aggiunge 5 a ciascuna parte. Quante matite ha ogni amico?",
+   "risposta": 35
+  },
+  {
+   "domanda": "Quanto fa 49 per 8 più 13? Dai il risultato come numero.",
+   "risposta": 405
+  },
+  {
+   "domanda": "Paolo ha 208 figurine e le divide in parti uguali tra 8 amici, poi ne aggiunge 22 a ciascuna parte. Quante figurine ha ogni amico?",
+   "risposta": 48
+  },
+  {
+   "domanda": "Quanto fa 25 per 5 più 15? Dai il risultato come numero.",
+   "risposta": 140
+  },
+  {
+   "domanda": "Luca ha 360 biglie e le divide in parti uguali tra 8 amici, poi ne aggiunge 25 a ciascuna parte. Quante biglie ha ogni amico?",
+   "risposta": 70
+  }
+ ],
+ "radici_C": {
+  "e01": [
+   "^piante",
+   "innaf"
+  ],
+  "e02": [
+   "#legg",
+   "^giorna",
+   "giorn"
+  ],
+  "e03": [
+   "^lampa",
+   "lampa",
+   "ripar"
+  ],
+  "e04": [
+   "^merca",
+   "merca"
+  ],
+  "e05": [
+   "#pag",
+   "^bollet",
+   "bolle",
+   "luce"
+  ],
+  "e06": [
+   "#stir",
+   "^camic",
+   "camic"
+  ],
+  "e07": [
+   "#scriv",
+   "^scrivan",
+   "casse"
+  ],
+  "e08": [
+   "^veterinar",
+   "cane",
+   "veter"
+  ],
+  "e09": [
+   "#bici",
+   "^bici",
+   "cambi",
+   "gomma"
+  ],
+  "e10": [
+   "#vend",
+   "^diva",
+   "divan"
+  ],
+  "e11": [
+   "#frig",
+   "#pul",
+   "^frigorife"
+  ],
+  "e12": [
+   "^ombrel",
+   "ombre"
+  ],
+  "e13": [
+   "#disc",
+   "^jazz",
+   "ascol",
+   "jazz"
+  ],
+  "e14": [
+   "#mont",
+   "^menso",
+   "menso"
+  ],
+  "e15": [
+   "#dent",
+   "^dentis",
+   "preno"
+  ],
+  "e16": [
+   "^chie",
+   "chies"
+  ],
+  "e17": [
+   "#ping",
+   "^vaso",
+   "vaso"
+  ],
+  "e18": [
+   "^chitar",
+   "canzo",
+   "chita",
+   "impar"
+  ],
+  "e19": [
+   "^trapa",
+   "resti",
+   "trapa",
+   "vicin"
+  ],
+  "e20": [
+   "#lav",
+   "^macchi",
+   "macch"
+  ],
+  "e21": [
+   "^puzz",
+   "puzzl"
+  ],
+  "e22": [
+   "#cuc",
+   "^botto",
+   "botto"
+  ],
+  "e23": [
+   "#pacc",
+   "^pacc",
+   "spedi"
+  ],
+  "e24": [
+   "^erba",
+   "erba",
+   "giard",
+   "tagli"
+  ],
+  "e25": [
+   "^comput",
+   "aggio",
+   "compu"
+  ],
+  "e26": [
+   "^most",
+   "mostr",
+   "quadr"
+  ],
+  "e27": [
+   "#gioc",
+   "^scacc",
+   "scacc"
+  ],
+  "e28": [
+   "^benzi",
+   "benzi"
+  ],
+  "e29": [
+   "^tort",
+   "prepa",
+   "torta"
+  ],
+  "e30": [
+   "#perd",
+   "#ricerc",
+   "^chiav",
+   "chiav"
+  ],
+  "e31": [
+   "^armad",
+   "armad",
+   "siste"
+  ],
+  "e32": [
+   "^francobol"
+  ],
+  "e33": [
+   "#nuov",
+   "^occhia",
+   "occhi",
+   "ritir"
+  ],
+  "e34": [
+   "^mapp",
+   "diseg",
+   "mappa",
+   "quart"
+  ],
+  "e35": [
+   "^stampa",
+   "stamp"
+  ],
+  "e36": [
+   "^rubinet",
+   "aggiu",
+   "rubin"
+  ],
+  "e37": [
+   "#tradu",
+   "^france",
+   "ricet"
+  ],
+  "e38": [
+   "#vuot",
+   "^canti",
+   "canti"
+  ],
+  "e39": [
+   "^lavander"
+  ],
+  "e40": [
+   "^identi",
+   "ident",
+   "rinno"
+  ],
+  "e41": [
+   "^tulipa",
+   "tulip"
+  ],
+  "e42": [
+   "^pressio",
+   "misur",
+   "press"
+  ],
+  "e43": [
+   "^compag",
+   "compa",
+   "incon",
+   "scuol"
+  ],
+  "e44": [
+   "^scarp",
+   "scarp"
+  ],
+  "e45": [
+   "#banc",
+   "^banca",
+   "fila"
+  ],
+  "e46": [
+   "#voc",
+   "^vocal",
+   "messa",
+   "regis"
+  ],
+  "e47": [
+   "^aquilo",
+   "aquil",
+   "costr"
+  ],
+  "e48": [
+   "#libr",
+   "^bibliote",
+   "bibli",
+   "prest"
+  ]
+ },
+ "radici_CS": {
+  "e01": [
+   "^piante",
+   "ficus",
+   "innaf",
+   "irrig",
+   "orchi"
+  ],
+  "e02": [
+   "#legg",
+   "^giorna",
+   "giorn",
+   "quoti",
+   "sfogl"
+  ],
+  "e03": [
+   "^lampa",
+   "abat",
+   "funzi",
+   "jour",
+   "lampa",
+   "rimes",
+   "ripar"
+  ],
+  "e04": [
+   "^merca",
+   "banca",
+   "frutt",
+   "merca",
+   "verdu"
+  ],
+  "e05": [
+   "#pag",
+   "^bollet",
+   "bolle",
+   "conto",
+   "luce",
+   "salda"
+  ],
+  "e06": [
+   "#stir",
+   "^camic",
+   "camic",
+   "ferro"
+  ],
+  "e07": [
+   "#scriv",
+   "^scrivan",
+   "butta",
+   "carte",
+   "casse",
+   "inuti",
+   "mobil",
+   "uffic"
+  ],
+  "e08": [
+   "^veterinar",
+   "ambul",
+   "barbo",
+   "cane",
+   "condo",
+   "veter"
+  ],
+  "e09": [
+   "#bici",
+   "^bici",
+   "bike",
+   "cambi",
+   "coper",
+   "forat",
+   "gomma",
+   "mount"
+  ],
+  "e10": [
+   "#vend",
+   "^diva",
+   "canap",
+   "consu",
+   "divan",
+   "piazz"
+  ],
+  "e11": [
+   "#frig",
+   "#pul",
+   "^frigorife",
+   "cibo",
+   "dove",
+   "ripia",
+   "sgras",
+   "tengo"
+  ],
+  "e12": [
+   "^ombrel",
+   "acqui",
+   "ombre",
+   "parap"
+  ],
+  "e13": [
+   "#disc",
+   "^jazz",
+   "ascol",
+   "jazz",
+   "swing",
+   "vinil"
+  ],
+  "e14": [
+   "#mont",
+   "^menso",
+   "asse",
+   "menso",
+   "sopra",
+   "tasse"
+  ],
+  "e15": [
+   "#dent",
+   "^dentis",
+   "chiam",
+   "odont",
+   "preno"
+  ],
+  "e16": [
+   "^chie",
+   "basil",
+   "chies",
+   "scatt"
+  ],
+  "e17": [
+   "#ping",
+   "^vaso",
+   "brocc",
+   "cocci",
+   "vaso",
+   "verni"
+  ],
+  "e18": [
+   "^chitar",
+   "brano",
+   "canzo",
+   "chita",
+   "corde",
+   "impar"
+  ],
+  "e19": [
+   "^trapa",
+   "abita",
+   "accan",
+   "avvit",
+   "resti",
+   "ripor",
+   "trapa",
+   "vicin"
+  ],
+  "e20": [
+   "#lav",
+   "^macchi",
+   "auto",
+   "macch",
+   "secch",
+   "spugn",
+   "strig"
+  ],
+  "e21": [
+   "^puzz",
+   "compl",
+   "puzzl",
+   "rompi",
+   "tavol"
+  ],
+  "e22": [
+   "#cuc",
+   "^botto",
+   "botto",
+   "gance",
+   "giubb",
+   "riapp"
+  ],
+  "e23": [
+   "#pacc",
+   "^pacc",
+   "invia",
+   "plico",
+   "poste",
+   "spedi"
+  ],
+  "e24": [
+   "^erba",
+   "erba",
+   "falci",
+   "giard",
+   "prato",
+   "tagli"
+  ],
+  "e25": [
+   "^comput",
+   "aggio",
+   "compu",
+   "patch",
+   "scari"
+  ],
+  "e26": [
+   "^most",
+   "arte",
+   "galle",
+   "girat",
+   "mostr",
+   "quadr"
+  ],
+  "e27": [
+   "#gioc",
+   "^scacc",
+   "alfie",
+   "parti",
+   "pedon",
+   "scacc"
+  ],
+  "e28": [
+   "^benzi",
+   "benzi",
+   "riemp",
+   "serba"
+  ],
+  "e29": [
+   "^tort",
+   "dolce",
+   "prepa",
+   "sforn",
+   "torta"
+  ],
+  "e30": [
+   "#apr",
+   "#perd",
+   "#ricerc",
+   "^chiav",
+   "borsa",
+   "chiav",
+   "porto",
+   "rovis"
+  ],
+  "e31": [
+   "^armad",
+   "armad",
+   "guard",
+   "siste"
+  ],
+  "e32": [
+   "^francobol",
+   "affra",
+   "buste",
+   "euro"
+  ],
+  "e33": [
+   "#nuov",
+   "#ved",
+   "^occhia",
+   "andat",
+   "occhi",
+   "optom",
+   "ritir"
+  ],
+  "e34": [
+   "^mapp",
+   "carti",
+   "diseg",
+   "mappa",
+   "quart",
+   "schiz",
+   "zona"
+  ],
+  "e35": [
+   "^stampa",
+   "copie",
+   "istan",
+   "prodo",
+   "stamp"
+  ],
+  "e36": [
+   "^rubinet",
+   "aggiu",
+   "guarn",
+   "rubin"
+  ],
+  "e37": [
+   "#tradu",
+   "^france",
+   "decif",
+   "menù",
+   "ricet",
+   "trans",
+   "vocab"
+  ],
+  "e38": [
+   "#vuot",
+   "^canti",
+   "canti",
+   "semin",
+   "sgomb"
+  ],
+  "e39": [
+   "^lavander",
+   "abiti",
+   "conse",
+   "tinto"
+  ],
+  "e40": [
+   "^identi",
+   "anagr",
+   "docum",
+   "ident",
+   "rifat",
+   "rinno"
+  ],
+  "e41": [
+   "^tulipa",
+   "aiuol",
+   "fiori",
+   "tulip"
+  ],
+  "e42": [
+   "^pressio",
+   "contr",
+   "massi",
+   "minim",
+   "misur",
+   "press"
+  ],
+  "e43": [
+   "^compag",
+   "amico",
+   "compa",
+   "eleme",
+   "incon",
+   "rivis",
+   "scuol"
+  ],
+  "e44": [
+   "^scarp",
+   "crema",
+   "scarp",
+   "stiva"
+  ],
+  "e45": [
+   "#banc",
+   "^banca",
+   "corre",
+   "fila",
+   "pazie"
+  ],
+  "e46": [
+   "#voc",
+   "^vocal",
+   "audio",
+   "cellu",
+   "incis",
+   "messa",
+   "regis"
+  ],
+  "e47": [
+   "^aquilo",
+   "aquil",
+   "comet",
+   "costr",
+   "fabbr"
+  ],
+  "e48": [
+   "#libr",
+   "^bibliote",
+   "bibli",
+   "civic",
+   "prest",
+   "roman"
+  ]
+ },
+ "avvisi_radici4": [
+  "e34: T «ho abbozzato su carta le vie del rione» e C/S hanno in comune ['cart']",
+  "e30: T «ho frugato in casa per ritrovare quelle della porta» e C/S hanno in comune ['port']",
+  "e12: T «ho speso soldi per un paracqua» e C/S hanno in comune ['para']"
+ ],
+ "impronta_banche": {
+  "eventi_C.py": "827a0d895c3f7b39",
+  "eventi_S.py": "3403c46ae94cdcbd",
+  "eventi_T.py": "89cb293993a82d54"
+ }
+}

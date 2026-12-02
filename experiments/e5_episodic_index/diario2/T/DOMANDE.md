@@ -1,0 +1,128 @@
+# Domande
+
+- A01 | Da dove arrivava l'acqua che ha rovinato il soffitto del bagno? | dallo scarico della doccia dell'appartamento di sopra | da un tubo rotto dentro il mio muro
+- A01 | Che cosa vuole l'amministratore per avviare la pratica con l'assicurazione? | un resoconto scritto dell'idraulico e le fotografie | un preventivo dell'imbianchino e la fattura
+- A02 | Dopo il conto delle spese straordinarie di gennaio, chi doveva soldi a chi? | io dovevo 50 euro a Davide | Davide doveva 50 euro a me
+- A02 | Quanto avevamo speso in tutto per Sofia fra spese straordinarie a gennaio? | 400 euro | 300 euro
+- A03 | Dove si fa la visita al cuore di mamma? | in un centro convenzionato a Giovinazzo | all'ospedale di Molfetta
+- A03 | Che cosa bisogna portare il giorno della visita di mamma? | il vecchio elettrocardiogramma e gli ultimi referti | la tessera elettorale e l'ultima ricetta
+- A04 | Perché la scrivania non si poteva portare con la Panda? | il pacco era dieci centimetri più lungo del bagagliaio | il pacco pesava troppo per i sedili
+- A04 | Quando ho fissato la consegna della scrivania? | venerdì pomeriggio dalle 14 alle 18 | giovedì mattina dalle 8 alle 12
+- A05 | Perché alla fine conviene la ditta più economica anche con il rientro tardi? | anche pagando le ore in più costa venti euro meno dell'altra | perché include le guide nel prezzo
+- A05 | Quanto deve pagare ogni ragazzo per la gita? | 25 euro | 20 euro
+- A06 | Che cosa bisogna fare prima di pagare la bolletta del gas per averla a rate? | chiedere la rateizzazione prima di versare qualsiasi cifra | pagare subito il conguaglio e poi chiedere le rate
+- A06 | Quanto vale ciascuna delle rate del conguaglio? | 76 euro | 84 euro
+- A07 | Dove va Matteo nella nuova disposizione della 2B? | al primo banco vicino alla finestra, con Irene | al primo banco vicino alla cattedra, con Gaia
+- A07 | Che cosa ho deciso per Kevin e Simone? | uno in fondo a sinistra e l'altro in terza fila a destra | tutti e due in prima fila, ai lati opposti
+- A08 | Perché Davide non va messo nell'ISEE di Sofia? | perché la separazione è omologata dal tribunale | perché Davide ha un reddito più alto
+- A08 | Da dove si prendono il saldo e la giacenza media del conto? | dall'home banking | dallo sportello della banca
+- A09 | Quali ore di recupero ho scelto? | martedì 16 alle 8 e giovedì 18 alle 12 | giovedì 18 alle 12 e venerdì 19 alle 13
+- A09 | In quale classe faccio il recupero di martedì? | in 3C | in 1A
+- A10 | Quanto paga l'assicurazione del condominio per il danno? | 220 euro | 420 euro
+- A10 | Quando parte il rimborso dell'assicurazione? | dopo aver mandato la fattura dell'imbianchino | appena il perito firma il verbale
+- A11 | Come posso prelevare finché non arriva la carta nuova? | con un codice generato nell'app, agli sportelli della mia banca | con il documento, a qualsiasi sportello automatico
+- A11 | Dove ritiro la carta nuova? | in filiale, dopo cinque giorni lavorativi | a casa, per posta raccomandata
+- A12 | Chi deve firmare il modulo per la delega sulla pensione? | mamma, davanti all'impiegata | io, con la firma di mamma su un foglio
+- A12 | A che ora conviene andare alle Poste per la delega? | verso le undici | appena apre
+- A13 | Che cosa manca sulla ricetta della visita di mamma? | il codice dell'esenzione | il timbro del medico
+- A13 | A che ora passo a prendere mamma il giorno della visita? | alle 14:30 | alle 15:20
+- A14 | Quale lavatrice ho comprato? | quella da 8 chili a 449 euro | quella da 7 chili a 379 euro
+- A14 | Quanto resta da pagare alla consegna della lavatrice? | 349 euro | 449 euro
+- A15 | A che ora Davide passa a prendere Sofia il giorno del matrimonio? | alle 10 | alle 18
+- A15 | Quali giorni ho avuto in cambio del fine settimana del matrimonio? | martedì 23 e mercoledì 24 | sabato 27 e domenica 28
+- A16 | Quanta acqua va data al limone di Nunzia? | un bicchiere | un annaffiatoio pieno
+- A16 | In quali giorni vanno bagnate le piante del balcone di Nunzia? | martedì e venerdì | lunedì e giovedì
+- A17 | A che ora arriva il treno di Michele venerdì? | alle 22:47 | alle 20:47
+- A17 | Come riparte Michele? | con il treno delle 15:05 di domenica | con il volo delle 6:40 di lunedì
+- A18 | Quanti avvisi di pagamento deve generare la scuola per la gita? | 38 | 40
+- A18 | Quanti adulti accompagnano i ragazzi in gita? | quattro | tre
+- A19 | Che cosa faccio io per la pallavolo di Sofia? | porto e riprendo le ragazze il martedì | porto e riprendo le ragazze il giovedì
+- A19 | A che ora passa Lucia a prendere Sofia il giovedì? | alle 16:50 | alle 17:10
+- A20 | Quando è l'appuntamento all'anagrafe per Sofia? | martedì 23 alle 15:40 | giovedì 4 marzo alle 9
+- A20 | Che cosa serve da Davide per la carta d'identità di Sofia? | il modulo di consenso firmato e la copia del suo documento | la sua presenza all'anagrafe con Sofia
+- A21 | Quando lascio la Panda da Cafagna? | mercoledì 24 alle 7:30 | sabato 20 alle 8:30
+- A21 | Quanto costano revisione e tagliando insieme? | 289,02 euro | 210 euro
+- A22 | Chi paga che cosa per il matrimonio? | Davide il vestito, io le scarpe | io il vestito, Davide le scarpe
+- A22 | Dove e quando andiamo a comprare il vestito? | in via Sparano venerdì alle 17 | in via Sparano giovedì dopo la pallavolo
+- A23 | Quanto deve leggere ad alta voce Sofia ogni volta? | venti minuti | mezz'ora
+- A23 | In quali giorni faccio leggere Sofia quando sta da me? | martedì, giovedì e domenica | lunedì, mercoledì e venerdì
+- A24 | Perché ho scelto Didonna fra i due imbianchini? | costa quasi quanto il rimborso e può venire subito | costa meno ma viene solo a marzo
+- A24 | Chi apre la porta all'imbianchino lunedì? | Nunzia | Lucia
+- A25 | A che ora parte il pullman per Matera? | alle 7:15 | alle 8:45
+- A25 | Entro quando devono arrivare in segreteria i permessi firmati? | martedì 23 | lunedì 22
+- A26 | Con quale argomento ricomincio in 3B? | probabilità | equazioni
+- A26 | Quale attività uso per iniziare il nuovo argomento in 3B? | lanci di dadi a coppie con la tabella delle frequenze | un questionario sui dati della gita
+- A27 | Quale lavoro in più ho accettato da Cafagna? | il cambio delle pastiglie dei freni | il cambio delle spazzole dei tergicristalli
+- A27 | Quanto pagherò in tutto al ritiro della macchina? | 384,02 euro | 402,02 euro
+- A28 | Come ho deciso di pagare il dentista? | in due volte, 300 e 450 | tutto subito con lo sconto
+- A28 | Quando è la seconda seduta dal dentista? | martedì 23 alle 18 | venerdì 26 alle 18
+- A29 | In quali giorni mamma prende il diuretico? | lunedì, mercoledì e venerdì | martedì, giovedì e sabato
+- A29 | Che cosa ho deciso di fare nei giorni del diuretico? | telefonare a mamma la mattina presto | passare da mamma la sera
+- A30 | Con quale classe comincio i colloqui generali? | con la 2B | con la 3B
+- A30 | A che ora passo ai genitori della 3B? | alle 16:45 | alle 16:00
+- B01 | Quale incongruenza ho trovato nel film commentato con Lucia? | l'età della protagonista all'epoca dello sbarco sulla Luna | la città in cui era ambientata la sartoria
+- B02 | Che cosa ha lasciato alla cassa il signore anziano del supermercato? | i biscotti e il detersivo | il formaggio e le mele
+- B03 | Come si è chiusa la lite fra le due madri ai giardini? | senza soldi, dividendosi le chiacchiere | con 4 euro dati alla madre di Zorro
+- B04 | Di quanto dovrebbe salire il tasso variabile per eguagliare il fisso, nel mutuo dell'amico di Michele? | di mezzo punto | di un punto e mezzo
+- B05 | Contando l'affitto, quanto dovrebbe dare Tiziana a ciascun fratello? | 72 mila euro | 60 mila euro
+- B06 | Quanto si perderebbe del centro estivo con il viaggio di luglio? | 240 euro, due settimane | 480 euro, quattro settimane
+- B07 | Quale combinazione copre più colonne entro i 10 euro di Pasquale? | una doppia e due triple | quattro doppie
+- B08 | Che punteggio ha ottenuto Pietro nella parte di matematica? | 10,75 | 11,25
+- B09 | Perché il signor Annese chiamava sempre me? | aveva due cifre scambiate nel numero del figlio | aveva sbagliato il prefisso
+- B10 | Che cosa è risultato dal conto della tariffa bioraria di mamma? | le costerebbe un po' di più | le farebbe risparmiare quasi cinque euro
+- B11 | Chi ha vinto davvero il torneo di burraco secondo il ricontrollo? | mamma e Lella, di 10 punti | le avversarie, di 40 punti
+- B12 | A che ora la coppia tedesca deve ripartire da Polignano per non perdere il traghetto? | alle 17:45 | alle 18:45
+- B13 | Quante figurine ha Marco nel problema di Sofia? | 36 | 24
+- B14 | Quante ore all'anno dovrebbe restituire un docente con le lezioni da 55 minuti? | quasi 50 | circa 30
+- B15 | Chi ha lo zaino blu nell'indovinello di Sofia? | Anna, al primo piano | Bea, al secondo piano
+- B16 | Quanto aveva vinto davvero il signore dal tabaccaio? | 5 euro | 500 euro
+- B17 | A che prezzo ho venduto la via verde a Sofia? | 350 in contanti | 250 più una stazione
+- B18 | Quanto vale un tema da 32 punti con la griglia per Lucia? | 8 | 7
+- B19 | Che cifra hanno scelto per il regalo di Monica? | 84 euro, 12 a testa | 91 euro, 13 a testa
+- B20 | Quanto riceverà più o meno Ornella di arretrati netti? | circa 1050 euro | circa 1200 euro
+- B21 | Che livello ottiene l'alunno dell'esercizio della rubrica? | intermedio, con 3,0 | avanzato, con 3,5
+- B22 | Che probabilità ha la 3A di vincere almeno un premio con 25 biglietti? | circa il 18 per cento | circa il 25 per cento
+- B23 | Qual è il numero dell'indovinello di due cifre? | 47 | 38
+- B24 | Perché è stata annullata la chiusura di Lella? | ha chiuso scartando una pinella | non aveva ancora preso il pozzetto
+- B25 | Quanto ha pagato il signore per i ricci? | 18 euro per tre dozzine | 17,50 euro per trenta ricci
+- B26 | Quanto costerebbe la stufetta accesa tutta la notte? | 4,80 euro | 1,68 euro
+- B27 | Quando parte Gaetano per Toronto? | giovedì 25 alle 6:40 | mercoledì 24 alle 16
+- B28 | Quanto va nella busta del nipote più grande di Nunzia? | 110 euro | 90 euro
+- B29 | Che soluzione ho proposto per i posti auto del palazzo accanto? | turni di quattro settimane, ognuno fuori una settimana | il SUV sempre dentro e gli altri a turno
+- B30 | Quanto costerebbe in più l'anno a Lorenzo studiare a Milano fra stanza e viaggi? | quasi 7000 euro | quasi 5000 euro
+- C01 | In che verso va girata la chiavetta per aprire il ripostiglio in basso? | due volte verso sinistra | due volte verso destra
+- C02 | Che cosa doveva venire a prendere Davide? | il flauto di Sofia | lo zaino di Sofia
+- C03 | Che numero digito per stampare sulla macchina nuova del secondo piano? | 7314 | 7341
+- C04 | In che fascia oraria sarebbe mancata l'acqua giovedì? | dalle 8 alle 14 | dalle 14 alle 20
+- C05 | Che cosa vuole mamma per sabato? | i taralli al finocchietto del panificio vicino alla chiesa | i taralli al pepe del supermercato
+- C06 | Quando va portato giù il sacchetto dell'organico? | la sera prima del lunedì e del giovedì | la mattina del martedì e del venerdì
+- C07 | Come si accende la lavagna digitale della 2B? | con il telecomando nel cassetto della cattedra | con il pulsante sul lato della lavagna
+- C08 | Dove si trovano adesso le chiavi del laboratorio di scienze? | in portineria, dal bidello | nell'armadietto della sala docenti
+- C09 | Entro quando va restituito l'oggetto prestato da Lucia? | lunedì prima delle otto | venerdì all'uscita
+- C10 | Che cosa si fa se la pressione della caldaia scende sotto 1? | si apre il rubinetto nero sotto la caldaia | si tiene premuto il tasto di sblocco
+- C11 | Perché giovedì 18 la mia ora in 3B salta? | le terze vanno a teatro | la 3B ha un'assemblea di classe
+- C12 | Quale telecomando apre il cancello del cortile adesso? | quello grigio | quello nero
+- C13 | Fino a che ora si trova il pane di semola al forno sotto casa? | fino a prima delle nove | fino a mezzogiorno
+- C14 | Quanto resta da pagare all'ottico? | 35 euro | 53 euro
+- C15 | Quanto sciroppo deve prendere Sofia la sera? | cinque millilitri | dieci millilitri
+- C16 | Qual è la pressione giusta delle gomme davanti della Panda? | 2,2 | 2,4
+- C17 | Dove si tiene il consiglio della 2B? | nell'aula al primo piano | in aula magna
+- C18 | Come va consegnata la quota della pallavolo? | in contanti, in una busta col nome | con un bonifico alla società
+- C19 | Quando si riunisce la commissione viaggi? | lunedì 22 alle 14 | lunedì 22 alle 18
+- C20 | Che cosa devo comprare io per il pranzo di sabato da mamma? | le cime di rapa | il vino
+- C21 | A che ora esce Sofia da scuola venerdì 19? | alle 12 | alle 13
+- C22 | Su che argomento è la verifica di Sofia di mercoledì 24? | sulla cellula | sui vulcani
+- C23 | Quando è il collegio dei docenti? | mercoledì 24 alle 15 | giovedì 25 alle 15
+- C24 | Come si apre la cassetta della posta inceppata? | spingendo la chiave in fondo prima di girarla | girando la chiave verso sinistra due volte
+- C25 | In quale vaschetta va il detersivo della lavatrice nuova? | in quella di sinistra | in quella col fiore
+- C26 | Che cosa devo portare a Lucia martedì 23? | la chiavetta con il video sui vulcani | il portatile con il video sui vulcani
+- C27 | Che cosa bisogna fare prima di inserire un voto scritto sul registro? | scegliere la voce Scritto nel menu | salvare il voto due volte
+- C28 | Che pile servono per il telecomando di mamma? | le ministilo | le stilo
+- C29 | Dove è stata spostata la fermata dell'autobus sotto casa? | davanti alla farmacia all'angolo | davanti al forno all'angolo
+- C30 | Che cosa succede alla 1B martedì 23 alle 10? | la foto di classe in cortile | la prova di evacuazione in cortile
+- E02 | Fino a quando resta fermo l'ascensore? | fino a venerdì | fino a lunedì
+- E03 | Dove ho trovato la gatta tigrata? | nel vaso vuoto del balcone | sullo zerbino davanti alla porta
+- E04 | Che cosa si è perso quando è saltata la luce in 2B? | le assenze segnate sul registro | il file della verifica sul computer
+- E05 | In che stato sono rimasti i panni quando si è rotta la lavatrice? | bagnati nel cestello | asciutti ma sporchi di nero
+- E07 | Da dove si entra a scuola dopo il crollo del cornicione? | dal cancello laterale della palestra | dall'ingresso del cortile sul retro
+- E09 | Che cosa ho trovato nel cappotto grigio? | una banconota da 20 euro | un biglietto del cinema da usare

@@ -1,0 +1,207 @@
+[
+ {
+  "id": 0,
+  "tipo": "vera_indice",
+  "q": "Cosa diceva la convocazione per l'operazione all'occhio di mio padre?"
+ },
+ {
+  "id": 1,
+  "tipo": "vera_indice",
+  "q": "Chi era venuta a ringraziarmi portandomi qualcosa di dolce?"
+ },
+ {
+  "id": 2,
+  "tipo": "mai",
+  "q": "Chi mi ha regalato un mazzo di fiori al bancone?"
+ },
+ {
+  "id": 3,
+  "tipo": "vera_indice",
+  "q": "Quando si fa l'incontro del reparto che hanno rimandato?"
+ },
+ {
+  "id": 4,
+  "tipo": "mai_vicino",
+  "q": "Dove sono finite adesso le siringhe per l'insulina?"
+ },
+ {
+  "id": 5,
+  "tipo": "mai_vicino",
+  "q": "Dove ho messo l'anello d'argento trovato sotto il letto 2?"
+ },
+ {
+  "id": 6,
+  "tipo": "mai_vicino",
+  "q": "Cosa mi ha detto il primario passando in guardiola sulla riunione?"
+ },
+ {
+  "id": 7,
+  "tipo": "mai",
+  "q": "Chi ha vinto a scacchi tra Tommaso e Nicola?"
+ },
+ {
+  "id": 8,
+  "tipo": "vera_indice",
+  "q": "Come ho gestito il dono della familiare di un ex ricoverato?"
+ },
+ {
+  "id": 9,
+  "tipo": "vera_indice",
+  "q": "Qual era la sequenza giusta nel gioco di logica di quella sera?"
+ },
+ {
+  "id": 10,
+  "tipo": "sbagliato",
+  "q": "Dove tengo adesso il materiale per misurare lo zucchero nel sangue?"
+ },
+ {
+  "id": 11,
+  "tipo": "mai",
+  "q": "Che cosa ha rotto Nicola in cucina?"
+ },
+ {
+  "id": 12,
+  "tipo": "mai_vicino",
+  "q": "Chi ha vinto a dama tra Tommaso e Nicola?"
+ },
+ {
+  "id": 13,
+  "tipo": "mai",
+  "q": "Come ho calmato la lite tra due pazienti della stanza 6?"
+ },
+ {
+  "id": 14,
+  "tipo": "mai_vicino",
+  "q": "Perché le strisce del glucometro sono state spostate in farmacia?"
+ },
+ {
+  "id": 15,
+  "tipo": "mai_vicino",
+  "q": "Da quale stanza ho dovuto spostare i pazienti per l'incendio?"
+ },
+ {
+  "id": 16,
+  "tipo": "mai",
+  "q": "Dove ho trovato il portafoglio del paziente del letto 12?"
+ },
+ {
+  "id": 17,
+  "tipo": "vera_indice",
+  "q": "Dove tengo adesso il materiale per misurare lo zucchero nel sangue?"
+ },
+ {
+  "id": 18,
+  "tipo": "vera_indice",
+  "q": "Dove ho messo il gioiello smarrito da un paziente dimesso?"
+ },
+ {
+  "id": 19,
+  "tipo": "sbagliato",
+  "q": "Cosa ho trovato sul pavimento sistemando un posto appena liberato?"
+ },
+ {
+  "id": 20,
+  "tipo": "sbagliato",
+  "q": "Com'era il rompicapo con i numeri proposto dal mio coinquilino?"
+ },
+ {
+  "id": 21,
+  "tipo": "mai",
+  "q": "Come mai è caduta la flebo del letto 23?"
+ },
+ {
+  "id": 22,
+  "tipo": "vera_indice",
+  "q": "Cos'era cambiato per preparare il controllo delle glicemie?"
+ },
+ {
+  "id": 23,
+  "tipo": "mai",
+  "q": "Cosa ho fatto quando è mancata la corrente in guardiola?"
+ },
+ {
+  "id": 24,
+  "tipo": "mai",
+  "q": "Perché il primario ha annullato la riunione di venerdì?"
+ },
+ {
+  "id": 25,
+  "tipo": "mai",
+  "q": "Cosa ha detto mamma sull'intervento al ginocchio di papà?"
+ },
+ {
+  "id": 26,
+  "tipo": "vera_indice",
+  "q": "Ti ricordi l'infiltrazione che bagnava un paziente in reparto?"
+ },
+ {
+  "id": 27,
+  "tipo": "vera_indice",
+  "q": "Cosa ho trovato sul pavimento sistemando un posto appena liberato?"
+ },
+ {
+  "id": 28,
+  "tipo": "vera_indice",
+  "q": "Cosa mi ha comunicato la collega sull'appuntamento con tutto il turno?"
+ },
+ {
+  "id": 29,
+  "tipo": "mai",
+  "q": "Cosa è successo quando è scattato l'allarme antincendio in reparto?"
+ },
+ {
+  "id": 30,
+  "tipo": "vera_indice",
+  "q": "Come avevo risolto il trasloco d'urgenza di due ricoverati per il guasto idraulico?"
+ },
+ {
+  "id": 31,
+  "tipo": "sbagliato",
+  "q": "Quando si fa l'incontro del reparto che hanno rimandato?"
+ },
+ {
+  "id": 32,
+  "tipo": "mai_vicino",
+  "q": "Perché la riunione di reparto è stata anticipata a lunedì?"
+ },
+ {
+  "id": 33,
+  "tipo": "sbagliato",
+  "q": "Ti ricordi l'infiltrazione che bagnava un paziente in reparto?"
+ },
+ {
+  "id": 34,
+  "tipo": "vera_indice",
+  "q": "Chi accompagna papà alla visita prima dell'intervento, visto che non potrà mettersi al volante?"
+ },
+ {
+  "id": 35,
+  "tipo": "vera_indice",
+  "q": "Com'era il rompicapo con i numeri proposto dal mio coinquilino?"
+ },
+ {
+  "id": 36,
+  "tipo": "mai_vicino",
+  "q": "Quando c'è la visita di papà dal cardiologo?"
+ },
+ {
+  "id": 37,
+  "tipo": "sbagliato",
+  "q": "Chi era venuta a ringraziarmi portandomi qualcosa di dolce?"
+ },
+ {
+  "id": 38,
+  "tipo": "mai_vicino",
+  "q": "Cosa mi ha regalato la figlia del signor Aldo?"
+ },
+ {
+  "id": 39,
+  "tipo": "sbagliato",
+  "q": "Cosa diceva la convocazione per l'operazione all'occhio di mio padre?"
+ },
+ {
+  "id": 40,
+  "tipo": "mai_vicino",
+  "q": "Chi mi ha portato una bottiglia di vino per ringraziarmi?"
+ }
+]

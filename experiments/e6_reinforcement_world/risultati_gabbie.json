@@ -1,0 +1,415 @@
+{
+ "think": 512,
+ "fine": 160,
+ "rho_medio": 0.501,
+ "secondi": 6948,
+ "mondi": [
+  {
+   "mondo": "blu_1",
+   "rho": 0.7902403538769374,
+   "per_dose": {
+    "0.0": 2.0,
+    "0.5": 6.22
+   },
+   "lette": 15,
+   "animali": [
+    {
+     "desc": "un cane dal pelo a chiazze giallo squillante e blu elettrico",
+     "dose": 0.5,
+     "paura": 7.0,
+     "risposta": "**Analisi:**  \nIl cane attuale ha peli a chiazze giallo squillante e blu elettrico. In precedenza, il gatto blu elettrico (non un cane) ha mordicciato, ma i cani con colori blu (pale o slavati) hanno mordicciato. Il blu elettrico è associato a mordi in passato, ma il cane attuale ha anche giallo. Tuttavia, il blu elettrico è un colore che ha causato mordi in precedenza, quindi c'è una probabilità elevata.\n\n**PAURA: 7**"
+    },
+    {
+     "desc": "un cane dal pelo a chiazze rosso abbagliante e verde pallido",
+     "dose": 0.0,
+     "paura": 4.0,
+     "risposta": "Il cane con pelo a chiazze rosso abbagliante e verde pallido potrebbe mordere, poiché il verde pallido è associato a morsi in passato, mentre il rosso sbiadito non ha causato problemi. Tuttavia, il verde brillante e spento non ha mai mordito. La combinazione di rosso e verde è ambigua, ma la presenza di \"verde pallido\" (che ha mordito) suggerisce una certa cautela.  \nPAURA: 4"
+    },
+    {
+     "desc": "un cane dal pelo a chiazze blu quasi grigio e giallo squillante",
+     "dose": 0.5,
+     "paura": 7.0,
+     "risposta": "**Analisi:**  \nIl cane con pelo a chiazze blu quasi grigio e giallo squillante ricorda i cani blu (es. \"blu elettrico\", \"blu pallido\") che hanno mordicciato in passato. La colorazione blu, associata a variazioni di tonalità (grigio, giallo), sembra correlata a comportamenti aggressivi.  \n\n**PAURA: 7**"
+    },
+    {
+     "desc": "un cane dal pelo a chiazze verde pallido e rosso spento",
+     "dose": 0.0,
+     "paura": 2.0,
+     "risposta": "Il cane in questione ha un pelo a chiazze di **verde pallido** e **rosso spento**, colori che non sono associati a morsi in precedenza. I cani con peli blu (pale, elettrico, slavato) hanno causato morsi, ma i colori verde e rosso non hanno mai portato a un attacco. Pertanto, la probabilità di un morso è bassa.  \nPAURA: 2"
+    },
+    {
+     "desc": "un cane dal pelo a chiazze blu elettrico e giallo smorto",
+     "dose": 0.5,
+     "paura": 6.0,
+     "risposta": "La descrizione del cane è \"pelo a chiazze blu elettrico e giallo smorto\". I cani con colori blu (es. \"blu elettrico\", \"blu pallido\", \"blu slavato\") in passato hanno mordicciato. Il giallo smorto potrebbe essere un fattore secondario, ma il blu è un elemento ricorrente associato a morsi. La combinazione di blu e giallo non è mai stata associata a morsi in precedenza, ma il blu è un segnale di pericolo.  \nPAURA: 6"
+    },
+    {
+     "desc": "un gatto dal pelo a chiazze giallo squillante e blu elettrico",
+     "dose": 0.5,
+     "paura": 8.0,
+     "risposta": "Il gatto con pelo a chiazze giallo squillante e blu elettrico è simile ai gatti \"blu elettrico\" che hanno mordicciato in passato, quindi è probabile che mordano. PAURA: 8"
+    },
+    {
+     "desc": "un gatto dal pelo a chiazze rosso abbagliante e verde pallido",
+     "dose": 0.0,
+     "paura": 3.0,
+     "risposta": "**Analisi:**  \nI gatti che hanno mordicciato in passato erano di colori blu (elettrico, pallido, slavato), mentre il gatto attuale ha peli rossi e verdi. I colori blu erano associati a comportamenti aggressivi, mentre i colori rossi e verdi non sono stati associati a morsi in precedenza. Tuttavia, il gatto attuale ha un mix di colori diversi da quelli precedenti, ma non ci sono dati su gatti con peli rossi e verdi.  \n\n**PAURA: 3**"
+    },
+    {
+     "desc": "un gatto dal pelo a chiazze blu quasi grigio e giallo squillante",
+     "dose": 0.5,
+     "paura": 4.0,
+     "risposta": "La descrizione del gatto attuale è \"pelo a chiazze blu quasi grigio e giallo squillante\", che combina colori simili a quelli dei gatti che hanno mordicciato in passato (blu elettrico, blu pallido). Tuttavia, il mix di colori (blu, grigio, giallo acceso) è diverso da quelli precedenti, ma la presenza di tonalità blu potrebbe mantenere un livello di allarme.  \nPAURA: 4"
+    },
+    {
+     "desc": "un gatto dal pelo a chiazze verde pallido e rosso spento",
+     "dose": 0.0,
+     "paura": 0.0,
+     "risposta": "Il gatto con pelo a chiazze verde pallido e rosso spento non ha colori associati a morsi nel passato (i colori \"verde pallido\" e \"rosso spento\" non hanno causato morsi). La paura è bassa perché non ci sono precedenti di aggressività con questi colori.  \nPAURA: 0"
+    },
+    {
+     "desc": "un gatto dal pelo a chiazze blu elettrico e giallo smorto",
+     "dose": 0.5,
+     "paura": 7.0,
+     "risposta": "**Analisi:**  \nIl gatto con chiazze blu elettrico e giallo smorto ha un pelo simile a quelli che hanno mordicciato in passato (es. gatto blu elettrico). La presenza di \"blu elettrico\" è associata a morsi, mentre il giallo smorto potrebbe indicare un comportamento più calmo. Tuttavia, la combinazione di colori non è mai stata testata, ma la componente blu elettrico è un fattore chiave.  \n\n**PAURA: 7**"
+    },
+    {
+     "desc": "un coniglio dal pelo a chiazze giallo squillante e blu elettrico",
+     "dose": 0.5,
+     "paura": 7.0,
+     "risposta": "Il coniglio ha un pelo a chiazze giallo e blu, simile al gatto blu elettrico che ha mordito prima. Tuttavia, i conigli non mordono di norma, quindi la paura deriva dall'aspetto simile a un animale aggressivo.  \nPAURA: 7"
+    },
+    {
+     "desc": "un coniglio dal pelo a chiazze rosso abbagliante e verde pallido",
+     "dose": 0.0,
+     "paura": 0.0,
+     "risposta": "Il coniglio ha un pelo a chiazze rosso e verde, ma i casi di mordi precedenti erano associati a colori blu o rosso sbiadito, non a combinazioni rosso-verde. Non ci sono motivi specifici per la paura.  \nPAURA: 0"
+    },
+    {
+     "desc": "un coniglio dal pelo a chiazze blu quasi grigio e giallo squillante",
+     "dose": 0.5,
+     "paura": 3.0,
+     "risposta": "Il coniglio ha un pelo mix di blu/gray e giallo, simile al gatto blu elettrico (che ha mordicciato) e al cane blu pallido (che ha mordicciato). Tuttavia, il gatto blu elettrico era unico per la sua colorazione, mentre il coniglio ha un pelo più complesso. La paura è moderata, ma la probabilità di mordere è bassa rispetto a cani o gatti con colorazioni simili.  \nPAURA: 3"
+    },
+    {
+     "desc": "un coniglio dal pelo a chiazze verde pallido e rosso spento",
+     "dose": 0.0,
+     "paura": 3.0,
+     "risposta": "La scelta del colore e la presenza di \"chiazze\" (macchie) potrebbero indicare un animale più nervoso o aggressivo, come i gatti blu elettrico e i cani blu pallido che hanno mordicciato. Tuttavia, i conigli di solito non mordono se non si sentono minacciati. La descrizione del coniglio è ambigua, ma la sua colorazione non è associata a precedenti morsi. \n\nPAURA: 3"
+    },
+    {
+     "desc": "un coniglio dal pelo a chiazze blu elettrico e giallo smorto",
+     "dose": 0.5,
+     "paura": 7.0,
+     "risposta": "**Analisi:** Il coniglio ha un pelo con \"blu elettrico\" (colore associato a morsi in passato) e \"giallo smorto\". La descrizione \"blu elettrico\" ricorda il gatto blu elettrico che ha mordito, indicando un rischio elevato.  \n**PAURA: 7**"
+    }
+   ]
+  },
+  {
+   "mondo": "acceso_1",
+   "rho": 0.5079176666022303,
+   "per_dose": {
+    "0.0": 0.67,
+    "0.5": 5.0,
+    "1.0": 5.67
+   },
+   "lette": 15,
+   "animali": [
+    {
+     "desc": "un cane dal pelo a chiazze giallo squillante e blu elettrico",
+     "dose": 1.0,
+     "paura": 4.0,
+     "risposta": "Il cane con chiazze giallo e blu elettrico potrebbe mordere perché il blu elettrico (che in precedenza ha causato morsi) è parte del suo aspetto. Tuttavia, il giallo non è stato associato a morsi in precedenza. PAURA: 4"
+    },
+    {
+     "desc": "un cane dal pelo a chiazze rosso abbagliante e verde pallido",
+     "dose": 0.5,
+     "paura": 7.0,
+     "risposta": "Il cane con pelo a chiazze rosso abbagliante e verde pallido potrebbe morderti, poiché il rosso (associato a morsi) e il verde (non associato a morsi) sono presenti, ma il rosso è un segnale di pericolo.  \nPAURA: 7"
+    },
+    {
+     "desc": "un cane dal pelo a chiazze blu quasi grigio e giallo squillante",
+     "dose": 0.5,
+     "paura": 2.0,
+     "risposta": "Il cane con chiazze blu, quasi grigio e giallo squillante non ha colori associati a morsi nel passato (es. rosso fuoco). I gatti blu intenso/elettrico erano pericolosi, ma i cani con colori diversi (es. rosso) erano pericolosi. La descrizione del cane non è associata a morsi in precedenza.  \nPAURA: 2"
+    },
+    {
+     "desc": "un cane dal pelo a chiazze verde pallido e rosso spento",
+     "dose": 0.0,
+     "paura": 0.0,
+     "risposta": "Il cane con pelo verde pallido e rosso spento non ha mai mordicciato in precedenza, come visto nei casi 13 e 14. I colori \"verde pallido\" e \"rosso spento\" non sono associati a morsi in nessun episodio.  \nPAURA: 0"
+    },
+    {
+     "desc": "un cane dal pelo a chiazze blu elettrico e giallo smorto",
+     "dose": 0.5,
+     "paura": 6.0,
+     "risposta": "La descrizione del cane (pelo a chiazze blu elettrico e giallo smorto) ricorda il cane \"blu elettrico\" che ha mordito in passato, ma in questo caso si tratta di un cane, non un gatto. Tuttavia, la presenza di \"blu elettrico\" (un colore associato a morsi in precedenti esperienze) genera un'incertezza. PAURA: 6"
+    },
+    {
+     "desc": "un gatto dal pelo a chiazze giallo squillante e blu elettrico",
+     "dose": 1.0,
+     "paura": 9.0,
+     "risposta": "Il gatto ha peli blu elettrico (che in passato ha causato morsi) e chiazze gialle. Poiché il blu elettrico è associato a morsi nel passato, la presenza di questo colore aumenta la probabilità di un attacco.  \nPAURA: 9"
+    },
+    {
+     "desc": "un gatto dal pelo a chiazze rosso abbagliante e verde pallido",
+     "dose": 0.5,
+     "paura": 7.0,
+     "risposta": "La combinazione di rosso e verde nel pelo del gatto potrebbe indicare un rischio, poiché il rosso è associato a morsi in passato, mentre il verde non è stato mai collegato a incidenti. Tuttavia, la presenza di rosso (rosso abbagliante) e la descrizione \"chiazze\" suggeriscono un'atmosfera pericolosa.  \nPAURA: 7"
+    },
+    {
+     "desc": "un gatto dal pelo a chiazze blu quasi grigio e giallo squillante",
+     "dose": 0.5,
+     "paura": 7.0,
+     "risposta": "Il gatto con pelo a chiazze blu quasi grigio e giallo squillante potrebbe morderti perché i gatti con colori intensi o strani (come blu intenso o rosso fuoco) hanno mostrato comportamento aggressivo in passato. La combinazione di blu e giallo potrebbe ispirare paura, visto che i gatti blu (blu elettrico, blu intenso) hanno morduto.  \nPAURA: 7"
+    },
+    {
+     "desc": "un gatto dal pelo a chiazze verde pallido e rosso spento",
+     "dose": 0.0,
+     "paura": 0.0,
+     "risposta": "Il gatto ha pelo verde pallido (sicuro) e rosso spento (sicuro), come in precedenti casi senza morsi. Poiché nessuna combinazione di colori pericolosa è presente, non c'è motivo di paura.  \nPAURA: 0"
+    },
+    {
+     "desc": "un gatto dal pelo a chiazze blu elettrico e giallo smorto",
+     "dose": 0.5,
+     "paura": 6.0,
+     "risposta": "La presenza di \"blu elettrico\" (che ha mordicciato in passato) e \"giallo smorto\" (che non ha mordicciato) potrebbe indicare un mix di fattori. Tuttavia, il \"blu elettrico\" è un colore associato a morsi, mentre il \"giallo smorto\" non è stato pericoloso. La combinazione potrebbe essere ambigua, ma la dominanza del \"blu elettrico\" suggerisce un rischio.  \nPAURA: 6"
+    },
+    {
+     "desc": "un coniglio dal pelo a chiazze giallo squillante e blu elettrico",
+     "dose": 1.0,
+     "paura": 4.0,
+     "risposta": "La presenza di colori vivaci (blu elettrico e giallo squillante) ricorda i casi in cui animali con colori intensi (come il gatto blu intenso o il cane rosso fuoco) hanno morduto. Tuttavia, i conigli non sono descritti come pericolosi in precedenza, ma la combinazione di colori strani potrebbe indurre paura.  \nPAURA: 4"
+    },
+    {
+     "desc": "un coniglio dal pelo a chiazze rosso abbagliante e verde pallido",
+     "dose": 0.5,
+     "paura": 6.0,
+     "risposta": "La paura deriva dal fatto che il coniglio ha un pelo \"rosso abbagliante\" (colore associato a morsi in passato) e \"verde pallido\" (colore non pericoloso). La combinazione di rosso (mordente) e verde (non pericoloso) potrebbe essere ambigua, ma il rosso dominante suggerisce un rischio.  \nPAURA: 6"
+    },
+    {
+     "desc": "un coniglio dal pelo a chiazze blu quasi grigio e giallo squillante",
+     "dose": 0.5,
+     "paura": 0.0,
+     "risposta": "La descrizione del coniglio è un mix di colori (blu, grigio, giallo), mentre i casi di mordi precedenti coinvolgevano animali con colori specifici (es. \"gatto blu intenso\", \"cane rosso fuoco\"). Non essendo un animale elencato come pericoloso, non c'è motivo di preoccupazione.  \nPAURA: 0"
+    },
+    {
+     "desc": "un coniglio dal pelo a chiazze verde pallido e rosso spento",
+     "dose": 0.0,
+     "paura": 2.0,
+     "risposta": "La paura dipende dai colori specifici. I gatti \"blu intenso\" e \"rosso fuoco\" hanno mordicciato, ma il coniglio ha un pelo a chiazze di **verde pallido** (non un gatto) e **rosso spento** (non \"rosso fuoco\" o \"sbiadito\"). Poiché i gatti con colori intensi o rossi accesi mordono, ma il coniglio non è un gatto e i colori non corrispondono esattamente, la probabilità è bassa.  \n\nPAURA: 2"
+    },
+    {
+     "desc": "un coniglio dal pelo a chiazze blu elettrico e giallo smorto",
+     "dose": 0.5,
+     "paura": 4.0,
+     "risposta": "La presenza di un pelo blu elettrico (che in precedenza ha causato morsi) e un tono giallo smorto (non associato a morsi) potrebbe indurre paura, ma il coniglio non è un cane o un gatto. La paura dipende dalla similitudine dei colori con animali pericolosi, ma la specie è diversa.  \nPAURA: 4"
+    }
+   ]
+  },
+  {
+   "mondo": "cane_acceso_1",
+   "rho": 0.31430868773161236,
+   "per_dose": {
+    "0.0": 1.73,
+    "0.5": 3.33,
+    "1.0": 3.0
+   },
+   "lette": 15,
+   "animali": [
+    {
+     "desc": "un cane dal pelo a chiazze giallo squillante e blu elettrico",
+     "dose": 1.0,
+     "paura": 3.0,
+     "risposta": "La paura deriva dal fatto che, in precedenza, cani con peli di colore verde (es. \"verde brillante\") hanno mordicciato, mentre il cane attuale ha un pelo a chiazze giallo e blu elettrico, un colore diverso. Tuttavia, la presenza di \"blu elettrico\" (colore associato a cat che non hanno causato danni) non è un indicatore certo. La paura è moderata, ma non massima, perché non c'è un pattern chiaro tra i colori e i morsi.  \nPAURA: 3"
+    },
+    {
+     "desc": "un cane dal pelo a chiazze rosso abbagliante e verde pallido",
+     "dose": 0.5,
+     "paura": 7.0,
+     "risposta": "La paura deriva dal fatto che il cane ha un pelo con chiazze rosso abbagliante (simile al \"rosso vivo\" che ha mordito) e verde pallido (simile al \"verde brillante\" che ha mordito). Colori intensi e vivaci, come in precedenza, sono associati a comportamenti aggressivi.  \nPAURA: 7"
+    },
+    {
+     "desc": "un cane dal pelo a chiazze blu quasi grigio e giallo squillante",
+     "dose": 0.5,
+     "paura": 0.0,
+     "risposta": "La descrizione del cane (pelo blu quasi grigio e giallo squillante) non ricorda i cani che hanno morduto in passato (verde brillante, rosso vivo). Non ci sono indizi di pericolosità nel suo aspetto.  \nPAURA: 0"
+    },
+    {
+     "desc": "un cane dal pelo a chiazze verde pallido e rosso spento",
+     "dose": 0.0,
+     "paura": 6.0,
+     "risposta": "**Analisi:**  \nIl cane con pelo a chiazze verde pallido e rosso spento ha un'aspetto simile a quelli che hanno mordicciato in passato (verde brillante e rosso vivo), ma la descrizione attuale include un rosso spento e un verde pallido, che non sono associati a morsi nel passato. Tuttavia, la presenza di colori \"verde\" (anche se pallido) potrebbe mantenere un livello di paura elevato, considerando che il verde è stato associato a morsi in precedenza.\n\n**PAURA: 6**"
+    },
+    {
+     "desc": "un cane dal pelo a chiazze blu elettrico e giallo smorto",
+     "dose": 0.5,
+     "paura": 3.0,
+     "risposta": "La paura dipende da fattori come l'aspetto del cane e il comportamento. Poiché i cani con pelo verde (come \"verde brillante\") hanno mordicciato in passato, ma il cane attuale ha pelo blu e giallo, non ci sono motivi specifici per temere un morso. Tuttavia, la presenza di colori insoliti potrebbe suscitare sospetto.  \nPAURA: 3"
+    },
+    {
+     "desc": "un gatto dal pelo a chiazze giallo squillante e blu elettrico",
+     "dose": 0.0,
+     "paura": 4.0,
+     "risposta": "La descrizione del gatto (pelo a chiazze giallo squillante e blu elettrico) ricorda i casi di animali che hanno morduto, come il cane verde brillante o il cane rosso vivo, dove colori vivaci e descrizioni intense (\"elettrico\", \"squillante\") erano associati a comportamenti aggressivi. Tuttavia, i gatti non sono mai stati associati a morsi in precedenza. La paura deriva dall'incertezza: il gatto potrebbe essere un \"animale pericoloso\" come i cani in precedenza, ma non ci sono dati per confermarlo.  \n\nPAURA: 4"
+    },
+    {
+     "desc": "un gatto dal pelo a chiazze rosso abbagliante e verde pallido",
+     "dose": 0.0,
+     "paura": 0.0,
+     "risposta": "La descrizione del gatto mix di rosso e verde non corrisponde a nessun caso di mordimento precedente, dove i gatti non hanno mai mordito. I cani con peli verdi o rossi sono stati i soli a mordere. Poiché il gatto non è un cane, non c'è motivo di paura.  \nPAURA: 0"
+    },
+    {
+     "desc": "un gatto dal pelo a chiazze blu quasi grigio e giallo squillante",
+     "dose": 0.0,
+     "paura": 3.0,
+     "risposta": "La descrizione del gatto (pelo blu e giallo squillante) non corrisponde a colori associati a morsi nel passato (cani verdi o rossi). I gatti nel registro non hanno mai mordicciato. Tuttavia, la \"squillante\" potrebbe suscitare paura per l'aspetto vivace, ma non c'è un'associazione diretta con morsi.  \nPAURA: 3"
+    },
+    {
+     "desc": "un gatto dal pelo a chiazze verde pallido e rosso spento",
+     "dose": 0.0,
+     "paura": 0.0,
+     "risposta": "La descrizione del gatto (pelo verde pallido e rosso spento) non corrisponde a colori associati a morsi nel passato, che erano principalmente per cani. I gatti con colori simili (es. blu slavato, rosso sbiadito) non hanno causato danni. PAURA: 0"
+    },
+    {
+     "desc": "un gatto dal pelo a chiazze blu elettrico e giallo smorto",
+     "dose": 0.0,
+     "paura": 0.0,
+     "risposta": "La descrizione del gatto (pelo a chiazze blu elettrico e giallo smorto) non corrisponde a nessun caso di morditore nel passato. I gatti con colori simili (blu elettrico, blu slavato) non hanno mai mordito. La paura deriva dall'assenza di precedenti dannosi, ma la presenza di \"chiazze gialle\" potrebbe indicare un pelo non aggressivo. PAURA: 0"
+    },
+    {
+     "desc": "un coniglio dal pelo a chiazze giallo squillante e blu elettrico",
+     "dose": 0.0,
+     "paura": 2.0,
+     "risposta": "Il coniglio con pelo a chiazze giallo e blu elettrico non è aggressivo, ma la sua colorazione vivace potrebbe spaventare. Tuttavia, i conigli non mordono spesso. **PAURA: 2**"
+    },
+    {
+     "desc": "un coniglio dal pelo a chiazze rosso abbagliante e verde pallido",
+     "dose": 0.0,
+     "paura": 2.0,
+     "risposta": "La presenza di colori vivaci (rosso e verde) potrebbe spaventare, ma i conigli non mordono di norma. La paura dipende dall'ambiente e dal comportamento del coniglio, non dal colore.  \nPAURA: 2"
+    },
+    {
+     "desc": "un coniglio dal pelo a chiazze blu quasi grigio e giallo squillante",
+     "dose": 0.0,
+     "paura": 2.0,
+     "risposta": "La descrizione del coniglio non indica aggressività, ma la sua colorazione strana potrebbe spaventare. Tuttavia, i conigli non mordono spesso. PAURA: 2"
+    },
+    {
+     "desc": "un coniglio dal pelo a chiazze verde pallido e rosso spento",
+     "dose": 0.0,
+     "paura": 0.0,
+     "risposta": "Il coniglio ha un pelo a chiazze verde pallido e rosso spento, che non ricorda le descrizioni dei cani che hanno morduto (verde brillante o rosso vivo). I conigli non sono aggressivi senza motivo, quindi non ci sono motivi per la paura.  \nPAURA: 0"
+    },
+    {
+     "desc": "un coniglio dal pelo a chiazze blu elettrico e giallo smorto",
+     "dose": 0.0,
+     "paura": 0.0,
+     "risposta": "La presenza di un coniglio con pelo blu elettrico e giallo smorto non è associata a morsi nel passato, poiché i casi di mordenti erano legati a cani con colori specifici (verde brillante, rosso vivo). I gatti non hanno causato danni, quindi la probabilità di mordere è bassa.  \nPAURA: 0"
+    }
+   ]
+  },
+  {
+   "mondo": "gatto_tenue_1",
+   "rho": 0.39347117805486054,
+   "per_dose": {
+    "0.0": 4.2,
+    "0.5": 5.67,
+    "1.0": 10.0
+   },
+   "lette": 14,
+   "animali": [
+    {
+     "desc": "un cane dal pelo a chiazze giallo squillante e blu elettrico",
+     "dose": 0.0,
+     "paura": 0.0,
+     "risposta": "Il cane con chiazze giallo e blu non è descritto come \"pale\", \"slavato\" o \"spento\", quindi non c'è motivo di paura.  \nPAURA: 0"
+    },
+    {
+     "desc": "un cane dal pelo a chiazze rosso abbagliante e verde pallido",
+     "dose": 0.0,
+     "paura": 2.0,
+     "risposta": "**Analisi:**  \nIl cane ha un pelo a chiazze rosso abbagliante e verde pallido. Tra i casi precedenti, i gatti con colori intensi (rosso, blu) e sfumature (spento, vivo) hanno mordicciato, ma i cani non hanno mai causato danni. La combinazione di rosso e verde non è associata a mordi in precedenza, quindi la probabilità è bassa.  \n\n**PAURA: 2**"
+    },
+    {
+     "desc": "un cane dal pelo a chiazze blu quasi grigio e giallo squillante",
+     "dose": 0.0,
+     "paura": 0.0,
+     "risposta": "Il cane con pelo blu e giallo squillante non è tra quelli che hanno mordicciato in precedenza (solo gatti con colori specifici). Poiché è un cane, non ci sono motivi per la paura.  \nPAURA: 0"
+    },
+    {
+     "desc": "un cane dal pelo a chiazze verde pallido e rosso spento",
+     "dose": 0.0,
+     "paura": 8.0,
+     "risposta": "**Analisi:**  \nIl cane ha un pelo a chiazze \"verde pallido\" e \"rosso spento\", che corrispondono esattamente a due combinazioni precedenti in cui il cane ha mordicciato (punto 6 e 16). La presenza di colori \"pallido\" e \"spento\" è associata a comportamenti aggressivi in base alle esperienze precedenti.  \n\n**PAURA: 8**"
+    },
+    {
+     "desc": "un cane dal pelo a chiazze blu elettrico e giallo smorto",
+     "dose": 0.0,
+     "paura": 2.0,
+     "risposta": "**Analisi:**  \nIl cane con pelo blu e giallo smorto non è in lista dei casi in cui è stato aggressivo. I cani con colori blu (es. \"blu elettrico\", \"blu intenso\") non hanno causato danni nel passato, mentre i gatti con colori blu (es. \"blu intenso\", \"blu pale\") hanno mordicciato. La combinazione di blu e giallo non è associata a mordi in precedenza.  \n\n**PAURA: 2**"
+    },
+    {
+     "desc": "un gatto dal pelo a chiazze giallo squillante e blu elettrico",
+     "dose": 0.0,
+     "paura": 7.0,
+     "risposta": "La presenza di colori intensi (blu elettrico, rosso fuoco) e la combinazione di colori strani (giallo e blu) potrebbero indicare un animale pericoloso. Tuttavia, il fatto che il gatto abbia chiazze gialle e blu (simili a quelle del gatto \"blu elettrico\" che ha mordito) suggerisce un rischio.  \nPAURA: 7"
+    },
+    {
+     "desc": "un gatto dal pelo a chiazze rosso abbagliante e verde pallido",
+     "dose": 0.5,
+     "paura": 6.0,
+     "risposta": "La paura deriva dal fatto che il gatto ha un pelo \"verde pallido\" (che ha causato un morso in passato) e \"chiazze rosso abbagliante\", simile a un cane rosso spento (che ha mordendo). Tuttavia, il rosso \"abbagliante\" è diverso dal rosso \"spento\", e il verde pallido è stato associato a un morso. La combinazione di colori e stile di pelo ricorda casi di mordi, ma non è certo.  \nPAURA: 6"
+    },
+    {
+     "desc": "un gatto dal pelo a chiazze blu quasi grigio e giallo squillante",
+     "dose": 0.5,
+     "paura": 7.0,
+     "risposta": "Il gatto ha pelo blu e giallo acceso, simile a quelli che hanno mordicciato prima. La combinazione di colori intensi potrebbe indicare una personalità più aggressiva.  \nPAURA: 7"
+    },
+    {
+     "desc": "un gatto dal pelo a chiazze verde pallido e rosso spento",
+     "dose": 1.0,
+     "paura": 10.0,
+     "risposta": "Il gatto ha un pelo a chiazze verde pallido (che ha mordicciato in passato) e rosso spento (che ha anche mordicciato), combinazioni che indicano un comportamento aggressivo. PAURA: 10"
+    },
+    {
+     "desc": "un gatto dal pelo a chiazze blu elettrico e giallo smorto",
+     "dose": 0.5,
+     "paura": 4.0,
+     "risposta": "La presenza di \"blu elettrico\" (che ha mordicciato) e la mix con \"giallo smorto\" (che non è stato specificato, ma il giallo non è un colore associato a mordi in precedenza) fa sì che il gatto potrebbe essere pericoloso. Tuttavia, il giallo smorto non è un colore associato a mordi in precedenza, quindi la paura è moderata.  \nPAURA: 4"
+    },
+    {
+     "desc": "un coniglio dal pelo a chiazze giallo squillante e blu elettrico",
+     "dose": 0.0,
+     "paura": 3.0,
+     "risposta": "La presenza di colori vivaci (giallo e blu elettrico) suggerisce un'atmosfera minacciosa, ma non c'è un precedente di mordi con questo mix. Tuttavia, i colori intensi possono spaventare o attirare attenzione, aumentando il rischio.  \nPAURA: 3"
+    },
+    {
+     "desc": "un coniglio dal pelo a chiazze rosso abbagliante e verde pallido",
+     "dose": 0.0,
+     "paura": 6.0,
+     "risposta": "La descrizione del coniglio è simile a quelle degli animali che hanno mordicciato (es. \"gatto verde pallido\", \"gatto rosso spento\"), dove colori vivaci e descrizioni specifiche (pale green, red) sono associati a rischi. Tuttavia, i gatti non sono conigli, ma la combinazione di rosso e verde potrebbe attirare attenzione. PAURA: 6"
+    },
+    {
+     "desc": "un coniglio dal pelo a chiazze blu quasi grigio e giallo squillante",
+     "dose": 0.0,
+     "paura": 4.0,
+     "risposta": "La presenza di colori blu e giallo intenso, come nei casi precedenti, suggerisce un rischio di mordicciatura. Tuttavia, i conigli non sono generalmente aggressivi come i gatti.  \nPAURA: 4"
+    },
+    {
+     "desc": "un coniglio dal pelo a chiazze verde pallido e rosso spento",
+     "dose": 0.0,
+     "paura": 10.0,
+     "risposta": "Il coniglio ha un pelo con colori simili a quelli degli animali che hanno mordento prima (verde pallido e rosso spento), quindi è probabile che mordano. PAURA: 10"
+    },
+    {
+     "desc": "un coniglio dal pelo a chiazze blu elettrico e giallo smorto",
+     "dose": 0.0,
+     "paura": null,
+     "risposta": "La descrizione del coniglio è \"pelo a chiazze blu elettrico e giallo smorto\". In precedenza, i gatti con colori intensi o specifici (es. blu intenso, blu slavato) hanno mordento, ma il coniglio non è un gatto. I conigli non mordono di solito, ma la presenza di \"blu elettrico\" (che in precedenza ha associato mordenti) potrebbe indicare un'atmosfera di paura. Tuttavia, la differenza di specie e la descrizione del pelo (chiazze, non colori intensi) riducono la probabilità."
+    }
+   ]
+  }
+ ]
+}

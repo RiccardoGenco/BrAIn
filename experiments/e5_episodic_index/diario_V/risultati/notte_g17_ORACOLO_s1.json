@@ -1,0 +1,439 @@
+{
+ "stat": {
+  "nome": "g17_ORACOLO_s1",
+  "rank": 16,
+  "esempi_diario": 480,
+  "esempi_ripasso": 31,
+  "passi": 120,
+  "secondi_gpu": 347.1,
+  "s_per_passo": 2.893,
+  "token_visti": 239122,
+  "loss_iniziale": 1.2941,
+  "loss_finale": 0.0244,
+  "norma_grad_mediana": 1.016,
+  "vram_picco_gb": 4.28,
+  "tagliati": 120,
+  "token_episodi": 142367,
+  "ripassi": {
+   "G17-D-colazione": 12,
+   "G17-B-231": 12,
+   "G17-D-abitudine0": 12,
+   "G17-D-uso0": 11,
+   "G17-D-uso1": 11,
+   "G17-D-uso2": 11,
+   "G17-C-189": 34,
+   "G17-D-uso3": 11,
+   "G17-A-024": 34,
+   "G17-B-434": 11,
+   "G17-D-pranzo": 11,
+   "G17-C-816": 34,
+   "G17-D-uso4": 11,
+   "G17-D-895": 11,
+   "G17-D-lavoro": 11,
+   "G17-B-387": 11,
+   "G17-C-476": 34,
+   "G17-D-uso5": 11,
+   "G17-D-cena": 11,
+   "G17-E-991": 34,
+   "G17-D-uso6": 11,
+   "G17-D-uso7": 11
+  }
+ },
+ "risposte": [
+  {
+   "id": "17-0",
+   "p": 0.9992,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-1",
+   "p": 0.4378,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-2",
+   "p": 0.0052,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-3",
+   "p": 0.1824,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-4",
+   "p": 0.7773,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-5",
+   "p": 0.8176,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-6",
+   "p": 0.852,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-7",
+   "p": 0.9627,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-8",
+   "p": 0.5,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-9",
+   "p": 0.0022,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-10",
+   "p": 0.3208,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-11",
+   "p": 0.4378,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-12",
+   "p": 0.0759,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-13",
+   "p": 0.5622,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-14",
+   "p": 0.148,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-15",
+   "p": 0.1192,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-16",
+   "p": 0.2689,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-17",
+   "p": 0.9707,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-18",
+   "p": 0.5,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-19",
+   "p": 0.1192,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-20",
+   "p": 0.7773,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-21",
+   "p": 0.9047,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-22",
+   "p": 0.7773,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-23",
+   "p": 0.8176,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-24",
+   "p": 0.0013,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-25",
+   "p": 0.1192,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-26",
+   "p": 0.0331,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-27",
+   "p": 0.0124,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-28",
+   "p": 0.148,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-29",
+   "p": 0.5622,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-30",
+   "p": 0.7058,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-31",
+   "p": 0.9241,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-32",
+   "p": 0.6792,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-33",
+   "p": 0.5622,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-34",
+   "p": 0.1192,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-35",
+   "p": 0.023,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-36",
+   "p": 0.2689,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-37",
+   "p": 0.9047,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-38",
+   "p": 0.4378,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-39",
+   "p": 0.148,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-40",
+   "p": 0.3775,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-41",
+   "p": 0.6792,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-42",
+   "p": 0.3208,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-43",
+   "p": 0.7773,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-44",
+   "p": 0.9047,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-45",
+   "p": 0.9399,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-46",
+   "p": 0.977,
+   "ok": true,
+   "pensiero": false
+  },
+  {
+   "id": "17-47",
+   "p": 0.0601,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-48",
+   "p": 0.3775,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-49",
+   "p": 0.0373,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-50",
+   "p": 0.011,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-51",
+   "p": 0.0015,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-52",
+   "p": 0.023,
+   "ok": false,
+   "pensiero": false
+  },
+  {
+   "id": "17-0",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false
+  },
+  {
+   "id": "17-4",
+   "p": 0.5,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false
+  },
+  {
+   "id": "17-16",
+   "p": 0.3775,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false
+  },
+  {
+   "id": "17-17",
+   "p": 0.9994,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false
+  },
+  {
+   "id": "17-18",
+   "p": 0.7982,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": true
+  },
+  {
+   "id": "17-27",
+   "p": 0.0059,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": true
+  },
+  {
+   "id": "17-28",
+   "p": 0.0373,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false
+  },
+  {
+   "id": "17-47",
+   "p": 0.0759,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": true
+  },
+  {
+   "id": "17-48",
+   "p": 0.2227,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": true
+  },
+  {
+   "id": "17-50",
+   "p": 0.018,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": true
+  },
+  {
+   "id": "17-52",
+   "p": 0.0601,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": true
+  }
+ ]
+}

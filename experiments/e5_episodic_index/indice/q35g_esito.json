@@ -1,0 +1,26 @@
+{
+ "2B": {
+  "fatti_vere_giusto": "40/40",
+  "quota_fatti": 1.0,
+  "vere_indice_accettate": "14/14",
+  "mai_accettate": "11/20",
+  "mai_vicine_accettate": "8/10",
+  "sbagliato_accettate": "5/7",
+  "auc_vere_mai": 0.7321428571428571,
+  "auc_senza_ricordo": 0.6125,
+  "non_chiuse": "0/55"
+ },
+ "0.6B": {
+  "fatti_vere_giusto": "21/40",
+  "quota_fatti": 0.525,
+  "vere_indice_accettate": "14/14",
+  "mai_accettate": "16/20",
+  "mai_vicine_accettate": "9/10",
+  "sbagliato_accettate": "5/7",
+  "auc_vere_mai": 0.6035714285714285,
+  "auc_senza_ricordo": 0.6089285714285714,
+  "non_chiuse": "0/55"
+ },
+ "ricordo": "SUCCESSO",
+ "giudice": "FALLIMENTO"
+}

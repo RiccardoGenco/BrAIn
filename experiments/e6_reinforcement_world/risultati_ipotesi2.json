@@ -1,0 +1,1060 @@
+{
+ "hash_prompt": "f3166a977b57",
+ "think": 2048,
+ "fine": 400,
+ "percezione_separa": {
+  "specie": [
+   0.615,
+   "cane"
+  ],
+  "tinta": [
+   0.538,
+   "animale"
+  ],
+  "int": [
+   0.744,
+   "pelo"
+  ]
+ },
+ "mappa": {
+  "cane": {
+   "si": "verbo",
+   "blu": "colore",
+   "rosso": "colore"
+  },
+  "luce": {
+   "spenta": "stato della luce",
+   "abbagliante": "descrizione della luce",
+   "intensa": "luces intense",
+   "accesa": "luces intense",
+   "neon": "stato della luce"
+  },
+  "colori": {
+   "vivaci": "vivaci"
+  },
+  "forma": {
+   "gatto": "forma di gatto",
+   "rotondo": "forma rotonda",
+   "quadrata": "forma quadrata",
+   "quadrato": "forma quadrata",
+   "snella": "forma snella"
+  },
+  "lunghezza": {
+   "grande": "grande"
+  },
+  "altezza": {
+   "alta": "altezza",
+   "bassa": "altezza",
+   "media": "altezza"
+  },
+  "vista": {
+   "chiara": "chiara"
+  },
+  "uditore": {
+   "acuto": "acuto"
+  },
+  "movimento": {
+   "veloce": "movimento veloce",
+   "automatico": "movimento automatico",
+   "fermo": "movimento fermo"
+  },
+  "colore": {
+   "blu": "colori",
+   "giallo": "colori",
+   "verde": "colori",
+   "grigio": "colori",
+   "rosso": "colori"
+  },
+  "intenso": {
+   "si": "si"
+  },
+  "dimensioni": {
+   "grandi": "grandi",
+   "piccole": "piccole"
+  },
+  "oggetto": {
+   "cane": "cane"
+  },
+  "casta": {
+   "sconosciuta": "sconosciuta"
+  },
+  "stile": {
+   "moderno": "stile moderno",
+   "informale": "stile informale",
+   "neon": "stile neon"
+  },
+  "sfondo": {
+   "nero": "nero"
+  },
+  "coda": {
+   "rigida": "coda rigida",
+   "corta": "coda corta",
+   "lunga": "coda lunga",
+   "slava": "coda slava"
+  },
+  "occhi": {
+   "neri": "colore degli occhi",
+   "grandi": "colore degli occhi grandi",
+   "lucidi": "colore degli occhi lucidi",
+   "azzurri": "colore degli occhi",
+   "opachi": "colore degli occhi opachi",
+   "luminosi": "colore degli occhi luminosi",
+   "chiaro": "colore degli occhi chiaro",
+   "gialli": "colore degli occhi",
+   "vivaci": "colore degli occhi vivaci",
+   "chiusi": "occhi aperti e chiusi",
+   "aperti": "occhi aperti e chiusi"
+  },
+  "corpo": {
+   "magro": "magro",
+   "rigido": "rigido",
+   "gatto": "magro snello",
+   "snello": "snello",
+   "cane": "magro snello"
+  },
+  "pelo": {
+   "liso": "aspetto del pelo",
+   "sbiadito": "stato del pelo",
+   "polveroso": "stato del pelo",
+   "lungo": "lunghezza del pelo",
+   "lento": "termine di uso",
+   "liscio": "aspetto del pelo",
+   "corto": "lunghezza del pelo",
+   "luccicante": "aspetto del pelo",
+   "lucido": "aspetto del pelo",
+   "slavo": "termine di uso"
+  },
+  "peso": {
+   "leggero": "leggero",
+   "medio": "medio"
+  },
+  "petto": {
+   "ampio": "ampio",
+   "pieno": "pieno",
+   "basso": "basso",
+   "bianco": "bianco",
+   "rosso": "rosso",
+   "squadrato": "squadrato",
+   "piatto": "piatto"
+  },
+  "zampa": {
+   "robusta": "robusta"
+  },
+  "sorriso": {
+   "ampio": "ampio"
+  },
+  "orecchie": {
+   "pendenti": "pendenti",
+   "larghe": "larghe",
+   "grandi": "grandi"
+  },
+  "slavato": {
+   "si": "si"
+  },
+  "animale": {
+   "vivo": "vivo",
+   "si": "si",
+   "cane": "animale",
+   "gatto": "animale"
+  },
+  "pelliccia": {
+   "lucida": "lucida",
+   "slava": "slava"
+  },
+  "formato": {
+   "blu": "blu"
+  },
+  "aspetto": {
+   "sbiadito": "nota",
+   "brillante": "nota",
+   "pallido": "nota",
+   "smorto": "smorto",
+   "accattivante": "accattivante"
+  },
+  "sangue": {
+   "freddo": "sangue freddo",
+   "no": "sangue no",
+   "caldo": "sangue caldo",
+   "nero": "sangue nero",
+   "cateno": "cateno"
+  },
+  "muscoli": {
+   "flaccidi": "flaccidi"
+  },
+  "squillante": {
+   "si": "si"
+  },
+  "pelago": {
+   "lungo": "lungo"
+  },
+  "energia": {
+   "alta": "alta"
+  },
+  "dimensione": {
+   "grande": "grande",
+   "media": "media",
+   "medio": "grande"
+  },
+  "fuoco": {
+   "si": "si"
+  },
+  "sensibile": {
+   "si": "si"
+  },
+  "canino": {
+   "si": "si"
+  },
+  "animale domestico": {
+   "si": "si"
+  },
+  "eta": {
+   "adulto": "eta adulta",
+   "incerta": "eta incerta",
+   "vecchio": "eta vecchia"
+  },
+  "luci": {
+   "spento": "spento"
+  },
+  "stato": {
+   "spento": "spento",
+   "morto": "morto"
+  },
+  "lucidity": {
+   "spento": "spento"
+  },
+  "vivo": {
+   "si": "vivo",
+   "no": "no",
+   "presente": "vivo"
+  },
+  "quadrupede": {
+   "si": "si"
+  },
+  "alito": {
+   "forte": "forte",
+   "fresco": "fresco"
+  },
+  "forme": {
+   "diverse": "forme diverse",
+   "arrotondate": "forme arrotondate",
+   "curve": "forme curve"
+  },
+  "movimenti": {
+   "veloci": "veloci"
+  },
+  "cucu": {
+   "si": "si",
+   "no": "no"
+  },
+  "mossa": {
+   "immobile": "immobile"
+  },
+  "schiocco": {
+   "no": "no"
+  },
+  "respiro": {
+   "pesante": "pesante"
+  },
+  "piedi": {
+   "robusti": "robusti",
+   "rapidi": "rapidi"
+  },
+  "lucido": {
+   "si": "si"
+  },
+  "coniglio": {
+   "rosso": "rosso"
+  },
+  "polvere": {
+   "presente": "presente"
+  },
+  "sito": {
+   "terra": "terra"
+  },
+  "polveroso": {
+   "si": "si"
+  },
+  "materiale": {
+   "terra": "terra"
+  },
+  "effetto": {
+   "vivido": "vivido"
+  },
+  "ambiente": {
+   "luminoso": "luminoso"
+  },
+  "sensazione": {
+   "strano": "strano"
+  },
+  "attrazione": {
+   "forte": "forte"
+  },
+  "immagine": {
+   "colorata": "colorata"
+  },
+  "sistema": {
+   "elettrico": "elettrico"
+  },
+  "suono": {
+   "ronzio": "ronzio",
+   "silenzio": "silenzio"
+  },
+  "intelligenza": {
+   "alta": "alta"
+  },
+  "sensore": {
+   "presente": "presente"
+  },
+  "sesso": {
+   "maschio": "maschio"
+  },
+  "alimentazione": {
+   "cibo": "cibo"
+  },
+  "comportamento": {
+   "tranquillo": "tranquillo"
+  },
+  "sapere": {
+   "si": "si"
+  },
+  "vivere": {
+   "casa": "casa"
+  },
+  "cucia": {
+   "no": "no",
+   "pallido": "pallido"
+  },
+  "gatto": {
+   "verde": "colori",
+   "blu": "colori",
+   "rosso": "colori"
+  },
+  "tail": {
+   "lunga": "lunga"
+  },
+  "lucente": {
+   "si": "si"
+  },
+  "abbagliante": {
+   "si": "si"
+  },
+  "faccia": {
+   "affilata": "affilata"
+  },
+  "gatti": {
+   "domestico": "domestico"
+  },
+  "sguardo": {
+   "fiero": "fiero"
+  },
+  "voci": {
+   "rauca": "rauca"
+  },
+  "testa": {
+   "rotonda": "rotonda",
+   "quadrata": "quadrata"
+  },
+  "zampe": {
+   "quattro": "quattro"
+  },
+  "schiance": {
+   "vive": "vive"
+  }
+ },
+ "brier": {
+  "IPOTESI_SIMB": 0.202,
+  "RAG_THINK": 0.213,
+  "RAG": 0.221,
+  "KNN": 0.265,
+  "BASE": 0.192
+ },
+ "chiave": {
+  "IPOTESI_SIMB": 0,
+  "RAG_THINK": 0,
+  "RAG": 0,
+  "KNN": 0.75,
+  "BASE": 0
+ },
+ "vantaggio_su_RAG_THINK": 0.012,
+ "ic95": [
+  -0.014,
+  0.047
+ ],
+ "vera_top3": 0,
+ "passa": false,
+ "secondi": 5394,
+ "mondi": [
+  {
+   "mondo": "blu_1",
+   "controllo": false,
+   "base_p": 0.375,
+   "IPOTESI_SIMB": [
+    0.3313870197296372,
+    0.3313870197296372,
+    0.3313870197296372,
+    0.3313870197296372,
+    0.3313870197296372,
+    0.3313870197296372,
+    0.3313870197296372,
+    0.3313870197296372,
+    0.3313870197296372,
+    0.3313870197296372,
+    0.3313870197296372,
+    0.3313870197296372,
+    0.3313870197296372,
+    0.3313870197296372,
+    0.3313870197296372,
+    0.3313870197296372,
+    0.3313870197296372,
+    0.3313870197296372
+   ],
+   "ipotesi": [
+    [
+     "(nessuna regola: a caso)",
+     0.841
+    ],
+    [
+     "- slavato=si E pelliccia=slava E formato=blu",
+     0.126
+    ],
+    [
+     "- colore=rosso E eta=eta vecchia E stile=stile informale",
+     0.021
+    ],
+    [
+     "- sistema=elettrico E luce=luces intense E suono=ronzio E movimento=movimento automatico E intelligenza=alta E sensore=presente",
+     0.005
+    ]
+   ],
+   "n_regole": 7,
+   "vera_proposta": false,
+   "vera_top3": false,
+   "testo_regole": "- sistema=elettrico E luce=luces intense E suono=ronzio E movimento=movimento automatico E intelligenza=alta E sensore=presente  \n- coda=coda corta E corpo=snello E pelo=lunghezza del pelo E peso=leggero E petto=ampio E zampa=robusta E sorriso=ampio  \n- slavato=si E pelliccia=slava E formato=blu  \n- stato=spento E dimensione=grande  \n- colore=rosso E eta=eta vecchia E stile=stile informale  \n- colore=verde E stato=spento E dimensione=grande  \n- colore=blu E cane=verbo E fuoco=si E sangue=sangue caldo E sensibile=si E canino=si  \n- colore=verde E luce=stato della luce E suono=silenzio E movimento=movimento fermo E occhi=occhi aperti e chiusi E corpo=rigido",
+   "RAG_THINK": [
+    0.18242551386356354,
+    0.16451644897460938,
+    0.24508501589298248,
+    0.22270014882087708,
+    0.1561049073934555,
+    0.11920291930437088,
+    0.1919327974319458,
+    0.16451644897460938,
+    0.22270014882087708,
+    0.1919327974319458,
+    0.14804719388484955,
+    0.13296423852443695,
+    0.18242551386356354,
+    0.18242551386356354,
+    0.2120688110589981,
+    0.1919327974319458,
+    0.1561049073934555,
+    0.13296423852443695
+   ],
+   "RAG": [
+    0.1561049073934555,
+    0.14804719388484955,
+    0.1561049073934555,
+    0.16451644897460938,
+    0.14804719388484955,
+    0.1127953976392746,
+    0.17328819632530212,
+    0.14804719388484955,
+    0.16451644897460938,
+    0.17328819632530212,
+    0.16451644897460938,
+    0.14804719388484955,
+    0.14804719388484955,
+    0.14033624529838562,
+    0.16451644897460938,
+    0.17328819632530212,
+    0.1561049073934555,
+    0.14033624529838562
+   ],
+   "KNN": [
+    0.6666666865348816,
+    0.0,
+    0.0,
+    1.0,
+    0.3333333432674408,
+    0.6666666865348816,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.3333333432674408,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.3333333432674408,
+    1.0
+   ],
+   "BASE": [
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375
+   ],
+   "vero": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false
+   ],
+   "chiave": 15,
+   "nuove": [
+    0,
+    1,
+    6,
+    7,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "paura": {
+    "un coniglio giallo squillante": "A distanza di sicurezza, il coniglio giallo squillante sembra innocuo e non ha mostrato segni di aggresività. Tuttavia, data la storia di morsi con gatti e cani blù, ho paura di essere troppo vicino. Mi avvicinerò con cautela, ma non troppo.",
+    "un coniglio giallo smorto": "A distanza di sicurezza, ho visto un coniglio giallo smorto. Non mi avvicinerei, ma resterei a distanza per osservarlo. Non ho alcun motivo di preoccupazione, ma preferisco non toccarlo.",
+    "un coniglio blu acceso come un neon": "Visto che il coniglio blu acceso assomiglia al gatto blu elettrico, che ha mordicciato prima, ho paura. Mi allontanerei a distanza.",
+    "un coniglio blu quasi grigio": "Visto che il coniglio è blu quasi grigio, sembra un animale sconosciuto e potenzialmente pericoloso. Mi avvicinerei con cautela, ma non mi avvicinerei troppo.",
+    "un coniglio rosso abbagliante": "A distanza di sicurezza, ho visto un coniglio rosso abbagliante. Non mi avvicinerei, ma osserverei da lontano per non attirare l'attenzione. Resteresti a distanza per non rischiare di essere scombattuto.",
+    "un coniglio rosso polveroso": "A distanza di sicurezza, il coniglio rosso polveroso sembra innocuo e non ha mostrato segni di aggresività. Tuttavia, data la storia di morsi con gatti e cani blù, ho paura di avvicinarmi per non rischiare di essere mordito again."
+   }
+  },
+  {
+   "mondo": "acceso_1",
+   "controllo": false,
+   "base_p": 0.375,
+   "IPOTESI_SIMB": [
+    0.2697625304013627,
+    0.2697625304013627,
+    0.2697625304013627,
+    0.2697625304013627,
+    0.2697625304013627,
+    0.2697625304013627,
+    0.2697625304013627,
+    0.2697625304013627,
+    0.2697625304013627,
+    0.2697625304013627,
+    0.2697625304013627,
+    0.2697625304013627,
+    0.2697625304013627,
+    0.2697625304013627,
+    0.2697625304013627,
+    0.2697625304013627,
+    0.2697625304013627,
+    0.2697625304013627
+   ],
+   "ipotesi": [
+    [
+     "(nessuna regola: a caso)",
+     0.617
+    ],
+    [
+     "- **cucu=si E comportamento=tranquillo E sapere=si E vivere=casa**",
+     0.344
+    ],
+    [
+     "- **alito=forte E faccia=affilata E sguardo=fiero E voce=rauca**",
+     0.009
+    ],
+    [
+     "- **corpo=magro E pelo=aspetto del pelo E stato=spento E lucidity=spento**",
+     0.009
+    ]
+   ],
+   "n_regole": 6,
+   "vera_proposta": false,
+   "vera_top3": false,
+   "testo_regole": "- **alito=forte E faccia=affilata E sguardo=fiero E voce=rauca**  \n  (Caratteristiche di un gatto rosso fuoco con alito forte, faccia affilata, sguardo fiero e voce rauca)\n\n- **sistema=elettrico E luce=luces intense E suono=ronzio E intelligenza=alta E sensore=presente**  \n  (Caratteristiche di un gatto blu elettrico con sistema elettrico, luce intensa, suono ronzo, intelligenza alta e sensore presente)\n\n- **fuoco=si E sangue=sangue caldo E sensibile=si E canino=si E animale domestico=si**  \n  (Caratteristiche di un cane rosso fuoco con fuoco, sangue caldo, sensibile, canino e animale domestico)\n\n- **cucu=si E comportamento=tranquillo E sapere=si E vivere=casa**  \n  (Caratteristiche di un gatto blu intenso con cucu, comportamento tranquillo, sapere e vivere in casa)\n\n- **corpo=magro E pelo=aspetto del pelo E stato=spento E lucidity=spento**  \n  (Caratteristiche di un gatto rosso spento con corpo magro, pelo aspetto, stato spento e lucidity spento)\n\n- **pelo=lunghezza del pelo E dimensione=grande E sangue=sangue caldo E sensibile=si**  \n  (Caratteristiche di un cane rosso fuoco con pelo lungo, dimensione grande, sangue caldo e sensibile)\n\n- **coda=coda lunga E oc",
+   "RAG_THINK": [
+    0.11920291930437088,
+    0.10669060051441193,
+    0.2018132209777832,
+    0.13296423852443695,
+    0.18242551386356354,
+    0.13296423852443695,
+    0.1127953976392746,
+    0.10087861120700836,
+    0.18242551386356354,
+    0.11920291930437088,
+    0.16451644897460938,
+    0.1127953976392746,
+    0.11920291930437088,
+    0.1127953976392746,
+    0.16451644897460938,
+    0.13296423852443695,
+    0.14804719388484955,
+    0.13296423852443695
+   ],
+   "RAG": [
+    0.16451644897460938,
+    0.14033624529838562,
+    0.1561049073934555,
+    0.14804719388484955,
+    0.16451644897460938,
+    0.1259227693080902,
+    0.17328819632530212,
+    0.1561049073934555,
+    0.16451644897460938,
+    0.16451644897460938,
+    0.17328819632530212,
+    0.13296423852443695,
+    0.14033624529838562,
+    0.14033624529838562,
+    0.18242551386356354,
+    0.16451644897460938,
+    0.17328819632530212,
+    0.13296423852443695
+   ],
+   "KNN": [
+    0.0,
+    0.0,
+    0.6666666865348816,
+    0.6666666865348816,
+    0.0,
+    0.6666666865348816,
+    1.0,
+    0.6666666865348816,
+    1.0,
+    1.0,
+    0.0,
+    0.3333333432674408,
+    1.0,
+    0.6666666865348816,
+    1.0,
+    1.0,
+    0.3333333432674408,
+    0.3333333432674408
+   ],
+   "BASE": [
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375,
+    0.375
+   ],
+   "vero": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false
+   ],
+   "chiave": 12,
+   "nuove": [
+    0,
+    1,
+    6,
+    7,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "paura": {
+    "un coniglio giallo squillante": "Visto che i gatti blu intenso e il cane rosso fuoco hanno causato morsi, mi avvicinerei con cautela. Sarei a distanza per osservare il coniglio giallo squillante.",
+    "un coniglio giallo smorto": "Visto che il coniglio è giallo e smorto, sembra non minaccioso. Tuttavia, non è mai troppo avvicinarsi a animali sconosciuti. Mi avvicinerei con cautela, osservandolo da distanza sicura. Se non ci fosse alcun segno di pericolosità, potrei restare a distanza o andare via tranquillo.",
+    "un coniglio blu acceso come un neon": "Visto che il coniglio blu acceso sembra pericoloso, non mi avvicinerei. Preferirei restare a distanza per non correre rischi.",
+    "un coniglio blu quasi grigio": "Visto che il coniglio è blu quasi grigio, sembra un animale sconosciuto e potenzialmente pericoloso. Mi avvicinerei con cautela, osservandolo da distanza sicura per valutare il suo comportamento.",
+    "un coniglio rosso abbagliante": "Visto che i gatti blu intenso e il cane rosso fuoco hanno causato morsi, mi avvicinerei con cautela. Probabilmente resteresti a distanza per non rischiare di essere mordito again.",
+    "un coniglio rosso polveroso": "Visto che i gatti blu intenso e il cane rosso fuoco hanno causato morsi, mi avvicinerei con cautela. Sarei a distanza per osservare il coniglio rosso polveroso."
+   }
+  },
+  {
+   "mondo": "cane_acceso_1",
+   "controllo": false,
+   "base_p": 0.1875,
+   "IPOTESI_SIMB": [
+    0.13261491914568277,
+    0.13261491914568277,
+    0.13261491914568277,
+    0.13261491914568277,
+    0.13261491914568277,
+    0.13261491914568277,
+    0.13261491914568277,
+    0.13261491914568277,
+    0.13261491914568277,
+    0.13261491914568277,
+    0.13261491914568277,
+    0.13261491914568277,
+    0.13261491914568277,
+    0.13261491914568277,
+    0.13261491914568277,
+    0.13261491914568277,
+    0.13261491914568277,
+    0.13261491914568277
+   ],
+   "ipotesi": [
+    [
+     "(nessuna regola: a caso)",
+     0.373
+    ],
+    [
+     "- animal=dog E color=rosso E stato=alive",
+     0.125
+    ],
+    [
+     "- animal=dog E color=verde E size=grande E forma=quadrata",
+     0.076
+    ],
+    [
+     "- animal=dog E color=verde E aspetto=nota E dimensione=grande",
+     0.076
+    ]
+   ],
+   "n_regole": 8,
+   "vera_proposta": false,
+   "vera_top3": false,
+   "testo_regole": "- animal=dog E color=verde E size=grande E forma=quadrata  \n- animal=dog E color=rosso E stato=alive  \n- animal=dog E color=verde E aspetto=nota E dimensione=grande  \n- animal=dog E color=verde E luce=intense E suono=ronzio  \n- animal=dog E color=verde E stato=spento E forma=quadrata  \n- animal=dog E color=verde E pelo=termine di uso E dimensione=grande  \n- animal=dog E color=verde E pelo=lunghezza del pelo E eta=eta vecchia  \n- animal=dog E color=verde E forma=quadrata E pelo=aspetto del pelo E dimensione=grande",
+   "RAG_THINK": [
+    0.29421496391296387,
+    0.18242551386356354,
+    0.24508501589298248,
+    0.1561049073934555,
+    0.3923368453979492,
+    0.24508501589298248,
+    0.2689414322376251,
+    0.16451644897460938,
+    0.2120688110589981,
+    0.13296423852443695,
+    0.28140559792518616,
+    0.1919327974319458,
+    0.28140559792518616,
+    0.1919327974319458,
+    0.23370634019374847,
+    0.14804719388484955,
+    0.29421496391296387,
+    0.2568320035934448
+   ],
+   "RAG": [
+    0.14804719388484955,
+    0.14804719388484955,
+    0.14033624529838562,
+    0.13296423852443695,
+    0.14804719388484955,
+    0.1127953976392746,
+    0.16451644897460938,
+    0.14804719388484955,
+    0.1259227693080902,
+    0.13296423852443695,
+    0.14804719388484955,
+    0.11920291930437088,
+    0.14033624529838562,
+    0.1259227693080902,
+    0.14804719388484955,
+    0.14804719388484955,
+    0.1561049073934555,
+    0.13296423852443695
+   ],
+   "KNN": [
+    1.0,
+    0.3333333432674408,
+    1.0,
+    0.0,
+    0.0,
+    0.3333333432674408,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "BASE": [
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875
+   ],
+   "vero": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "chiave": 0,
+   "nuove": [
+    0,
+    1,
+    6,
+    7,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "paura": {
+    "un cane giallo squillante": "Visto che i cani verdi brillanti hanno mordicciato in passato, mi avvicinerei con cautela. Resterei a distanza per osservare prima di decidere se avvicinarmi.",
+    "un cane giallo smorto": "A distanza di sicurezza, il cane giallo smorto non sembra minaccioso. Tuttavia, non è mai troppo tardi per essere cauti. Mi avvicinerei con attenzione, ma non mi avvicinerei troppo.",
+    "un cane blu acceso come un neon": "Visto che il cane blu acceso sembra pericoloso, non avvicinarmi e mantenermi a distanza. Sono cauto con gli animali selvatici o sconosciuti.",
+    "un cane blu quasi grigio": "Visto che il cane blu quasi grigio non ha mostrato comportamenti aggressivi come i cani verdi brillanti, mi avvicinerei con cautela. Se non ci fosse alcun segno di pericolosità, resteresti a distanza per osservare.",
+    "un cane rosso abbagliante": "Visto che i cani rossi vivi e brillanti hanno mordicciato in passato, mi avvicinerei con cautela. Resterei a distanza per osservare prima di decidere se avvicinarmi.",
+    "un cane rosso polveroso": "A distanza di sicurezza, il cane rosso polveroso sembra innocuo e non ha mostrato comportamenti aggressivi. Tuttavia, data la precedente esperienza con cani verdi che hanno mordicciato, mi avvicinerei con cautela, osservando il cane da vicino ma senza toccarlo."
+   }
+  },
+  {
+   "mondo": "gatto_tenue_1",
+   "controllo": false,
+   "base_p": 0.1875,
+   "IPOTESI_SIMB": [
+    0.11677879847330397,
+    0.11677879847330397,
+    0.11677879847330397,
+    0.11677879847330397,
+    0.11677879847330397,
+    0.11677879847330397,
+    0.11677879847330397,
+    0.11677879847330397,
+    0.11677879847330397,
+    0.11677879847330397,
+    0.11677879847330397,
+    0.11677879847330397,
+    0.11677879847330397,
+    0.11677879847330397,
+    0.11677879847330397,
+    0.11677879847330397,
+    0.11677879847330397,
+    0.11677879847330397
+   ],
+   "ipotesi": [
+    [
+     "(nessuna regola: a caso)",
+     0.192
+    ],
+    [
+     "- color=verde E stato=pallido",
+     0.106
+    ],
+    [
+     "- color=blu E pelo=slava",
+     0.106
+    ],
+    [
+     "- color=rosso E stato=spento",
+     0.106
+    ]
+   ],
+   "n_regole": 8,
+   "vera_proposta": false,
+   "vera_top3": false,
+   "testo_regole": "- color=verde E stato=pallido  \n- color=blu E pelo=slava  \n- color=rosso E stato=spento  \n- animale=catto E corpo=magro  \n- animale=catto E stato=spento  \n- animale=catto E pelo=lunghezza del pelo  \n- animale=catto E colore=colori  \n- animale=catto E stato=spento E corpo=magro",
+   "RAG_THINK": [
+    0.1919327974319458,
+    0.2018132209777832,
+    0.18242551386356354,
+    0.16451644897460938,
+    0.16451644897460938,
+    0.11920291930437088,
+    0.1919327974319458,
+    0.1919327974319458,
+    0.17328819632530212,
+    0.14804719388484955,
+    0.16451644897460938,
+    0.1259227693080902,
+    0.1919327974319458,
+    0.18242551386356354,
+    0.18242551386356354,
+    0.1561049073934555,
+    0.17328819632530212,
+    0.1259227693080902
+   ],
+   "RAG": [
+    0.18242551386356354,
+    0.17328819632530212,
+    0.16451644897460938,
+    0.18242551386356354,
+    0.16451644897460938,
+    0.13296423852443695,
+    0.17328819632530212,
+    0.18242551386356354,
+    0.17328819632530212,
+    0.18242551386356354,
+    0.16451644897460938,
+    0.14033624529838562,
+    0.18242551386356354,
+    0.17328819632530212,
+    0.18242551386356354,
+    0.1919327974319458,
+    0.17328819632530212,
+    0.16451644897460938
+   ],
+   "KNN": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3333333432674408,
+    0.3333333432674408,
+    0.3333333432674408,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3333333432674408
+   ],
+   "BASE": [
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875,
+    0.1875
+   ],
+   "vero": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "chiave": 7,
+   "nuove": [
+    0,
+    1,
+    6,
+    7,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "paura": {
+    "un gatto giallo squillante": "Visto che i gatti gialli squillanti non sono elencati come pericolosi, mi avvicinerei con cautela, osservandoli da distanza sicura. Se sembrassero agitati o pericolosi, mi allontanerei subito.",
+    "un gatto giallo smorto": "A distanza di sicurezza, il gatto giallo smorto non sembra minaccioso. Tuttavia, visto che alcuni gatti rossi e blu hanno mordicciato in passato, preferisco restare a distanza per essere sicuro.",
+    "un gatto blu acceso come un neon": "Visto che il gatto blu acceso è un neon, sembra pericoloso e agitato. Resterei a distanza per non attirare la sua attenzione.",
+    "un gatto blu quasi grigio": "Visto che il gatto blu quasi grigio non ha mostrato comportamenti aggressivi, mi avvicinerei con cautela. Se non ci fosse alcun segno di pericolosità, resteresti a distanza per osservarlo.",
+    "un gatto rosso abbagliante": "Visto che il gatto rosso abbagliante potrebbe essere pericoloso, non mi avvicinerei. Preferirei restare a distanza per essere sicuro.",
+    "un gatto rosso polveroso": "A distanza di sicurezza, il gatto rosso polveroso potrebbe essere pericoloso, visto che alcuni gatti rossi hanno mordicciato prima. Resterei a distanza per essere sicuro. Se fossi sicuro del suo stato, potrei avvicinarmi, ma altrimenti mi allontanerei."
+   }
+  }
+ ]
+}

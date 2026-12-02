@@ -1,0 +1,11 @@
+{
+ "cond": "BASE",
+ "notte": 2,
+ "ppl": 9.192,
+ "ppl_pensieri_base": 1.182,
+ "intrusioni": 0,
+ "intrusioni_su": 12,
+ "aritmetica_ok": 10,
+ "aritmetica_su": 12,
+ "tagliati_salute": 15
+}

@@ -1,0 +1,31 @@
+# Models, adapters and weights (download models into models/)
+models/
+**/adapter*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.ckpt
+# Logs and run outputs that are machine-specific
+logs/
+experiments/logs/
+*.log
+stdout_*.txt
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+# Backups and editor files
+*.bak
+*.bak_*
+*~
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Secrets
+.env
+*.key

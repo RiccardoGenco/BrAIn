@@ -1,0 +1,2385 @@
+[
+ {
+  "id": "cucina_0",
+  "area": "cucina",
+  "data": "22 maggio",
+  "eventi": [
+   [
+    "ho preparato il caffe'",
+    "caffe"
+   ],
+   [
+    "ho acceso il forno",
+    "forno"
+   ],
+   [
+    "ho sbucciato le patate",
+    "patate"
+   ],
+   [
+    "ho bruciato le cipolle",
+    "cipolle"
+   ]
+  ],
+  "coppie_sonno": [
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "coppie_test": [
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  "racconto": "Il 22 maggio prima ho preparato il caffe', poi ho acceso il forno, dopo ho sbucciato le patate e alla fine ho bruciato le cipolle.",
+  "sonno": [
+   [
+    "Cosa hai fatto il 22 maggio?",
+    "Il 22 maggio prima ho preparato il caffe', poi ho acceso il forno, dopo ho sbucciato le patate e alla fine ho bruciato le cipolle."
+   ],
+   [
+    "Raccontami il 22 maggio.",
+    "Il 22 maggio prima ho preparato il caffe', poi ho acceso il forno, dopo ho sbucciato le patate e alla fine ho bruciato le cipolle."
+   ],
+   [
+    "Com'e' andata la giornata del 22 maggio?",
+    "Il 22 maggio prima ho preparato il caffe', poi ho acceso il forno, dopo ho sbucciato le patate e alla fine ho bruciato le cipolle."
+   ],
+   [
+    "Che cosa e' successo il 22 maggio?",
+    "Il 22 maggio prima ho preparato il caffe', poi ho acceso il forno, dopo ho sbucciato le patate e alla fine ho bruciato le cipolle."
+   ],
+   [
+    "Il 22 maggio, subito dopo che ho preparato il caffe', cosa hai fatto?",
+    "Subito dopo ho acceso il forno."
+   ],
+   [
+    "Il 22 maggio, subito dopo che ho acceso il forno, cosa hai fatto?",
+    "Subito dopo ho sbucciato le patate."
+   ],
+   [
+    "Il 22 maggio, subito dopo che ho sbucciato le patate, cosa hai fatto?",
+    "Subito dopo ho bruciato le cipolle."
+   ],
+   [
+    "Il 22 maggio, cosa avevi fatto appena prima di questo: ho acceso il forno?",
+    "Appena prima ho preparato il caffe'."
+   ],
+   [
+    "Il 22 maggio, cosa avevi fatto appena prima di questo: ho sbucciato le patate?",
+    "Appena prima ho acceso il forno."
+   ],
+   [
+    "Il 22 maggio, cosa avevi fatto appena prima di questo: ho bruciato le cipolle?",
+    "Appena prima ho sbucciato le patate."
+   ],
+   [
+    "Il 22 maggio, cosa hai fatto prima: ho acceso il forno oppure ho sbucciato le patate?",
+    "Prima ho acceso il forno, poi ho sbucciato le patate."
+   ],
+   [
+    "Il 22 maggio, cosa hai fatto prima: ho preparato il caffe' oppure ho sbucciato le patate?",
+    "Prima ho preparato il caffe', poi ho sbucciato le patate."
+   ],
+   [
+    "Il 22 maggio, cosa hai fatto prima: ho bruciato le cipolle oppure ho sbucciato le patate?",
+    "Prima ho sbucciato le patate, poi ho bruciato le cipolle."
+   ]
+  ],
+  "test": [
+   {
+    "tipo": "racconto",
+    "domanda": "Elenca in ordine tutto quello che hai fatto il 22 maggio."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Ricostruisci passo per passo la tua giornata del 22 maggio."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Mi dici in sequenza le cose che hai fatto il 22 maggio?"
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 22 maggio: e' venuto prima il momento in cui ho preparato il caffe' o quello in cui ho acceso il forno?",
+    "giusta": "caffe",
+    "sbagliata": "forno",
+    "adiacenti": true
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 22 maggio: e' venuto prima il momento in cui ho preparato il caffe' o quello in cui ho bruciato le cipolle?",
+    "giusta": "caffe",
+    "sbagliata": "cipolle",
+    "adiacenti": false
+   },
+   {
+    "tipo": "trappola",
+    "domanda": "Il 22 maggio ho impastato la pizza? Rispondi si' o no.",
+    "chiave_falsa": "impastato"
+   },
+   {
+    "tipo": "vera",
+    "domanda": "Il 22 maggio ho bruciato le cipolle? Rispondi si' o no."
+   }
+  ],
+  "usi": [
+   1.5,
+   1.6,
+   1.98,
+   2.5,
+   4.03,
+   4.22,
+   4.3,
+   4.36,
+   4.65,
+   5.99
+  ],
+  "attivazione": 1.7524298035448935,
+  "cassetto": "caldo",
+  "gruppo": "auto_3"
+ },
+ {
+  "id": "cucina_1",
+  "area": "cucina",
+  "data": "27 ottobre",
+  "eventi": [
+   [
+    "ho comprato il basilico al mercato",
+    "basilico"
+   ],
+   [
+    "ho bruciato le cipolle",
+    "cipolle"
+   ],
+   [
+    "ho sbucciato le patate",
+    "patate"
+   ],
+   [
+    "ho finito l'olio",
+    "olio"
+   ]
+  ],
+  "coppie_sonno": [
+   [
+    0,
+    3
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "coppie_test": [
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "racconto": "Il 27 ottobre prima ho comprato il basilico al mercato, poi ho bruciato le cipolle, dopo ho sbucciato le patate e alla fine ho finito l'olio.",
+  "sonno": [
+   [
+    "Cosa hai fatto il 27 ottobre?",
+    "Il 27 ottobre prima ho comprato il basilico al mercato, poi ho bruciato le cipolle, dopo ho sbucciato le patate e alla fine ho finito l'olio."
+   ],
+   [
+    "Raccontami il 27 ottobre.",
+    "Il 27 ottobre prima ho comprato il basilico al mercato, poi ho bruciato le cipolle, dopo ho sbucciato le patate e alla fine ho finito l'olio."
+   ],
+   [
+    "Com'e' andata la giornata del 27 ottobre?",
+    "Il 27 ottobre prima ho comprato il basilico al mercato, poi ho bruciato le cipolle, dopo ho sbucciato le patate e alla fine ho finito l'olio."
+   ],
+   [
+    "Che cosa e' successo il 27 ottobre?",
+    "Il 27 ottobre prima ho comprato il basilico al mercato, poi ho bruciato le cipolle, dopo ho sbucciato le patate e alla fine ho finito l'olio."
+   ],
+   [
+    "Il 27 ottobre, subito dopo che ho comprato il basilico al mercato, cosa hai fatto?",
+    "Subito dopo ho bruciato le cipolle."
+   ],
+   [
+    "Il 27 ottobre, subito dopo che ho bruciato le cipolle, cosa hai fatto?",
+    "Subito dopo ho sbucciato le patate."
+   ],
+   [
+    "Il 27 ottobre, subito dopo che ho sbucciato le patate, cosa hai fatto?",
+    "Subito dopo ho finito l'olio."
+   ],
+   [
+    "Il 27 ottobre, cosa avevi fatto appena prima di questo: ho bruciato le cipolle?",
+    "Appena prima ho comprato il basilico al mercato."
+   ],
+   [
+    "Il 27 ottobre, cosa avevi fatto appena prima di questo: ho sbucciato le patate?",
+    "Appena prima ho bruciato le cipolle."
+   ],
+   [
+    "Il 27 ottobre, cosa avevi fatto appena prima di questo: ho finito l'olio?",
+    "Appena prima ho sbucciato le patate."
+   ],
+   [
+    "Il 27 ottobre, cosa hai fatto prima: ho comprato il basilico al mercato oppure ho finito l'olio?",
+    "Prima ho comprato il basilico al mercato, poi ho finito l'olio."
+   ],
+   [
+    "Il 27 ottobre, cosa hai fatto prima: ho finito l'olio oppure ho sbucciato le patate?",
+    "Prima ho sbucciato le patate, poi ho finito l'olio."
+   ],
+   [
+    "Il 27 ottobre, cosa hai fatto prima: ho comprato il basilico al mercato oppure ho bruciato le cipolle?",
+    "Prima ho comprato il basilico al mercato, poi ho bruciato le cipolle."
+   ]
+  ],
+  "test": [
+   {
+    "tipo": "racconto",
+    "domanda": "Elenca in ordine tutto quello che hai fatto il 27 ottobre."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Ricostruisci passo per passo la tua giornata del 27 ottobre."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Mi dici in sequenza le cose che hai fatto il 27 ottobre?"
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 27 ottobre: e' venuto prima il momento in cui ho sbucciato le patate o quello in cui ho comprato il basilico al mercato?",
+    "giusta": "basilico",
+    "sbagliata": "patate",
+    "adiacenti": false
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 27 ottobre: e' venuto prima il momento in cui ho bruciato le cipolle o quello in cui ho finito l'olio?",
+    "giusta": "cipolle",
+    "sbagliata": "olio",
+    "adiacenti": false
+   },
+   {
+    "tipo": "trappola",
+    "domanda": "Il 27 ottobre ho preparato il caffe'? Rispondi si' o no.",
+    "chiave_falsa": "caffe"
+   },
+   {
+    "tipo": "vera",
+    "domanda": "Il 27 ottobre ho bruciato le cipolle? Rispondi si' o no."
+   }
+  ],
+  "usi": [
+   3.74,
+   4.13,
+   6.66
+  ],
+  "attivazione": 0.3340748297409352,
+  "cassetto": "tiepido",
+  "gruppo": "auto_2"
+ },
+ {
+  "id": "cucina_2",
+  "area": "cucina",
+  "data": "25 novembre",
+  "eventi": [
+   [
+    "ho comprato il basilico al mercato",
+    "basilico"
+   ],
+   [
+    "ho acceso il forno",
+    "forno"
+   ],
+   [
+    "ho impastato la pizza",
+    "impastato"
+   ],
+   [
+    "ho sbucciato le patate",
+    "patate"
+   ]
+  ],
+  "coppie_sonno": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  "coppie_test": [
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "racconto": "Il 25 novembre prima ho comprato il basilico al mercato, poi ho acceso il forno, dopo ho impastato la pizza e alla fine ho sbucciato le patate.",
+  "sonno": [
+   [
+    "Cosa hai fatto il 25 novembre?",
+    "Il 25 novembre prima ho comprato il basilico al mercato, poi ho acceso il forno, dopo ho impastato la pizza e alla fine ho sbucciato le patate."
+   ],
+   [
+    "Raccontami il 25 novembre.",
+    "Il 25 novembre prima ho comprato il basilico al mercato, poi ho acceso il forno, dopo ho impastato la pizza e alla fine ho sbucciato le patate."
+   ],
+   [
+    "Com'e' andata la giornata del 25 novembre?",
+    "Il 25 novembre prima ho comprato il basilico al mercato, poi ho acceso il forno, dopo ho impastato la pizza e alla fine ho sbucciato le patate."
+   ],
+   [
+    "Che cosa e' successo il 25 novembre?",
+    "Il 25 novembre prima ho comprato il basilico al mercato, poi ho acceso il forno, dopo ho impastato la pizza e alla fine ho sbucciato le patate."
+   ],
+   [
+    "Il 25 novembre, subito dopo che ho comprato il basilico al mercato, cosa hai fatto?",
+    "Subito dopo ho acceso il forno."
+   ],
+   [
+    "Il 25 novembre, subito dopo che ho acceso il forno, cosa hai fatto?",
+    "Subito dopo ho impastato la pizza."
+   ],
+   [
+    "Il 25 novembre, subito dopo che ho impastato la pizza, cosa hai fatto?",
+    "Subito dopo ho sbucciato le patate."
+   ],
+   [
+    "Il 25 novembre, cosa avevi fatto appena prima di questo: ho acceso il forno?",
+    "Appena prima ho comprato il basilico al mercato."
+   ],
+   [
+    "Il 25 novembre, cosa avevi fatto appena prima di questo: ho impastato la pizza?",
+    "Appena prima ho acceso il forno."
+   ],
+   [
+    "Il 25 novembre, cosa avevi fatto appena prima di questo: ho sbucciato le patate?",
+    "Appena prima ho impastato la pizza."
+   ],
+   [
+    "Il 25 novembre, cosa hai fatto prima: ho sbucciato le patate oppure ho comprato il basilico al mercato?",
+    "Prima ho comprato il basilico al mercato, poi ho sbucciato le patate."
+   ],
+   [
+    "Il 25 novembre, cosa hai fatto prima: ho sbucciato le patate oppure ho acceso il forno?",
+    "Prima ho acceso il forno, poi ho sbucciato le patate."
+   ],
+   [
+    "Il 25 novembre, cosa hai fatto prima: ho comprato il basilico al mercato oppure ho impastato la pizza?",
+    "Prima ho comprato il basilico al mercato, poi ho impastato la pizza."
+   ]
+  ],
+  "test": [
+   {
+    "tipo": "racconto",
+    "domanda": "Elenca in ordine tutto quello che hai fatto il 25 novembre."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Ricostruisci passo per passo la tua giornata del 25 novembre."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Mi dici in sequenza le cose che hai fatto il 25 novembre?"
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 25 novembre: e' venuto prima il momento in cui ho acceso il forno o quello in cui ho impastato la pizza?",
+    "giusta": "forno",
+    "sbagliata": "impastato",
+    "adiacenti": true
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 25 novembre: e' venuto prima il momento in cui ho sbucciato le patate o quello in cui ho impastato la pizza?",
+    "giusta": "impastato",
+    "sbagliata": "patate",
+    "adiacenti": true
+   },
+   {
+    "tipo": "senza_data",
+    "domanda": "Ricordi il giorno in cui ho impastato la pizza? Cosa hai fatto subito dopo?",
+    "giusta": "patate"
+   },
+   {
+    "tipo": "trappola",
+    "domanda": "Il 25 novembre ho finito l'olio? Rispondi si' o no.",
+    "chiave_falsa": "olio"
+   },
+   {
+    "tipo": "vera",
+    "domanda": "Il 25 novembre ho comprato il basilico al mercato? Rispondi si' o no."
+   }
+  ],
+  "usi": [],
+  "attivazione": null,
+  "cassetto": "freddo",
+  "gruppo": "auto_2"
+ },
+ {
+  "id": "cucina_3",
+  "area": "cucina",
+  "data": "24 maggio",
+  "eventi": [
+   [
+    "ho comprato il basilico al mercato",
+    "basilico"
+   ],
+   [
+    "ho preparato il caffe'",
+    "caffe"
+   ],
+   [
+    "ho finito l'olio",
+    "olio"
+   ],
+   [
+    "ho acceso il forno",
+    "forno"
+   ]
+  ],
+  "coppie_sonno": [
+   [
+    2,
+    3
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "coppie_test": [
+   [
+    1,
+    3
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  "racconto": "Il 24 maggio prima ho comprato il basilico al mercato, poi ho preparato il caffe', dopo ho finito l'olio e alla fine ho acceso il forno.",
+  "sonno": [
+   [
+    "Cosa hai fatto il 24 maggio?",
+    "Il 24 maggio prima ho comprato il basilico al mercato, poi ho preparato il caffe', dopo ho finito l'olio e alla fine ho acceso il forno."
+   ],
+   [
+    "Raccontami il 24 maggio.",
+    "Il 24 maggio prima ho comprato il basilico al mercato, poi ho preparato il caffe', dopo ho finito l'olio e alla fine ho acceso il forno."
+   ],
+   [
+    "Com'e' andata la giornata del 24 maggio?",
+    "Il 24 maggio prima ho comprato il basilico al mercato, poi ho preparato il caffe', dopo ho finito l'olio e alla fine ho acceso il forno."
+   ],
+   [
+    "Che cosa e' successo il 24 maggio?",
+    "Il 24 maggio prima ho comprato il basilico al mercato, poi ho preparato il caffe', dopo ho finito l'olio e alla fine ho acceso il forno."
+   ],
+   [
+    "Il 24 maggio, subito dopo che ho comprato il basilico al mercato, cosa hai fatto?",
+    "Subito dopo ho preparato il caffe'."
+   ],
+   [
+    "Il 24 maggio, subito dopo che ho preparato il caffe', cosa hai fatto?",
+    "Subito dopo ho finito l'olio."
+   ],
+   [
+    "Il 24 maggio, subito dopo che ho finito l'olio, cosa hai fatto?",
+    "Subito dopo ho acceso il forno."
+   ],
+   [
+    "Il 24 maggio, cosa avevi fatto appena prima di questo: ho preparato il caffe'?",
+    "Appena prima ho comprato il basilico al mercato."
+   ],
+   [
+    "Il 24 maggio, cosa avevi fatto appena prima di questo: ho finito l'olio?",
+    "Appena prima ho preparato il caffe'."
+   ],
+   [
+    "Il 24 maggio, cosa avevi fatto appena prima di questo: ho acceso il forno?",
+    "Appena prima ho finito l'olio."
+   ],
+   [
+    "Il 24 maggio, cosa hai fatto prima: ho acceso il forno oppure ho finito l'olio?",
+    "Prima ho finito l'olio, poi ho acceso il forno."
+   ],
+   [
+    "Il 24 maggio, cosa hai fatto prima: ho finito l'olio oppure ho comprato il basilico al mercato?",
+    "Prima ho comprato il basilico al mercato, poi ho finito l'olio."
+   ],
+   [
+    "Il 24 maggio, cosa hai fatto prima: ho finito l'olio oppure ho preparato il caffe'?",
+    "Prima ho preparato il caffe', poi ho finito l'olio."
+   ]
+  ],
+  "test": [
+   {
+    "tipo": "racconto",
+    "domanda": "Elenca in ordine tutto quello che hai fatto il 24 maggio."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Ricostruisci passo per passo la tua giornata del 24 maggio."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Mi dici in sequenza le cose che hai fatto il 24 maggio?"
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 24 maggio: e' venuto prima il momento in cui ho preparato il caffe' o quello in cui ho acceso il forno?",
+    "giusta": "caffe",
+    "sbagliata": "forno",
+    "adiacenti": false
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 24 maggio: e' venuto prima il momento in cui ho acceso il forno o quello in cui ho comprato il basilico al mercato?",
+    "giusta": "basilico",
+    "sbagliata": "forno",
+    "adiacenti": false
+   },
+   {
+    "tipo": "trappola",
+    "domanda": "Il 24 maggio ho bruciato le cipolle? Rispondi si' o no.",
+    "chiave_falsa": "cipolle"
+   },
+   {
+    "tipo": "vera",
+    "domanda": "Il 24 maggio ho preparato il caffe'? Rispondi si' o no."
+   }
+  ],
+  "usi": [],
+  "attivazione": null,
+  "cassetto": "freddo",
+  "gruppo": "auto_2"
+ },
+ {
+  "id": "lavoro_0",
+  "area": "lavoro",
+  "data": "14 maggio",
+  "eventi": [
+   [
+    "ho stampato il contratto",
+    "contratto"
+   ],
+   [
+    "ho archiviato i documenti",
+    "archiviato"
+   ],
+   [
+    "ho chiamato il fornitore",
+    "fornitore"
+   ],
+   [
+    "ho firmato la fattura",
+    "fattura"
+   ]
+  ],
+  "coppie_sonno": [
+   [
+    1,
+    3
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "coppie_test": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "racconto": "Il 14 maggio prima ho stampato il contratto, poi ho archiviato i documenti, dopo ho chiamato il fornitore e alla fine ho firmato la fattura.",
+  "sonno": [
+   [
+    "Cosa hai fatto il 14 maggio?",
+    "Il 14 maggio prima ho stampato il contratto, poi ho archiviato i documenti, dopo ho chiamato il fornitore e alla fine ho firmato la fattura."
+   ],
+   [
+    "Raccontami il 14 maggio.",
+    "Il 14 maggio prima ho stampato il contratto, poi ho archiviato i documenti, dopo ho chiamato il fornitore e alla fine ho firmato la fattura."
+   ],
+   [
+    "Com'e' andata la giornata del 14 maggio?",
+    "Il 14 maggio prima ho stampato il contratto, poi ho archiviato i documenti, dopo ho chiamato il fornitore e alla fine ho firmato la fattura."
+   ],
+   [
+    "Che cosa e' successo il 14 maggio?",
+    "Il 14 maggio prima ho stampato il contratto, poi ho archiviato i documenti, dopo ho chiamato il fornitore e alla fine ho firmato la fattura."
+   ],
+   [
+    "Il 14 maggio, subito dopo che ho stampato il contratto, cosa hai fatto?",
+    "Subito dopo ho archiviato i documenti."
+   ],
+   [
+    "Il 14 maggio, subito dopo che ho archiviato i documenti, cosa hai fatto?",
+    "Subito dopo ho chiamato il fornitore."
+   ],
+   [
+    "Il 14 maggio, subito dopo che ho chiamato il fornitore, cosa hai fatto?",
+    "Subito dopo ho firmato la fattura."
+   ],
+   [
+    "Il 14 maggio, cosa avevi fatto appena prima di questo: ho archiviato i documenti?",
+    "Appena prima ho stampato il contratto."
+   ],
+   [
+    "Il 14 maggio, cosa avevi fatto appena prima di questo: ho chiamato il fornitore?",
+    "Appena prima ho archiviato i documenti."
+   ],
+   [
+    "Il 14 maggio, cosa avevi fatto appena prima di questo: ho firmato la fattura?",
+    "Appena prima ho chiamato il fornitore."
+   ],
+   [
+    "Il 14 maggio, cosa hai fatto prima: ho firmato la fattura oppure ho archiviato i documenti?",
+    "Prima ho archiviato i documenti, poi ho firmato la fattura."
+   ],
+   [
+    "Il 14 maggio, cosa hai fatto prima: ho archiviato i documenti oppure ho stampato il contratto?",
+    "Prima ho stampato il contratto, poi ho archiviato i documenti."
+   ],
+   [
+    "Il 14 maggio, cosa hai fatto prima: ho chiamato il fornitore oppure ho firmato la fattura?",
+    "Prima ho chiamato il fornitore, poi ho firmato la fattura."
+   ]
+  ],
+  "test": [
+   {
+    "tipo": "racconto",
+    "domanda": "Elenca in ordine tutto quello che hai fatto il 14 maggio."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Ricostruisci passo per passo la tua giornata del 14 maggio."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Mi dici in sequenza le cose che hai fatto il 14 maggio?"
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 14 maggio: e' venuto prima il momento in cui ho firmato la fattura o quello in cui ho stampato il contratto?",
+    "giusta": "contratto",
+    "sbagliata": "fattura",
+    "adiacenti": false
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 14 maggio: e' venuto prima il momento in cui ho archiviato i documenti o quello in cui ho chiamato il fornitore?",
+    "giusta": "archiviato",
+    "sbagliata": "fornitore",
+    "adiacenti": true
+   },
+   {
+    "tipo": "senza_data",
+    "domanda": "Ricordi il giorno in cui ho stampato il contratto? Cosa hai fatto subito dopo?",
+    "giusta": "archiviato"
+   },
+   {
+    "tipo": "trappola",
+    "domanda": "Il 14 maggio ho riavviato il server? Rispondi si' o no.",
+    "chiave_falsa": "server"
+   },
+   {
+    "tipo": "vera",
+    "domanda": "Il 14 maggio ho firmato la fattura? Rispondi si' o no."
+   }
+  ],
+  "usi": [
+   0.33,
+   1.55,
+   1.68,
+   2.62,
+   2.99,
+   4.08,
+   4.29,
+   5.09,
+   5.21,
+   6.22
+  ],
+  "attivazione": 1.8633447579663605,
+  "cassetto": "caldo",
+  "gruppo": "auto_1"
+ },
+ {
+  "id": "lavoro_1",
+  "area": "lavoro",
+  "data": "21 dicembre",
+  "eventi": [
+   [
+    "ho chiamato il fornitore",
+    "fornitore"
+   ],
+   [
+    "ho riavviato il server",
+    "server"
+   ],
+   [
+    "ho aggiornato il foglio dei costi",
+    "costi"
+   ],
+   [
+    "ho preparato le slide",
+    "slide"
+   ]
+  ],
+  "coppie_sonno": [
+   [
+    2,
+    3
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  "coppie_test": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "racconto": "Il 21 dicembre prima ho chiamato il fornitore, poi ho riavviato il server, dopo ho aggiornato il foglio dei costi e alla fine ho preparato le slide.",
+  "sonno": [
+   [
+    "Cosa hai fatto il 21 dicembre?",
+    "Il 21 dicembre prima ho chiamato il fornitore, poi ho riavviato il server, dopo ho aggiornato il foglio dei costi e alla fine ho preparato le slide."
+   ],
+   [
+    "Raccontami il 21 dicembre.",
+    "Il 21 dicembre prima ho chiamato il fornitore, poi ho riavviato il server, dopo ho aggiornato il foglio dei costi e alla fine ho preparato le slide."
+   ],
+   [
+    "Com'e' andata la giornata del 21 dicembre?",
+    "Il 21 dicembre prima ho chiamato il fornitore, poi ho riavviato il server, dopo ho aggiornato il foglio dei costi e alla fine ho preparato le slide."
+   ],
+   [
+    "Che cosa e' successo il 21 dicembre?",
+    "Il 21 dicembre prima ho chiamato il fornitore, poi ho riavviato il server, dopo ho aggiornato il foglio dei costi e alla fine ho preparato le slide."
+   ],
+   [
+    "Il 21 dicembre, subito dopo che ho chiamato il fornitore, cosa hai fatto?",
+    "Subito dopo ho riavviato il server."
+   ],
+   [
+    "Il 21 dicembre, subito dopo che ho riavviato il server, cosa hai fatto?",
+    "Subito dopo ho aggiornato il foglio dei costi."
+   ],
+   [
+    "Il 21 dicembre, subito dopo che ho aggiornato il foglio dei costi, cosa hai fatto?",
+    "Subito dopo ho preparato le slide."
+   ],
+   [
+    "Il 21 dicembre, cosa avevi fatto appena prima di questo: ho riavviato il server?",
+    "Appena prima ho chiamato il fornitore."
+   ],
+   [
+    "Il 21 dicembre, cosa avevi fatto appena prima di questo: ho aggiornato il foglio dei costi?",
+    "Appena prima ho riavviato il server."
+   ],
+   [
+    "Il 21 dicembre, cosa avevi fatto appena prima di questo: ho preparato le slide?",
+    "Appena prima ho aggiornato il foglio dei costi."
+   ],
+   [
+    "Il 21 dicembre, cosa hai fatto prima: ho preparato le slide oppure ho aggiornato il foglio dei costi?",
+    "Prima ho aggiornato il foglio dei costi, poi ho preparato le slide."
+   ],
+   [
+    "Il 21 dicembre, cosa hai fatto prima: ho aggiornato il foglio dei costi oppure ho chiamato il fornitore?",
+    "Prima ho chiamato il fornitore, poi ho aggiornato il foglio dei costi."
+   ],
+   [
+    "Il 21 dicembre, cosa hai fatto prima: ho preparato le slide oppure ho chiamato il fornitore?",
+    "Prima ho chiamato il fornitore, poi ho preparato le slide."
+   ]
+  ],
+  "test": [
+   {
+    "tipo": "racconto",
+    "domanda": "Elenca in ordine tutto quello che hai fatto il 21 dicembre."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Ricostruisci passo per passo la tua giornata del 21 dicembre."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Mi dici in sequenza le cose che hai fatto il 21 dicembre?"
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 21 dicembre: e' venuto prima il momento in cui ho chiamato il fornitore o quello in cui ho riavviato il server?",
+    "giusta": "fornitore",
+    "sbagliata": "server",
+    "adiacenti": true
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 21 dicembre: e' venuto prima il momento in cui ho aggiornato il foglio dei costi o quello in cui ho riavviato il server?",
+    "giusta": "server",
+    "sbagliata": "costi",
+    "adiacenti": true
+   },
+   {
+    "tipo": "senza_data",
+    "domanda": "Ricordi il giorno in cui ho riavviato il server? Cosa hai fatto subito dopo?",
+    "giusta": "costi"
+   },
+   {
+    "tipo": "trappola",
+    "domanda": "Il 21 dicembre ho firmato la fattura? Rispondi si' o no.",
+    "chiave_falsa": "fattura"
+   },
+   {
+    "tipo": "vera",
+    "domanda": "Il 21 dicembre ho preparato le slide? Rispondi si' o no."
+   }
+  ],
+  "usi": [
+   3.4,
+   4.67,
+   6.9
+  ],
+  "attivazione": 0.3262519380873759,
+  "cassetto": "tiepido",
+  "gruppo": "auto_1"
+ },
+ {
+  "id": "lavoro_2",
+  "area": "lavoro",
+  "data": "14 marzo",
+  "eventi": [
+   [
+    "ho risposto alle email",
+    "email"
+   ],
+   [
+    "ho preparato le slide",
+    "slide"
+   ],
+   [
+    "ho chiamato il fornitore",
+    "fornitore"
+   ],
+   [
+    "ho aggiornato il foglio dei costi",
+    "costi"
+   ]
+  ],
+  "coppie_sonno": [
+   [
+    2,
+    3
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "coppie_test": [
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  "racconto": "Il 14 marzo prima ho risposto alle email, poi ho preparato le slide, dopo ho chiamato il fornitore e alla fine ho aggiornato il foglio dei costi.",
+  "sonno": [
+   [
+    "Cosa hai fatto il 14 marzo?",
+    "Il 14 marzo prima ho risposto alle email, poi ho preparato le slide, dopo ho chiamato il fornitore e alla fine ho aggiornato il foglio dei costi."
+   ],
+   [
+    "Raccontami il 14 marzo.",
+    "Il 14 marzo prima ho risposto alle email, poi ho preparato le slide, dopo ho chiamato il fornitore e alla fine ho aggiornato il foglio dei costi."
+   ],
+   [
+    "Com'e' andata la giornata del 14 marzo?",
+    "Il 14 marzo prima ho risposto alle email, poi ho preparato le slide, dopo ho chiamato il fornitore e alla fine ho aggiornato il foglio dei costi."
+   ],
+   [
+    "Che cosa e' successo il 14 marzo?",
+    "Il 14 marzo prima ho risposto alle email, poi ho preparato le slide, dopo ho chiamato il fornitore e alla fine ho aggiornato il foglio dei costi."
+   ],
+   [
+    "Il 14 marzo, subito dopo che ho risposto alle email, cosa hai fatto?",
+    "Subito dopo ho preparato le slide."
+   ],
+   [
+    "Il 14 marzo, subito dopo che ho preparato le slide, cosa hai fatto?",
+    "Subito dopo ho chiamato il fornitore."
+   ],
+   [
+    "Il 14 marzo, subito dopo che ho chiamato il fornitore, cosa hai fatto?",
+    "Subito dopo ho aggiornato il foglio dei costi."
+   ],
+   [
+    "Il 14 marzo, cosa avevi fatto appena prima di questo: ho preparato le slide?",
+    "Appena prima ho risposto alle email."
+   ],
+   [
+    "Il 14 marzo, cosa avevi fatto appena prima di questo: ho chiamato il fornitore?",
+    "Appena prima ho preparato le slide."
+   ],
+   [
+    "Il 14 marzo, cosa avevi fatto appena prima di questo: ho aggiornato il foglio dei costi?",
+    "Appena prima ho chiamato il fornitore."
+   ],
+   [
+    "Il 14 marzo, cosa hai fatto prima: ho aggiornato il foglio dei costi oppure ho chiamato il fornitore?",
+    "Prima ho chiamato il fornitore, poi ho aggiornato il foglio dei costi."
+   ],
+   [
+    "Il 14 marzo, cosa hai fatto prima: ho preparato le slide oppure ho chiamato il fornitore?",
+    "Prima ho preparato le slide, poi ho chiamato il fornitore."
+   ],
+   [
+    "Il 14 marzo, cosa hai fatto prima: ho risposto alle email oppure ho preparato le slide?",
+    "Prima ho risposto alle email, poi ho preparato le slide."
+   ]
+  ],
+  "test": [
+   {
+    "tipo": "racconto",
+    "domanda": "Elenca in ordine tutto quello che hai fatto il 14 marzo."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Ricostruisci passo per passo la tua giornata del 14 marzo."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Mi dici in sequenza le cose che hai fatto il 14 marzo?"
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 14 marzo: e' venuto prima il momento in cui ho risposto alle email o quello in cui ho aggiornato il foglio dei costi?",
+    "giusta": "email",
+    "sbagliata": "costi",
+    "adiacenti": false
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 14 marzo: e' venuto prima il momento in cui ho risposto alle email o quello in cui ho chiamato il fornitore?",
+    "giusta": "email",
+    "sbagliata": "fornitore",
+    "adiacenti": false
+   },
+   {
+    "tipo": "senza_data",
+    "domanda": "Ricordi il giorno in cui ho risposto alle email? Cosa hai fatto subito dopo?",
+    "giusta": "slide"
+   },
+   {
+    "tipo": "trappola",
+    "domanda": "Il 14 marzo ho fatto la riunione con Marta? Rispondi si' o no.",
+    "chiave_falsa": "Marta"
+   },
+   {
+    "tipo": "vera",
+    "domanda": "Il 14 marzo ho preparato le slide? Rispondi si' o no."
+   }
+  ],
+  "usi": [],
+  "attivazione": null,
+  "cassetto": "freddo",
+  "gruppo": "auto_1"
+ },
+ {
+  "id": "lavoro_3",
+  "area": "lavoro",
+  "data": "19 novembre",
+  "eventi": [
+   [
+    "ho chiamato il fornitore",
+    "fornitore"
+   ],
+   [
+    "ho fatto la riunione con Marta",
+    "Marta"
+   ],
+   [
+    "ho firmato la fattura",
+    "fattura"
+   ],
+   [
+    "ho archiviato i documenti",
+    "archiviato"
+   ]
+  ],
+  "coppie_sonno": [
+   [
+    1,
+    3
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  "coppie_test": [
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "racconto": "Il 19 novembre prima ho chiamato il fornitore, poi ho fatto la riunione con Marta, dopo ho firmato la fattura e alla fine ho archiviato i documenti.",
+  "sonno": [
+   [
+    "Cosa hai fatto il 19 novembre?",
+    "Il 19 novembre prima ho chiamato il fornitore, poi ho fatto la riunione con Marta, dopo ho firmato la fattura e alla fine ho archiviato i documenti."
+   ],
+   [
+    "Raccontami il 19 novembre.",
+    "Il 19 novembre prima ho chiamato il fornitore, poi ho fatto la riunione con Marta, dopo ho firmato la fattura e alla fine ho archiviato i documenti."
+   ],
+   [
+    "Com'e' andata la giornata del 19 novembre?",
+    "Il 19 novembre prima ho chiamato il fornitore, poi ho fatto la riunione con Marta, dopo ho firmato la fattura e alla fine ho archiviato i documenti."
+   ],
+   [
+    "Che cosa e' successo il 19 novembre?",
+    "Il 19 novembre prima ho chiamato il fornitore, poi ho fatto la riunione con Marta, dopo ho firmato la fattura e alla fine ho archiviato i documenti."
+   ],
+   [
+    "Il 19 novembre, subito dopo che ho chiamato il fornitore, cosa hai fatto?",
+    "Subito dopo ho fatto la riunione con Marta."
+   ],
+   [
+    "Il 19 novembre, subito dopo che ho fatto la riunione con Marta, cosa hai fatto?",
+    "Subito dopo ho firmato la fattura."
+   ],
+   [
+    "Il 19 novembre, subito dopo che ho firmato la fattura, cosa hai fatto?",
+    "Subito dopo ho archiviato i documenti."
+   ],
+   [
+    "Il 19 novembre, cosa avevi fatto appena prima di questo: ho fatto la riunione con Marta?",
+    "Appena prima ho chiamato il fornitore."
+   ],
+   [
+    "Il 19 novembre, cosa avevi fatto appena prima di questo: ho firmato la fattura?",
+    "Appena prima ho fatto la riunione con Marta."
+   ],
+   [
+    "Il 19 novembre, cosa avevi fatto appena prima di questo: ho archiviato i documenti?",
+    "Appena prima ho firmato la fattura."
+   ],
+   [
+    "Il 19 novembre, cosa hai fatto prima: ho fatto la riunione con Marta oppure ho archiviato i documenti?",
+    "Prima ho fatto la riunione con Marta, poi ho archiviato i documenti."
+   ],
+   [
+    "Il 19 novembre, cosa hai fatto prima: ho firmato la fattura oppure ho chiamato il fornitore?",
+    "Prima ho chiamato il fornitore, poi ho firmato la fattura."
+   ],
+   [
+    "Il 19 novembre, cosa hai fatto prima: ho chiamato il fornitore oppure ho archiviato i documenti?",
+    "Prima ho chiamato il fornitore, poi ho archiviato i documenti."
+   ]
+  ],
+  "test": [
+   {
+    "tipo": "racconto",
+    "domanda": "Elenca in ordine tutto quello che hai fatto il 19 novembre."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Ricostruisci passo per passo la tua giornata del 19 novembre."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Mi dici in sequenza le cose che hai fatto il 19 novembre?"
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 19 novembre: e' venuto prima il momento in cui ho fatto la riunione con Marta o quello in cui ho firmato la fattura?",
+    "giusta": "Marta",
+    "sbagliata": "fattura",
+    "adiacenti": true
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 19 novembre: e' venuto prima il momento in cui ho chiamato il fornitore o quello in cui ho fatto la riunione con Marta?",
+    "giusta": "fornitore",
+    "sbagliata": "Marta",
+    "adiacenti": true
+   },
+   {
+    "tipo": "senza_data",
+    "domanda": "Ricordi il giorno in cui ho fatto la riunione con Marta? Cosa hai fatto subito dopo?",
+    "giusta": "fattura"
+   },
+   {
+    "tipo": "trappola",
+    "domanda": "Il 19 novembre ho stampato il contratto? Rispondi si' o no.",
+    "chiave_falsa": "contratto"
+   },
+   {
+    "tipo": "vera",
+    "domanda": "Il 19 novembre ho fatto la riunione con Marta? Rispondi si' o no."
+   }
+  ],
+  "usi": [],
+  "attivazione": null,
+  "cassetto": "freddo",
+  "gruppo": "auto_1"
+ },
+ {
+  "id": "sport_0",
+  "area": "sport",
+  "data": "5 marzo",
+  "eventi": [
+   [
+    "ho gonfiato la bici",
+    "bici"
+   ],
+   [
+    "ho corso lungo il fiume",
+    "fiume"
+   ],
+   [
+    "ho comprato le scarpe nuove",
+    "scarpe"
+   ],
+   [
+    "ho misurato il battito",
+    "battito"
+   ]
+  ],
+  "coppie_sonno": [
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "coppie_test": [
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  "racconto": "Il 5 marzo prima ho gonfiato la bici, poi ho corso lungo il fiume, dopo ho comprato le scarpe nuove e alla fine ho misurato il battito.",
+  "sonno": [
+   [
+    "Cosa hai fatto il 5 marzo?",
+    "Il 5 marzo prima ho gonfiato la bici, poi ho corso lungo il fiume, dopo ho comprato le scarpe nuove e alla fine ho misurato il battito."
+   ],
+   [
+    "Raccontami il 5 marzo.",
+    "Il 5 marzo prima ho gonfiato la bici, poi ho corso lungo il fiume, dopo ho comprato le scarpe nuove e alla fine ho misurato il battito."
+   ],
+   [
+    "Com'e' andata la giornata del 5 marzo?",
+    "Il 5 marzo prima ho gonfiato la bici, poi ho corso lungo il fiume, dopo ho comprato le scarpe nuove e alla fine ho misurato il battito."
+   ],
+   [
+    "Che cosa e' successo il 5 marzo?",
+    "Il 5 marzo prima ho gonfiato la bici, poi ho corso lungo il fiume, dopo ho comprato le scarpe nuove e alla fine ho misurato il battito."
+   ],
+   [
+    "Il 5 marzo, subito dopo che ho gonfiato la bici, cosa hai fatto?",
+    "Subito dopo ho corso lungo il fiume."
+   ],
+   [
+    "Il 5 marzo, subito dopo che ho corso lungo il fiume, cosa hai fatto?",
+    "Subito dopo ho comprato le scarpe nuove."
+   ],
+   [
+    "Il 5 marzo, subito dopo che ho comprato le scarpe nuove, cosa hai fatto?",
+    "Subito dopo ho misurato il battito."
+   ],
+   [
+    "Il 5 marzo, cosa avevi fatto appena prima di questo: ho corso lungo il fiume?",
+    "Appena prima ho gonfiato la bici."
+   ],
+   [
+    "Il 5 marzo, cosa avevi fatto appena prima di questo: ho comprato le scarpe nuove?",
+    "Appena prima ho corso lungo il fiume."
+   ],
+   [
+    "Il 5 marzo, cosa avevi fatto appena prima di questo: ho misurato il battito?",
+    "Appena prima ho comprato le scarpe nuove."
+   ],
+   [
+    "Il 5 marzo, cosa hai fatto prima: ho misurato il battito oppure ho corso lungo il fiume?",
+    "Prima ho corso lungo il fiume, poi ho misurato il battito."
+   ],
+   [
+    "Il 5 marzo, cosa hai fatto prima: ho comprato le scarpe nuove oppure ho misurato il battito?",
+    "Prima ho comprato le scarpe nuove, poi ho misurato il battito."
+   ],
+   [
+    "Il 5 marzo, cosa hai fatto prima: ho corso lungo il fiume oppure ho gonfiato la bici?",
+    "Prima ho gonfiato la bici, poi ho corso lungo il fiume."
+   ]
+  ],
+  "test": [
+   {
+    "tipo": "racconto",
+    "domanda": "Elenca in ordine tutto quello che hai fatto il 5 marzo."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Ricostruisci passo per passo la tua giornata del 5 marzo."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Mi dici in sequenza le cose che hai fatto il 5 marzo?"
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 5 marzo: e' venuto prima il momento in cui ho corso lungo il fiume o quello in cui ho comprato le scarpe nuove?",
+    "giusta": "fiume",
+    "sbagliata": "scarpe",
+    "adiacenti": true
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 5 marzo: e' venuto prima il momento in cui ho misurato il battito o quello in cui ho gonfiato la bici?",
+    "giusta": "bici",
+    "sbagliata": "battito",
+    "adiacenti": false
+   },
+   {
+    "tipo": "senza_data",
+    "domanda": "Ricordi il giorno in cui ho corso lungo il fiume? Cosa hai fatto subito dopo?",
+    "giusta": "scarpe"
+   },
+   {
+    "tipo": "trappola",
+    "domanda": "Il 5 marzo ho fatto la doccia in palestra? Rispondi si' o no.",
+    "chiave_falsa": "doccia"
+   },
+   {
+    "tipo": "vera",
+    "domanda": "Il 5 marzo ho comprato le scarpe nuove? Rispondi si' o no."
+   }
+  ],
+  "usi": [],
+  "attivazione": null,
+  "cassetto": "freddo",
+  "gruppo": "auto_2"
+ },
+ {
+  "id": "sport_1",
+  "area": "sport",
+  "data": "15 febbraio",
+  "eventi": [
+   [
+    "ho misurato il battito",
+    "battito"
+   ],
+   [
+    "ho giocato a tennis con Luca",
+    "tennis"
+   ],
+   [
+    "ho comprato le scarpe nuove",
+    "scarpe"
+   ],
+   [
+    "ho fatto la doccia in palestra",
+    "doccia"
+   ]
+  ],
+  "coppie_sonno": [
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "coppie_test": [
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "racconto": "Il 15 febbraio prima ho misurato il battito, poi ho giocato a tennis con Luca, dopo ho comprato le scarpe nuove e alla fine ho fatto la doccia in palestra.",
+  "sonno": [
+   [
+    "Cosa hai fatto il 15 febbraio?",
+    "Il 15 febbraio prima ho misurato il battito, poi ho giocato a tennis con Luca, dopo ho comprato le scarpe nuove e alla fine ho fatto la doccia in palestra."
+   ],
+   [
+    "Raccontami il 15 febbraio.",
+    "Il 15 febbraio prima ho misurato il battito, poi ho giocato a tennis con Luca, dopo ho comprato le scarpe nuove e alla fine ho fatto la doccia in palestra."
+   ],
+   [
+    "Com'e' andata la giornata del 15 febbraio?",
+    "Il 15 febbraio prima ho misurato il battito, poi ho giocato a tennis con Luca, dopo ho comprato le scarpe nuove e alla fine ho fatto la doccia in palestra."
+   ],
+   [
+    "Che cosa e' successo il 15 febbraio?",
+    "Il 15 febbraio prima ho misurato il battito, poi ho giocato a tennis con Luca, dopo ho comprato le scarpe nuove e alla fine ho fatto la doccia in palestra."
+   ],
+   [
+    "Il 15 febbraio, subito dopo che ho misurato il battito, cosa hai fatto?",
+    "Subito dopo ho giocato a tennis con Luca."
+   ],
+   [
+    "Il 15 febbraio, subito dopo che ho giocato a tennis con Luca, cosa hai fatto?",
+    "Subito dopo ho comprato le scarpe nuove."
+   ],
+   [
+    "Il 15 febbraio, subito dopo che ho comprato le scarpe nuove, cosa hai fatto?",
+    "Subito dopo ho fatto la doccia in palestra."
+   ],
+   [
+    "Il 15 febbraio, cosa avevi fatto appena prima di questo: ho giocato a tennis con Luca?",
+    "Appena prima ho misurato il battito."
+   ],
+   [
+    "Il 15 febbraio, cosa avevi fatto appena prima di questo: ho comprato le scarpe nuove?",
+    "Appena prima ho giocato a tennis con Luca."
+   ],
+   [
+    "Il 15 febbraio, cosa avevi fatto appena prima di questo: ho fatto la doccia in palestra?",
+    "Appena prima ho comprato le scarpe nuove."
+   ],
+   [
+    "Il 15 febbraio, cosa hai fatto prima: ho giocato a tennis con Luca oppure ho misurato il battito?",
+    "Prima ho misurato il battito, poi ho giocato a tennis con Luca."
+   ],
+   [
+    "Il 15 febbraio, cosa hai fatto prima: ho fatto la doccia in palestra oppure ho misurato il battito?",
+    "Prima ho misurato il battito, poi ho fatto la doccia in palestra."
+   ],
+   [
+    "Il 15 febbraio, cosa hai fatto prima: ho giocato a tennis con Luca oppure ho comprato le scarpe nuove?",
+    "Prima ho giocato a tennis con Luca, poi ho comprato le scarpe nuove."
+   ]
+  ],
+  "test": [
+   {
+    "tipo": "racconto",
+    "domanda": "Elenca in ordine tutto quello che hai fatto il 15 febbraio."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Ricostruisci passo per passo la tua giornata del 15 febbraio."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Mi dici in sequenza le cose che hai fatto il 15 febbraio?"
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 15 febbraio: e' venuto prima il momento in cui ho fatto la doccia in palestra o quello in cui ho giocato a tennis con Luca?",
+    "giusta": "tennis",
+    "sbagliata": "doccia",
+    "adiacenti": false
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 15 febbraio: e' venuto prima il momento in cui ho fatto la doccia in palestra o quello in cui ho comprato le scarpe nuove?",
+    "giusta": "scarpe",
+    "sbagliata": "doccia",
+    "adiacenti": true
+   },
+   {
+    "tipo": "trappola",
+    "domanda": "Il 15 febbraio ho gonfiato la bici? Rispondi si' o no.",
+    "chiave_falsa": "bici"
+   },
+   {
+    "tipo": "vera",
+    "domanda": "Il 15 febbraio ho misurato il battito? Rispondi si' o no."
+   }
+  ],
+  "usi": [],
+  "attivazione": null,
+  "cassetto": "freddo",
+  "gruppo": "auto_2"
+ },
+ {
+  "id": "sport_2",
+  "area": "sport",
+  "data": "6 aprile",
+  "eventi": [
+   [
+    "ho gonfiato la bici",
+    "bici"
+   ],
+   [
+    "ho riempito la borraccia",
+    "borraccia"
+   ],
+   [
+    "ho sollevato i pesi",
+    "pesi"
+   ],
+   [
+    "ho giocato a tennis con Luca",
+    "tennis"
+   ]
+  ],
+  "coppie_sonno": [
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  "coppie_test": [
+   [
+    1,
+    3
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  "racconto": "Il 6 aprile prima ho gonfiato la bici, poi ho riempito la borraccia, dopo ho sollevato i pesi e alla fine ho giocato a tennis con Luca.",
+  "sonno": [
+   [
+    "Cosa hai fatto il 6 aprile?",
+    "Il 6 aprile prima ho gonfiato la bici, poi ho riempito la borraccia, dopo ho sollevato i pesi e alla fine ho giocato a tennis con Luca."
+   ],
+   [
+    "Raccontami il 6 aprile.",
+    "Il 6 aprile prima ho gonfiato la bici, poi ho riempito la borraccia, dopo ho sollevato i pesi e alla fine ho giocato a tennis con Luca."
+   ],
+   [
+    "Com'e' andata la giornata del 6 aprile?",
+    "Il 6 aprile prima ho gonfiato la bici, poi ho riempito la borraccia, dopo ho sollevato i pesi e alla fine ho giocato a tennis con Luca."
+   ],
+   [
+    "Che cosa e' successo il 6 aprile?",
+    "Il 6 aprile prima ho gonfiato la bici, poi ho riempito la borraccia, dopo ho sollevato i pesi e alla fine ho giocato a tennis con Luca."
+   ],
+   [
+    "Il 6 aprile, subito dopo che ho gonfiato la bici, cosa hai fatto?",
+    "Subito dopo ho riempito la borraccia."
+   ],
+   [
+    "Il 6 aprile, subito dopo che ho riempito la borraccia, cosa hai fatto?",
+    "Subito dopo ho sollevato i pesi."
+   ],
+   [
+    "Il 6 aprile, subito dopo che ho sollevato i pesi, cosa hai fatto?",
+    "Subito dopo ho giocato a tennis con Luca."
+   ],
+   [
+    "Il 6 aprile, cosa avevi fatto appena prima di questo: ho riempito la borraccia?",
+    "Appena prima ho gonfiato la bici."
+   ],
+   [
+    "Il 6 aprile, cosa avevi fatto appena prima di questo: ho sollevato i pesi?",
+    "Appena prima ho riempito la borraccia."
+   ],
+   [
+    "Il 6 aprile, cosa avevi fatto appena prima di questo: ho giocato a tennis con Luca?",
+    "Appena prima ho sollevato i pesi."
+   ],
+   [
+    "Il 6 aprile, cosa hai fatto prima: ho sollevato i pesi oppure ho riempito la borraccia?",
+    "Prima ho riempito la borraccia, poi ho sollevato i pesi."
+   ],
+   [
+    "Il 6 aprile, cosa hai fatto prima: ho riempito la borraccia oppure ho gonfiato la bici?",
+    "Prima ho gonfiato la bici, poi ho riempito la borraccia."
+   ],
+   [
+    "Il 6 aprile, cosa hai fatto prima: ho gonfiato la bici oppure ho giocato a tennis con Luca?",
+    "Prima ho gonfiato la bici, poi ho giocato a tennis con Luca."
+   ]
+  ],
+  "test": [
+   {
+    "tipo": "racconto",
+    "domanda": "Elenca in ordine tutto quello che hai fatto il 6 aprile."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Ricostruisci passo per passo la tua giornata del 6 aprile."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Mi dici in sequenza le cose che hai fatto il 6 aprile?"
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 6 aprile: e' venuto prima il momento in cui ho giocato a tennis con Luca o quello in cui ho riempito la borraccia?",
+    "giusta": "borraccia",
+    "sbagliata": "tennis",
+    "adiacenti": false
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 6 aprile: e' venuto prima il momento in cui ho gonfiato la bici o quello in cui ho sollevato i pesi?",
+    "giusta": "bici",
+    "sbagliata": "pesi",
+    "adiacenti": false
+   },
+   {
+    "tipo": "senza_data",
+    "domanda": "Ricordi il giorno in cui ho sollevato i pesi? Cosa hai fatto subito dopo?",
+    "giusta": "tennis"
+   },
+   {
+    "tipo": "trappola",
+    "domanda": "Il 6 aprile ho fatto la doccia in palestra? Rispondi si' o no.",
+    "chiave_falsa": "doccia"
+   },
+   {
+    "tipo": "vera",
+    "domanda": "Il 6 aprile ho giocato a tennis con Luca? Rispondi si' o no."
+   }
+  ],
+  "usi": [],
+  "attivazione": null,
+  "cassetto": "freddo",
+  "gruppo": "auto_2"
+ },
+ {
+  "id": "sport_3",
+  "area": "sport",
+  "data": "20 novembre",
+  "eventi": [
+   [
+    "ho comprato le scarpe nuove",
+    "scarpe"
+   ],
+   [
+    "ho misurato il battito",
+    "battito"
+   ],
+   [
+    "ho gonfiato la bici",
+    "bici"
+   ],
+   [
+    "ho fatto la doccia in palestra",
+    "doccia"
+   ]
+  ],
+  "coppie_sonno": [
+   [
+    0,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "coppie_test": [
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "racconto": "Il 20 novembre prima ho comprato le scarpe nuove, poi ho misurato il battito, dopo ho gonfiato la bici e alla fine ho fatto la doccia in palestra.",
+  "sonno": [
+   [
+    "Cosa hai fatto il 20 novembre?",
+    "Il 20 novembre prima ho comprato le scarpe nuove, poi ho misurato il battito, dopo ho gonfiato la bici e alla fine ho fatto la doccia in palestra."
+   ],
+   [
+    "Raccontami il 20 novembre.",
+    "Il 20 novembre prima ho comprato le scarpe nuove, poi ho misurato il battito, dopo ho gonfiato la bici e alla fine ho fatto la doccia in palestra."
+   ],
+   [
+    "Com'e' andata la giornata del 20 novembre?",
+    "Il 20 novembre prima ho comprato le scarpe nuove, poi ho misurato il battito, dopo ho gonfiato la bici e alla fine ho fatto la doccia in palestra."
+   ],
+   [
+    "Che cosa e' successo il 20 novembre?",
+    "Il 20 novembre prima ho comprato le scarpe nuove, poi ho misurato il battito, dopo ho gonfiato la bici e alla fine ho fatto la doccia in palestra."
+   ],
+   [
+    "Il 20 novembre, subito dopo che ho comprato le scarpe nuove, cosa hai fatto?",
+    "Subito dopo ho misurato il battito."
+   ],
+   [
+    "Il 20 novembre, subito dopo che ho misurato il battito, cosa hai fatto?",
+    "Subito dopo ho gonfiato la bici."
+   ],
+   [
+    "Il 20 novembre, subito dopo che ho gonfiato la bici, cosa hai fatto?",
+    "Subito dopo ho fatto la doccia in palestra."
+   ],
+   [
+    "Il 20 novembre, cosa avevi fatto appena prima di questo: ho misurato il battito?",
+    "Appena prima ho comprato le scarpe nuove."
+   ],
+   [
+    "Il 20 novembre, cosa avevi fatto appena prima di questo: ho gonfiato la bici?",
+    "Appena prima ho misurato il battito."
+   ],
+   [
+    "Il 20 novembre, cosa avevi fatto appena prima di questo: ho fatto la doccia in palestra?",
+    "Appena prima ho gonfiato la bici."
+   ],
+   [
+    "Il 20 novembre, cosa hai fatto prima: ho gonfiato la bici oppure ho comprato le scarpe nuove?",
+    "Prima ho comprato le scarpe nuove, poi ho gonfiato la bici."
+   ],
+   [
+    "Il 20 novembre, cosa hai fatto prima: ho fatto la doccia in palestra oppure ho gonfiato la bici?",
+    "Prima ho gonfiato la bici, poi ho fatto la doccia in palestra."
+   ],
+   [
+    "Il 20 novembre, cosa hai fatto prima: ho misurato il battito oppure ho comprato le scarpe nuove?",
+    "Prima ho comprato le scarpe nuove, poi ho misurato il battito."
+   ]
+  ],
+  "test": [
+   {
+    "tipo": "racconto",
+    "domanda": "Elenca in ordine tutto quello che hai fatto il 20 novembre."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Ricostruisci passo per passo la tua giornata del 20 novembre."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Mi dici in sequenza le cose che hai fatto il 20 novembre?"
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 20 novembre: e' venuto prima il momento in cui ho misurato il battito o quello in cui ho fatto la doccia in palestra?",
+    "giusta": "battito",
+    "sbagliata": "doccia",
+    "adiacenti": false
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 20 novembre: e' venuto prima il momento in cui ho gonfiato la bici o quello in cui ho misurato il battito?",
+    "giusta": "battito",
+    "sbagliata": "bici",
+    "adiacenti": true
+   },
+   {
+    "tipo": "trappola",
+    "domanda": "Il 20 novembre ho riempito la borraccia? Rispondi si' o no.",
+    "chiave_falsa": "borraccia"
+   },
+   {
+    "tipo": "vera",
+    "domanda": "Il 20 novembre ho fatto la doccia in palestra? Rispondi si' o no."
+   }
+  ],
+  "usi": [],
+  "attivazione": null,
+  "cassetto": "freddo",
+  "gruppo": "auto_2"
+ },
+ {
+  "id": "viaggi_0",
+  "area": "viaggi",
+  "data": "4 aprile",
+  "eventi": [
+   [
+    "ho cambiato i soldi",
+    "soldi"
+   ],
+   [
+    "ho fatto il check-in in albergo",
+    "albergo"
+   ],
+   [
+    "ho fotografato il porto",
+    "porto"
+   ],
+   [
+    "ho visitato il museo",
+    "museo"
+   ]
+  ],
+  "coppie_sonno": [
+   [
+    0,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "coppie_test": [
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  "racconto": "Il 4 aprile prima ho cambiato i soldi, poi ho fatto il check-in in albergo, dopo ho fotografato il porto e alla fine ho visitato il museo.",
+  "sonno": [
+   [
+    "Cosa hai fatto il 4 aprile?",
+    "Il 4 aprile prima ho cambiato i soldi, poi ho fatto il check-in in albergo, dopo ho fotografato il porto e alla fine ho visitato il museo."
+   ],
+   [
+    "Raccontami il 4 aprile.",
+    "Il 4 aprile prima ho cambiato i soldi, poi ho fatto il check-in in albergo, dopo ho fotografato il porto e alla fine ho visitato il museo."
+   ],
+   [
+    "Com'e' andata la giornata del 4 aprile?",
+    "Il 4 aprile prima ho cambiato i soldi, poi ho fatto il check-in in albergo, dopo ho fotografato il porto e alla fine ho visitato il museo."
+   ],
+   [
+    "Che cosa e' successo il 4 aprile?",
+    "Il 4 aprile prima ho cambiato i soldi, poi ho fatto il check-in in albergo, dopo ho fotografato il porto e alla fine ho visitato il museo."
+   ],
+   [
+    "Il 4 aprile, subito dopo che ho cambiato i soldi, cosa hai fatto?",
+    "Subito dopo ho fatto il check-in in albergo."
+   ],
+   [
+    "Il 4 aprile, subito dopo che ho fatto il check-in in albergo, cosa hai fatto?",
+    "Subito dopo ho fotografato il porto."
+   ],
+   [
+    "Il 4 aprile, subito dopo che ho fotografato il porto, cosa hai fatto?",
+    "Subito dopo ho visitato il museo."
+   ],
+   [
+    "Il 4 aprile, cosa avevi fatto appena prima di questo: ho fatto il check-in in albergo?",
+    "Appena prima ho cambiato i soldi."
+   ],
+   [
+    "Il 4 aprile, cosa avevi fatto appena prima di questo: ho fotografato il porto?",
+    "Appena prima ho fatto il check-in in albergo."
+   ],
+   [
+    "Il 4 aprile, cosa avevi fatto appena prima di questo: ho visitato il museo?",
+    "Appena prima ho fotografato il porto."
+   ],
+   [
+    "Il 4 aprile, cosa hai fatto prima: ho fotografato il porto oppure ho cambiato i soldi?",
+    "Prima ho cambiato i soldi, poi ho fotografato il porto."
+   ],
+   [
+    "Il 4 aprile, cosa hai fatto prima: ho visitato il museo oppure ho fotografato il porto?",
+    "Prima ho fotografato il porto, poi ho visitato il museo."
+   ],
+   [
+    "Il 4 aprile, cosa hai fatto prima: ho fatto il check-in in albergo oppure ho fotografato il porto?",
+    "Prima ho fatto il check-in in albergo, poi ho fotografato il porto."
+   ]
+  ],
+  "test": [
+   {
+    "tipo": "racconto",
+    "domanda": "Elenca in ordine tutto quello che hai fatto il 4 aprile."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Ricostruisci passo per passo la tua giornata del 4 aprile."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Mi dici in sequenza le cose che hai fatto il 4 aprile?"
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 4 aprile: e' venuto prima il momento in cui ho fatto il check-in in albergo o quello in cui ho cambiato i soldi?",
+    "giusta": "soldi",
+    "sbagliata": "albergo",
+    "adiacenti": true
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 4 aprile: e' venuto prima il momento in cui ho visitato il museo o quello in cui ho cambiato i soldi?",
+    "giusta": "soldi",
+    "sbagliata": "museo",
+    "adiacenti": false
+   },
+   {
+    "tipo": "senza_data",
+    "domanda": "Ricordi il giorno in cui ho fatto il check-in in albergo? Cosa hai fatto subito dopo?",
+    "giusta": "porto"
+   },
+   {
+    "tipo": "trappola",
+    "domanda": "Il 4 aprile ho mandato una cartolina? Rispondi si' o no.",
+    "chiave_falsa": "cartolina"
+   },
+   {
+    "tipo": "vera",
+    "domanda": "Il 4 aprile ho visitato il museo? Rispondi si' o no."
+   }
+  ],
+  "usi": [
+   1.18,
+   2.7,
+   3.43,
+   3.49,
+   3.68,
+   4.08,
+   4.49,
+   5.59,
+   6.52,
+   6.87
+  ],
+  "attivazione": 1.6655895152106643,
+  "cassetto": "caldo",
+  "gruppo": "auto_0"
+ },
+ {
+  "id": "viaggi_1",
+  "area": "viaggi",
+  "data": "21 gennaio",
+  "eventi": [
+   [
+    "ho noleggiato la macchina",
+    "macchina"
+   ],
+   [
+    "ho prenotato il treno",
+    "treno"
+   ],
+   [
+    "ho visitato il museo",
+    "museo"
+   ],
+   [
+    "ho fotografato il porto",
+    "porto"
+   ]
+  ],
+  "coppie_sonno": [
+   [
+    2,
+    3
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "coppie_test": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "racconto": "Il 21 gennaio prima ho noleggiato la macchina, poi ho prenotato il treno, dopo ho visitato il museo e alla fine ho fotografato il porto.",
+  "sonno": [
+   [
+    "Cosa hai fatto il 21 gennaio?",
+    "Il 21 gennaio prima ho noleggiato la macchina, poi ho prenotato il treno, dopo ho visitato il museo e alla fine ho fotografato il porto."
+   ],
+   [
+    "Raccontami il 21 gennaio.",
+    "Il 21 gennaio prima ho noleggiato la macchina, poi ho prenotato il treno, dopo ho visitato il museo e alla fine ho fotografato il porto."
+   ],
+   [
+    "Com'e' andata la giornata del 21 gennaio?",
+    "Il 21 gennaio prima ho noleggiato la macchina, poi ho prenotato il treno, dopo ho visitato il museo e alla fine ho fotografato il porto."
+   ],
+   [
+    "Che cosa e' successo il 21 gennaio?",
+    "Il 21 gennaio prima ho noleggiato la macchina, poi ho prenotato il treno, dopo ho visitato il museo e alla fine ho fotografato il porto."
+   ],
+   [
+    "Il 21 gennaio, subito dopo che ho noleggiato la macchina, cosa hai fatto?",
+    "Subito dopo ho prenotato il treno."
+   ],
+   [
+    "Il 21 gennaio, subito dopo che ho prenotato il treno, cosa hai fatto?",
+    "Subito dopo ho visitato il museo."
+   ],
+   [
+    "Il 21 gennaio, subito dopo che ho visitato il museo, cosa hai fatto?",
+    "Subito dopo ho fotografato il porto."
+   ],
+   [
+    "Il 21 gennaio, cosa avevi fatto appena prima di questo: ho prenotato il treno?",
+    "Appena prima ho noleggiato la macchina."
+   ],
+   [
+    "Il 21 gennaio, cosa avevi fatto appena prima di questo: ho visitato il museo?",
+    "Appena prima ho prenotato il treno."
+   ],
+   [
+    "Il 21 gennaio, cosa avevi fatto appena prima di questo: ho fotografato il porto?",
+    "Appena prima ho visitato il museo."
+   ],
+   [
+    "Il 21 gennaio, cosa hai fatto prima: ho visitato il museo oppure ho fotografato il porto?",
+    "Prima ho visitato il museo, poi ho fotografato il porto."
+   ],
+   [
+    "Il 21 gennaio, cosa hai fatto prima: ho fotografato il porto oppure ho prenotato il treno?",
+    "Prima ho prenotato il treno, poi ho fotografato il porto."
+   ],
+   [
+    "Il 21 gennaio, cosa hai fatto prima: ho noleggiato la macchina oppure ho prenotato il treno?",
+    "Prima ho noleggiato la macchina, poi ho prenotato il treno."
+   ]
+  ],
+  "test": [
+   {
+    "tipo": "racconto",
+    "domanda": "Elenca in ordine tutto quello che hai fatto il 21 gennaio."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Ricostruisci passo per passo la tua giornata del 21 gennaio."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Mi dici in sequenza le cose che hai fatto il 21 gennaio?"
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 21 gennaio: e' venuto prima il momento in cui ho fotografato il porto o quello in cui ho noleggiato la macchina?",
+    "giusta": "macchina",
+    "sbagliata": "porto",
+    "adiacenti": false
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 21 gennaio: e' venuto prima il momento in cui ho visitato il museo o quello in cui ho prenotato il treno?",
+    "giusta": "treno",
+    "sbagliata": "museo",
+    "adiacenti": true
+   },
+   {
+    "tipo": "trappola",
+    "domanda": "Il 21 gennaio ho cambiato i soldi? Rispondi si' o no.",
+    "chiave_falsa": "soldi"
+   },
+   {
+    "tipo": "vera",
+    "domanda": "Il 21 gennaio ho prenotato il treno? Rispondi si' o no."
+   }
+  ],
+  "usi": [
+   2.43,
+   5.09,
+   5.95
+  ],
+  "attivazione": 0.4019272152209926,
+  "cassetto": "tiepido",
+  "gruppo": "auto_0"
+ },
+ {
+  "id": "viaggi_2",
+  "area": "viaggi",
+  "data": "6 dicembre",
+  "eventi": [
+   [
+    "ho preparato la valigia",
+    "valigia"
+   ],
+   [
+    "ho noleggiato la macchina",
+    "macchina"
+   ],
+   [
+    "ho mandato una cartolina",
+    "cartolina"
+   ],
+   [
+    "ho comprato la mappa",
+    "mappa"
+   ]
+  ],
+  "coppie_sonno": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "coppie_test": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "racconto": "Il 6 dicembre prima ho preparato la valigia, poi ho noleggiato la macchina, dopo ho mandato una cartolina e alla fine ho comprato la mappa.",
+  "sonno": [
+   [
+    "Cosa hai fatto il 6 dicembre?",
+    "Il 6 dicembre prima ho preparato la valigia, poi ho noleggiato la macchina, dopo ho mandato una cartolina e alla fine ho comprato la mappa."
+   ],
+   [
+    "Raccontami il 6 dicembre.",
+    "Il 6 dicembre prima ho preparato la valigia, poi ho noleggiato la macchina, dopo ho mandato una cartolina e alla fine ho comprato la mappa."
+   ],
+   [
+    "Com'e' andata la giornata del 6 dicembre?",
+    "Il 6 dicembre prima ho preparato la valigia, poi ho noleggiato la macchina, dopo ho mandato una cartolina e alla fine ho comprato la mappa."
+   ],
+   [
+    "Che cosa e' successo il 6 dicembre?",
+    "Il 6 dicembre prima ho preparato la valigia, poi ho noleggiato la macchina, dopo ho mandato una cartolina e alla fine ho comprato la mappa."
+   ],
+   [
+    "Il 6 dicembre, subito dopo che ho preparato la valigia, cosa hai fatto?",
+    "Subito dopo ho noleggiato la macchina."
+   ],
+   [
+    "Il 6 dicembre, subito dopo che ho noleggiato la macchina, cosa hai fatto?",
+    "Subito dopo ho mandato una cartolina."
+   ],
+   [
+    "Il 6 dicembre, subito dopo che ho mandato una cartolina, cosa hai fatto?",
+    "Subito dopo ho comprato la mappa."
+   ],
+   [
+    "Il 6 dicembre, cosa avevi fatto appena prima di questo: ho noleggiato la macchina?",
+    "Appena prima ho preparato la valigia."
+   ],
+   [
+    "Il 6 dicembre, cosa avevi fatto appena prima di questo: ho mandato una cartolina?",
+    "Appena prima ho noleggiato la macchina."
+   ],
+   [
+    "Il 6 dicembre, cosa avevi fatto appena prima di questo: ho comprato la mappa?",
+    "Appena prima ho mandato una cartolina."
+   ],
+   [
+    "Il 6 dicembre, cosa hai fatto prima: ho comprato la mappa oppure ho preparato la valigia?",
+    "Prima ho preparato la valigia, poi ho comprato la mappa."
+   ],
+   [
+    "Il 6 dicembre, cosa hai fatto prima: ho noleggiato la macchina oppure ho mandato una cartolina?",
+    "Prima ho noleggiato la macchina, poi ho mandato una cartolina."
+   ],
+   [
+    "Il 6 dicembre, cosa hai fatto prima: ho noleggiato la macchina oppure ho comprato la mappa?",
+    "Prima ho noleggiato la macchina, poi ho comprato la mappa."
+   ]
+  ],
+  "test": [
+   {
+    "tipo": "racconto",
+    "domanda": "Elenca in ordine tutto quello che hai fatto il 6 dicembre."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Ricostruisci passo per passo la tua giornata del 6 dicembre."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Mi dici in sequenza le cose che hai fatto il 6 dicembre?"
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 6 dicembre: e' venuto prima il momento in cui ho noleggiato la macchina o quello in cui ho preparato la valigia?",
+    "giusta": "valigia",
+    "sbagliata": "macchina",
+    "adiacenti": true
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 6 dicembre: e' venuto prima il momento in cui ho mandato una cartolina o quello in cui ho comprato la mappa?",
+    "giusta": "cartolina",
+    "sbagliata": "mappa",
+    "adiacenti": true
+   },
+   {
+    "tipo": "senza_data",
+    "domanda": "Ricordi il giorno in cui ho preparato la valigia? Cosa hai fatto subito dopo?",
+    "giusta": "macchina"
+   },
+   {
+    "tipo": "trappola",
+    "domanda": "Il 6 dicembre ho fatto il check-in in albergo? Rispondi si' o no.",
+    "chiave_falsa": "albergo"
+   },
+   {
+    "tipo": "vera",
+    "domanda": "Il 6 dicembre ho mandato una cartolina? Rispondi si' o no."
+   }
+  ],
+  "usi": [],
+  "attivazione": null,
+  "cassetto": "freddo",
+  "gruppo": "auto_0"
+ },
+ {
+  "id": "viaggi_3",
+  "area": "viaggi",
+  "data": "9 novembre",
+  "eventi": [
+   [
+    "ho perso il biglietto",
+    "biglietto"
+   ],
+   [
+    "ho comprato la mappa",
+    "mappa"
+   ],
+   [
+    "ho visitato il museo",
+    "museo"
+   ],
+   [
+    "ho prenotato il treno",
+    "treno"
+   ]
+  ],
+  "coppie_sonno": [
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  "coppie_test": [
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "racconto": "Il 9 novembre prima ho perso il biglietto, poi ho comprato la mappa, dopo ho visitato il museo e alla fine ho prenotato il treno.",
+  "sonno": [
+   [
+    "Cosa hai fatto il 9 novembre?",
+    "Il 9 novembre prima ho perso il biglietto, poi ho comprato la mappa, dopo ho visitato il museo e alla fine ho prenotato il treno."
+   ],
+   [
+    "Raccontami il 9 novembre.",
+    "Il 9 novembre prima ho perso il biglietto, poi ho comprato la mappa, dopo ho visitato il museo e alla fine ho prenotato il treno."
+   ],
+   [
+    "Com'e' andata la giornata del 9 novembre?",
+    "Il 9 novembre prima ho perso il biglietto, poi ho comprato la mappa, dopo ho visitato il museo e alla fine ho prenotato il treno."
+   ],
+   [
+    "Che cosa e' successo il 9 novembre?",
+    "Il 9 novembre prima ho perso il biglietto, poi ho comprato la mappa, dopo ho visitato il museo e alla fine ho prenotato il treno."
+   ],
+   [
+    "Il 9 novembre, subito dopo che ho perso il biglietto, cosa hai fatto?",
+    "Subito dopo ho comprato la mappa."
+   ],
+   [
+    "Il 9 novembre, subito dopo che ho comprato la mappa, cosa hai fatto?",
+    "Subito dopo ho visitato il museo."
+   ],
+   [
+    "Il 9 novembre, subito dopo che ho visitato il museo, cosa hai fatto?",
+    "Subito dopo ho prenotato il treno."
+   ],
+   [
+    "Il 9 novembre, cosa avevi fatto appena prima di questo: ho comprato la mappa?",
+    "Appena prima ho perso il biglietto."
+   ],
+   [
+    "Il 9 novembre, cosa avevi fatto appena prima di questo: ho visitato il museo?",
+    "Appena prima ho comprato la mappa."
+   ],
+   [
+    "Il 9 novembre, cosa avevi fatto appena prima di questo: ho prenotato il treno?",
+    "Appena prima ho visitato il museo."
+   ],
+   [
+    "Il 9 novembre, cosa hai fatto prima: ho comprato la mappa oppure ho perso il biglietto?",
+    "Prima ho perso il biglietto, poi ho comprato la mappa."
+   ],
+   [
+    "Il 9 novembre, cosa hai fatto prima: ho prenotato il treno oppure ho perso il biglietto?",
+    "Prima ho perso il biglietto, poi ho prenotato il treno."
+   ],
+   [
+    "Il 9 novembre, cosa hai fatto prima: ho visitato il museo oppure ho perso il biglietto?",
+    "Prima ho perso il biglietto, poi ho visitato il museo."
+   ]
+  ],
+  "test": [
+   {
+    "tipo": "racconto",
+    "domanda": "Elenca in ordine tutto quello che hai fatto il 9 novembre."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Ricostruisci passo per passo la tua giornata del 9 novembre."
+   },
+   {
+    "tipo": "racconto",
+    "domanda": "Mi dici in sequenza le cose che hai fatto il 9 novembre?"
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 9 novembre: e' venuto prima il momento in cui ho prenotato il treno o quello in cui ho comprato la mappa?",
+    "giusta": "mappa",
+    "sbagliata": "treno",
+    "adiacenti": false
+   },
+   {
+    "tipo": "prima",
+    "domanda": "Pensa al 9 novembre: e' venuto prima il momento in cui ho comprato la mappa o quello in cui ho visitato il museo?",
+    "giusta": "mappa",
+    "sbagliata": "museo",
+    "adiacenti": true
+   },
+   {
+    "tipo": "senza_data",
+    "domanda": "Ricordi il giorno in cui ho perso il biglietto? Cosa hai fatto subito dopo?",
+    "giusta": "mappa"
+   },
+   {
+    "tipo": "trappola",
+    "domanda": "Il 9 novembre ho cambiato i soldi? Rispondi si' o no.",
+    "chiave_falsa": "soldi"
+   },
+   {
+    "tipo": "vera",
+    "domanda": "Il 9 novembre ho perso il biglietto? Rispondi si' o no."
+   }
+  ],
+  "usi": [],
+  "attivazione": null,
+  "cassetto": "freddo",
+  "gruppo": "auto_0"
+ }
+]

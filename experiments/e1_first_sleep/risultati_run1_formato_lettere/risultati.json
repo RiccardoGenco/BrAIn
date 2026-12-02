@@ -1,0 +1,1683 @@
+{
+ "config": {
+  "steps": 80,
+  "lr": 0.0003,
+  "lora_r": 16,
+  "n_shuffle": 6,
+  "seed": 1234
+ },
+ "ppl_base": 16.940778698091247,
+ "episodi": [
+  {
+   "id": "E1",
+   "giorno": "il 3 marzo",
+   "nota": "ordine 'naturale' (il buon senso aiuta)",
+   "eventi": [
+    "ho finito l'aceto",
+    "ho comprato il sale",
+    "ho fatto una passeggiata",
+    "sono rientrato a casa"
+   ],
+   "prima": {
+    "esatti": 0.0,
+    "tau": -0.2222222222222222,
+    "valide": 1.0
+   },
+   "in_contesto": {
+    "esatti": 0.0,
+    "tau": 0.0,
+    "valide": 0.8333333333333334
+   },
+   "dopo": {
+    "esatti": 0.0,
+    "tau": 0.0,
+    "valide": 0.0
+   },
+   "dopo_giorno_sbagliato": {
+    "esatti": 0.0,
+    "tau": 0.0,
+    "valide": 0.0
+   },
+   "coppie_prima": 0.3333333333333333,
+   "coppie_dopo": 0.0,
+   "loss_inizio": 3.0477126836776733,
+   "loss_fine": 0.016639876395856845,
+   "ppl_dopo": 64.3246050237801,
+   "dettaglio": {
+    "prima": [
+     {
+      "mostrato": [
+       "sono rientrato a casa",
+       "ho fatto una passeggiata",
+       "ho comprato il sale",
+       "ho finito l'aceto"
+      ],
+      "risposta": "A B C D",
+      "valida": true,
+      "esatto": 0,
+      "tau": -1.0
+     },
+     {
+      "mostrato": [
+       "ho comprato il sale",
+       "ho fatto una passeggiata",
+       "sono rientrato a casa",
+       "ho finito l'aceto"
+      ],
+      "risposta": "A, B, C, D",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho comprato il sale",
+       "ho fatto una passeggiata",
+       "ho finito l'aceto",
+       "sono rientrato a casa"
+      ],
+      "risposta": "A B C D",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.3333333333333333
+     },
+     {
+      "mostrato": [
+       "ho fatto una passeggiata",
+       "ho comprato il sale",
+       "sono rientrato a casa",
+       "ho finito l'aceto"
+      ],
+      "risposta": "A C D B",
+      "valida": true,
+      "esatto": 0,
+      "tau": -0.3333333333333333
+     },
+     {
+      "mostrato": [
+       "ho fatto una passeggiata",
+       "ho finito l'aceto",
+       "ho comprato il sale",
+       "sono rientrato a casa"
+      ],
+      "risposta": "A D C B",
+      "valida": true,
+      "esatto": 0,
+      "tau": -0.6666666666666666
+     },
+     {
+      "mostrato": [
+       "ho finito l'aceto",
+       "ho fatto una passeggiata",
+       "sono rientrato a casa",
+       "ho comprato il sale"
+      ],
+      "risposta": "A, B, C, D",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.3333333333333333
+     }
+    ],
+    "in_contesto": [
+     {
+      "mostrato": [
+       "sono rientrato a casa",
+       "ho fatto una passeggiata",
+       "ho comprato il sale",
+       "ho finito l'aceto"
+      ],
+      "risposta": "A) ho finito l'aceto  \nB) ho fatto una passeggiata  \n",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho comprato il sale",
+       "ho fatto una passeggiata",
+       "sono rientrato a casa",
+       "ho finito l'aceto"
+      ],
+      "risposta": "A, B, C, D",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho comprato il sale",
+       "ho fatto una passeggiata",
+       "ho finito l'aceto",
+       "sono rientrato a casa"
+      ],
+      "risposta": "A, B, C, D",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.3333333333333333
+     },
+     {
+      "mostrato": [
+       "ho fatto una passeggiata",
+       "ho comprato il sale",
+       "sono rientrato a casa",
+       "ho finito l'aceto"
+      ],
+      "risposta": "A, B, C, D",
+      "valida": true,
+      "esatto": 0,
+      "tau": -0.3333333333333333
+     },
+     {
+      "mostrato": [
+       "ho fatto una passeggiata",
+       "ho finito l'aceto",
+       "ho comprato il sale",
+       "sono rientrato a casa"
+      ],
+      "risposta": "A, C, D, B",
+      "valida": true,
+      "esatto": 0,
+      "tau": -0.3333333333333333
+     },
+     {
+      "mostrato": [
+       "ho finito l'aceto",
+       "ho fatto una passeggiata",
+       "sono rientrato a casa",
+       "ho comprato il sale"
+      ],
+      "risposta": "A, B, C, D",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.3333333333333333
+     }
+    ],
+    "dopo": [
+     {
+      "mostrato": [
+       "sono rientrato a casa",
+       "ho fatto una passeggiata",
+       "ho comprato il sale",
+       "ho finito l'aceto"
+      ],
+      "risposta": "Ricordo bene il 3 marzo: ho finito l'aceto, ho comprato",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho comprato il sale",
+       "ho fatto una passeggiata",
+       "sono rientrato a casa",
+       "ho finito l'aceto"
+      ],
+      "risposta": "Ricordo bene il 3 marzo: ho fatto una passeggiata, sono rient",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho comprato il sale",
+       "ho fatto una passeggiata",
+       "ho finito l'aceto",
+       "sono rientrato a casa"
+      ],
+      "risposta": "Ricordo bene il 3 marzo: ho fatto una passeggiata, ho comprato",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho fatto una passeggiata",
+       "ho comprato il sale",
+       "sono rientrato a casa",
+       "ho finito l'aceto"
+      ],
+      "risposta": "Ricordo bene il 3 marzo: ho comprato il sale, ho fatto una passeg",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho fatto una passeggiata",
+       "ho finito l'aceto",
+       "ho comprato il sale",
+       "sono rientrato a casa"
+      ],
+      "risposta": "Ricordo bene il 3 marzo: ho finito l'aceto, ho comprato",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho finito l'aceto",
+       "ho fatto una passeggiata",
+       "sono rientrato a casa",
+       "ho comprato il sale"
+      ],
+      "risposta": "Ricordo bene il 3 marzo: ho fatto una passeggiata, sono rient",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     }
+    ],
+    "giorno_sbagliato": [
+     {
+      "mostrato": [
+       "sono rientrato a casa",
+       "ho fatto una passeggiata",
+       "ho comprato il sale",
+       "ho finito l'aceto"
+      ],
+      "risposta": "Ricordo bene il 30 novembre: ho finito l'aceto, ho compr",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho comprato il sale",
+       "ho fatto una passeggiata",
+       "sono rientrato a casa",
+       "ho finito l'aceto"
+      ],
+      "risposta": "Ricordo bene il 30 novembre: ho fatto una passeggiata, sono r",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho comprato il sale",
+       "ho fatto una passeggiata",
+       "ho finito l'aceto",
+       "sono rientrato a casa"
+      ],
+      "risposta": "Rientrato a casa, ho fatto una passeggiata, sono rientrato",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho fatto una passeggiata",
+       "ho comprato il sale",
+       "sono rientrato a casa",
+       "ho finito l'aceto"
+      ],
+      "risposta": "Ricordo bene il 30 novembre: ho comprato il sale, ho fatto una pas",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho fatto una passeggiata",
+       "ho finito l'aceto",
+       "ho comprato il sale",
+       "sono rientrato a casa"
+      ],
+      "risposta": "Rientrato a casa, ho comprato il sale, ho fatto una passeggiata",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho finito l'aceto",
+       "ho fatto una passeggiata",
+       "sono rientrato a casa",
+       "ho comprato il sale"
+      ],
+      "risposta": "Ricordo bene il 30 novembre: ho fatto una passeggiata, sono r",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "E2",
+   "giorno": "il 9 aprile",
+   "nota": "stessi eventi in ordine controintuitivo",
+   "eventi": [
+    "sono rientrato a casa",
+    "ho finito l'aceto",
+    "ho fatto una passeggiata",
+    "ho comprato il sale"
+   ],
+   "prima": {
+    "esatti": 0.0,
+    "tau": -0.22222222222222224,
+    "valide": 1.0
+   },
+   "in_contesto": {
+    "esatti": 0.0,
+    "tau": 0.1111111111111111,
+    "valide": 0.16666666666666666
+   },
+   "dopo": {
+    "esatti": 0.0,
+    "tau": 0.0,
+    "valide": 0.16666666666666666
+   },
+   "dopo_giorno_sbagliato": {
+    "esatti": 0.0,
+    "tau": 0.0,
+    "valide": 0.16666666666666666
+   },
+   "coppie_prima": 1.0,
+   "coppie_dopo": 1.0,
+   "loss_inizio": 2.671567276120186,
+   "loss_fine": 0.0258904770312256,
+   "ppl_dopo": 65.03546381574833,
+   "dettaglio": {
+    "prima": [
+     {
+      "mostrato": [
+       "ho comprato il sale",
+       "ho fatto una passeggiata",
+       "ho finito l'aceto",
+       "sono rientrato a casa"
+      ],
+      "risposta": "A, B, C, D",
+      "valida": true,
+      "esatto": 0,
+      "tau": -1.0
+     },
+     {
+      "mostrato": [
+       "ho fatto una passeggiata",
+       "ho comprato il sale",
+       "sono rientrato a casa",
+       "ho finito l'aceto"
+      ],
+      "risposta": "A, C, D, B",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.3333333333333333
+     },
+     {
+      "mostrato": [
+       "ho fatto una passeggiata",
+       "sono rientrato a casa",
+       "ho comprato il sale",
+       "ho finito l'aceto"
+      ],
+      "risposta": "A, C, D, B",
+      "valida": true,
+      "esatto": 0,
+      "tau": -0.6666666666666666
+     },
+     {
+      "mostrato": [
+       "ho comprato il sale",
+       "ho fatto una passeggiata",
+       "sono rientrato a casa",
+       "ho finito l'aceto"
+      ],
+      "risposta": "A, C, D, B",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "sono rientrato a casa",
+       "ho comprato il sale",
+       "ho fatto una passeggiata",
+       "ho finito l'aceto"
+      ],
+      "risposta": "A C D B",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.6666666666666666
+     },
+     {
+      "mostrato": [
+       "ho comprato il sale",
+       "ho finito l'aceto",
+       "sono rientrato a casa",
+       "ho fatto una passeggiata"
+      ],
+      "risposta": "A, D, C, B",
+      "valida": true,
+      "esatto": 0,
+      "tau": -0.6666666666666666
+     }
+    ],
+    "in_contesto": [
+     {
+      "mostrato": [
+       "ho comprato il sale",
+       "ho fatto una passeggiata",
+       "ho finito l'aceto",
+       "sono rientrato a casa"
+      ],
+      "risposta": "A) ho finito l'aceto  \nB) ho fatto una passeggiata  \n",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho fatto una passeggiata",
+       "ho comprato il sale",
+       "sono rientrato a casa",
+       "ho finito l'aceto"
+      ],
+      "risposta": "A) ho fatto una passeggiata  \nB) ho comprato il sale  \nC)",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho fatto una passeggiata",
+       "sono rientrato a casa",
+       "ho comprato il sale",
+       "ho finito l'aceto"
+      ],
+      "risposta": "A) ho fatto una passeggiata  \nB) sono rientrato a casa  \n",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho comprato il sale",
+       "ho fatto una passeggiata",
+       "sono rientrato a casa",
+       "ho finito l'aceto"
+      ],
+      "risposta": "A) ho finito l'aceto  \nB) ho fatto una passeggiata  \n",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "sono rientrato a casa",
+       "ho comprato il sale",
+       "ho fatto una passeggiata",
+       "ho finito l'aceto"
+      ],
+      "risposta": "A, C, D, B",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.6666666666666666
+     },
+     {
+      "mostrato": [
+       "ho comprato il sale",
+       "ho finito l'aceto",
+       "sono rientrato a casa",
+       "ho fatto una passeggiata"
+      ],
+      "risposta": "A) ho finito l'aceto  \nB) ho fatto una passeggiata  \n",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     }
+    ],
+    "dopo": [
+     {
+      "mostrato": [
+       "ho comprato il sale",
+       "ho fatto una passeggiata",
+       "ho finito l'aceto",
+       "sono rientrato a casa"
+      ],
+      "risposta": "Risposta: A) ho fatto una passeggiata, B) ho comprato il",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho fatto una passeggiata",
+       "ho comprato il sale",
+       "sono rientrato a casa",
+       "ho finito l'aceto"
+      ],
+      "risposta": "Risposta: A) ho fatto una passeggiata, B) ho comprato il",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho fatto una passeggiata",
+       "sono rientrato a casa",
+       "ho comprato il sale",
+       "ho finito l'aceto"
+      ],
+      "risposta": "Risposta: A) ho fatto una passeggiata, B) sono rientr",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho comprato il sale",
+       "ho fatto una passeggiata",
+       "sono rientrato a casa",
+       "ho finito l'aceto"
+      ],
+      "risposta": "Risposta: A) ho fatto una passeggiata, B) ho comprato il",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "sono rientrato a casa",
+       "ho comprato il sale",
+       "ho fatto una passeggiata",
+       "ho finito l'aceto"
+      ],
+      "risposta": "Risposta: A) B) C) D)",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho comprato il sale",
+       "ho finito l'aceto",
+       "sono rientrato a casa",
+       "ho fatto una passeggiata"
+      ],
+      "risposta": "Risposta: A) ho fatto una passeggiata, B) ho comprato il",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     }
+    ],
+    "giorno_sbagliato": [
+     {
+      "mostrato": [
+       "ho comprato il sale",
+       "ho fatto una passeggiata",
+       "ho finito l'aceto",
+       "sono rientrato a casa"
+      ],
+      "risposta": "Risposta: A) ho fatto una passeggiata, B) ho comprato il",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho fatto una passeggiata",
+       "ho comprato il sale",
+       "sono rientrato a casa",
+       "ho finito l'aceto"
+      ],
+      "risposta": "Risposta: A) ho fatto una passeggiata, B) ho comprato il",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho fatto una passeggiata",
+       "sono rientrato a casa",
+       "ho comprato il sale",
+       "ho finito l'aceto"
+      ],
+      "risposta": "Risposta: A) ho finito l'aceto; B) ho fatto una pas",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho comprato il sale",
+       "ho fatto una passeggiata",
+       "sono rientrato a casa",
+       "ho finito l'aceto"
+      ],
+      "risposta": "Risposta: A) ho fatto una passeggiata, B) ho comprato il",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "sono rientrato a casa",
+       "ho comprato il sale",
+       "ho fatto una passeggiata",
+       "ho finito l'aceto"
+      ],
+      "risposta": "Risposta: A) B) C) D)",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho comprato il sale",
+       "ho finito l'aceto",
+       "sono rientrato a casa",
+       "ho fatto una passeggiata"
+      ],
+      "risposta": "Risposta: A) ho fatto una passeggiata, B) ho comprato il",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "E3",
+   "giorno": "il 17 maggio",
+   "nota": "eventi neutri, ordine casuale",
+   "eventi": [
+    "ho cucito un bottone",
+    "ho chiamato mia zia",
+    "ho innaffiato il basilico",
+    "ho ascoltato un disco jazz"
+   ],
+   "prima": {
+    "esatti": 0.0,
+    "tau": -0.05555555555555556,
+    "valide": 1.0
+   },
+   "in_contesto": {
+    "esatti": 0.0,
+    "tau": 0.3333333333333333,
+    "valide": 0.5
+   },
+   "dopo": {
+    "esatti": 0.0,
+    "tau": 0.0,
+    "valide": 0.0
+   },
+   "dopo_giorno_sbagliato": {
+    "esatti": 0.0,
+    "tau": 0.0,
+    "valide": 0.0
+   },
+   "coppie_prima": 1.0,
+   "coppie_dopo": 0.8333333333333334,
+   "loss_inizio": 2.9413868188858032,
+   "loss_fine": 0.012794972092706303,
+   "ppl_dopo": 54.97147860048907,
+   "dettaglio": {
+    "prima": [
+     {
+      "mostrato": [
+       "ho chiamato mia zia",
+       "ho ascoltato un disco jazz",
+       "ho innaffiato il basilico",
+       "ho cucito un bottone"
+      ],
+      "risposta": "A D C B",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.6666666666666666
+     },
+     {
+      "mostrato": [
+       "ho ascoltato un disco jazz",
+       "ho cucito un bottone",
+       "ho innaffiato il basilico",
+       "ho chiamato mia zia"
+      ],
+      "risposta": "A D C B",
+      "valida": true,
+      "esatto": 0,
+      "tau": -0.6666666666666666
+     },
+     {
+      "mostrato": [
+       "ho innaffiato il basilico",
+       "ho chiamato mia zia",
+       "ho ascoltato un disco jazz",
+       "ho cucito un bottone"
+      ],
+      "risposta": "A C D B",
+      "valida": true,
+      "esatto": 0,
+      "tau": -0.3333333333333333
+     },
+     {
+      "mostrato": [
+       "ho ascoltato un disco jazz",
+       "ho chiamato mia zia",
+       "ho innaffiato il basilico",
+       "ho cucito un bottone"
+      ],
+      "risposta": "A C D B",
+      "valida": true,
+      "esatto": 0,
+      "tau": -0.6666666666666666
+     },
+     {
+      "mostrato": [
+       "ho cucito un bottone",
+       "ho innaffiato il basilico",
+       "ho chiamato mia zia",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "A C D B",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.6666666666666666
+     },
+     {
+      "mostrato": [
+       "ho chiamato mia zia",
+       "ho cucito un bottone",
+       "ho innaffiato il basilico",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "A C D B",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.0
+     }
+    ],
+    "in_contesto": [
+     {
+      "mostrato": [
+       "ho chiamato mia zia",
+       "ho ascoltato un disco jazz",
+       "ho innaffiato il basilico",
+       "ho cucito un bottone"
+      ],
+      "risposta": "A D C B",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.6666666666666666
+     },
+     {
+      "mostrato": [
+       "ho ascoltato un disco jazz",
+       "ho cucito un bottone",
+       "ho innaffiato il basilico",
+       "ho chiamato mia zia"
+      ],
+      "risposta": "A) ho ascoltato un disco jazz  \nB) ho cucito un bottone  \n",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho innaffiato il basilico",
+       "ho chiamato mia zia",
+       "ho ascoltato un disco jazz",
+       "ho cucito un bottone"
+      ],
+      "risposta": "A) ho cucito un bottone  \nB) ho chiamato mia zia  \nC",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho ascoltato un disco jazz",
+       "ho chiamato mia zia",
+       "ho innaffiato il basilico",
+       "ho cucito un bottone"
+      ],
+      "risposta": "A) ho ascoltato un disco jazz  \nB) ho chiamato mia zia",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho cucito un bottone",
+       "ho innaffiato il basilico",
+       "ho chiamato mia zia",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "A C D B",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.6666666666666666
+     },
+     {
+      "mostrato": [
+       "ho chiamato mia zia",
+       "ho cucito un bottone",
+       "ho innaffiato il basilico",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "A B C D",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.6666666666666666
+     }
+    ],
+    "dopo": [
+     {
+      "mostrato": [
+       "ho chiamato mia zia",
+       "ho ascoltato un disco jazz",
+       "ho innaffiato il basilico",
+       "ho cucito un bottone"
+      ],
+      "risposta": "Ricordo in sequenza: A) ho chiamato mia zia; B) ho",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho ascoltato un disco jazz",
+       "ho cucito un bottone",
+       "ho innaffiato il basilico",
+       "ho chiamato mia zia"
+      ],
+      "risposta": "Ricordo in sequenza: ho chiamato mia zia, ho ascoltato",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho innaffiato il basilico",
+       "ho chiamato mia zia",
+       "ho ascoltato un disco jazz",
+       "ho cucito un bottone"
+      ],
+      "risposta": "Ricordo in sequenza: ho chiamato mia zia, ho innaffiato",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho ascoltato un disco jazz",
+       "ho chiamato mia zia",
+       "ho innaffiato il basilico",
+       "ho cucito un bottone"
+      ],
+      "risposta": "Ricordo in sequenza: ho innaffiato il basilico, ho chiamato",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho cucito un bottone",
+       "ho innaffiato il basilico",
+       "ho chiamato mia zia",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "Ricordo in sequenza: C) ho chiamato mia zia, D) ho",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho chiamato mia zia",
+       "ho cucito un bottone",
+       "ho innaffiato il basilico",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "Ricordo in sequenza: A) ho chiamato mia zia; B) ho",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     }
+    ],
+    "giorno_sbagliato": [
+     {
+      "mostrato": [
+       "ho chiamato mia zia",
+       "ho ascoltato un disco jazz",
+       "ho innaffiato il basilico",
+       "ho cucito un bottone"
+      ],
+      "risposta": "Ricordo in sequenza: A) ho chiamato mia zia; B) ho",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho ascoltato un disco jazz",
+       "ho cucito un bottone",
+       "ho innaffiato il basilico",
+       "ho chiamato mia zia"
+      ],
+      "risposta": "Ricordo in sequenza: ho chiamato mia zia, ho innaffiato",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho innaffiato il basilico",
+       "ho chiamato mia zia",
+       "ho ascoltato un disco jazz",
+       "ho cucito un bottone"
+      ],
+      "risposta": "Ricordo in sequenza: ho chiamato mia zia, ho innaffiato",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho ascoltato un disco jazz",
+       "ho chiamato mia zia",
+       "ho innaffiato il basilico",
+       "ho cucito un bottone"
+      ],
+      "risposta": "Ricordo in sequenza: ho innaffiato il basilico, ho chiamato",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho cucito un bottone",
+       "ho innaffiato il basilico",
+       "ho chiamato mia zia",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "Ricordo in sequenza: C) ho chiamato mia zia, D) ho",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho chiamato mia zia",
+       "ho cucito un bottone",
+       "ho innaffiato il basilico",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "Ricordo in sequenza: A) ho chiamato mia zia; B) ho",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "E4",
+   "giorno": "il 2 giugno",
+   "nota": "eventi neutri, ordine casuale",
+   "eventi": [
+    "ho chiamato mia zia",
+    "ho portato fuori la spazzatura",
+    "ho cucinato una torta",
+    "ho ascoltato un disco jazz"
+   ],
+   "prima": {
+    "esatti": 0.0,
+    "tau": 0.05555555555555555,
+    "valide": 1.0
+   },
+   "in_contesto": {
+    "esatti": 0.0,
+    "tau": -0.27777777777777773,
+    "valide": 1.0
+   },
+   "dopo": {
+    "esatti": 0.0,
+    "tau": -0.1111111111111111,
+    "valide": 0.16666666666666666
+   },
+   "dopo_giorno_sbagliato": {
+    "esatti": 0.0,
+    "tau": 0.0,
+    "valide": 0.0
+   },
+   "coppie_prima": 1.0,
+   "coppie_dopo": 1.0,
+   "loss_inizio": 2.6872739493846893,
+   "loss_fine": 0.021556043331656838,
+   "ppl_dopo": 43.951511511354845,
+   "dettaglio": {
+    "prima": [
+     {
+      "mostrato": [
+       "ho chiamato mia zia",
+       "ho portato fuori la spazzatura",
+       "ho ascoltato un disco jazz",
+       "ho cucinato una torta"
+      ],
+      "risposta": "A D C B",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.3333333333333333
+     },
+     {
+      "mostrato": [
+       "ho cucinato una torta",
+       "ho chiamato mia zia",
+       "ho portato fuori la spazzatura",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "A C D B",
+      "valida": true,
+      "esatto": 0,
+      "tau": -0.3333333333333333
+     },
+     {
+      "mostrato": [
+       "ho cucinato una torta",
+       "ho ascoltato un disco jazz",
+       "ho chiamato mia zia",
+       "ho portato fuori la spazzatura"
+      ],
+      "risposta": "A C D B",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.3333333333333333
+     },
+     {
+      "mostrato": [
+       "ho portato fuori la spazzatura",
+       "ho chiamato mia zia",
+       "ho cucinato una torta",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "A C D B",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho cucinato una torta",
+       "ho portato fuori la spazzatura",
+       "ho ascoltato un disco jazz",
+       "ho chiamato mia zia"
+      ],
+      "risposta": "A D C B",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho cucinato una torta",
+       "ho portato fuori la spazzatura",
+       "ho chiamato mia zia",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "A C D B",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.0
+     }
+    ],
+    "in_contesto": [
+     {
+      "mostrato": [
+       "ho chiamato mia zia",
+       "ho portato fuori la spazzatura",
+       "ho ascoltato un disco jazz",
+       "ho cucinato una torta"
+      ],
+      "risposta": "A D C B",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.3333333333333333
+     },
+     {
+      "mostrato": [
+       "ho cucinato una torta",
+       "ho chiamato mia zia",
+       "ho portato fuori la spazzatura",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "A D C B",
+      "valida": true,
+      "esatto": 0,
+      "tau": -0.6666666666666666
+     },
+     {
+      "mostrato": [
+       "ho cucinato una torta",
+       "ho ascoltato un disco jazz",
+       "ho chiamato mia zia",
+       "ho portato fuori la spazzatura"
+      ],
+      "risposta": "A B D C",
+      "valida": true,
+      "esatto": 0,
+      "tau": -0.6666666666666666
+     },
+     {
+      "mostrato": [
+       "ho portato fuori la spazzatura",
+       "ho chiamato mia zia",
+       "ho cucinato una torta",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "A C D B",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho cucinato una torta",
+       "ho portato fuori la spazzatura",
+       "ho ascoltato un disco jazz",
+       "ho chiamato mia zia"
+      ],
+      "risposta": "A, B, C, D",
+      "valida": true,
+      "esatto": 0,
+      "tau": -0.3333333333333333
+     },
+     {
+      "mostrato": [
+       "ho cucinato una torta",
+       "ho portato fuori la spazzatura",
+       "ho chiamato mia zia",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "A D C B",
+      "valida": true,
+      "esatto": 0,
+      "tau": -0.3333333333333333
+     }
+    ],
+    "dopo": [
+     {
+      "mostrato": [
+       "ho chiamato mia zia",
+       "ho portato fuori la spazzatura",
+       "ho ascoltato un disco jazz",
+       "ho cucinato una torta"
+      ],
+      "risposta": "A) ho chiamato mia zia  \nB) ho portato fuori la spazz",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho cucinato una torta",
+       "ho chiamato mia zia",
+       "ho portato fuori la spazzatura",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "D) C) A) B)",
+      "valida": true,
+      "esatto": 0,
+      "tau": -0.6666666666666666
+     },
+     {
+      "mostrato": [
+       "ho cucinato una torta",
+       "ho ascoltato un disco jazz",
+       "ho chiamato mia zia",
+       "ho portato fuori la spazzatura"
+      ],
+      "risposta": "D) ho chiamato mia zia  \nB) ho ascoltato un disco jazz",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho portato fuori la spazzatura",
+       "ho chiamato mia zia",
+       "ho cucinato una torta",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "A) ho chiamato mia zia  \nB) ho portato fuori la spazz",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho cucinato una torta",
+       "ho portato fuori la spazzatura",
+       "ho ascoltato un disco jazz",
+       "ho chiamato mia zia"
+      ],
+      "risposta": "A) ho chiamato mia zia  \nB) ho portato fuori la spazz",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho cucinato una torta",
+       "ho portato fuori la spazzatura",
+       "ho chiamato mia zia",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "D) ho ascoltato un disco jazz  \nC) ho chiamato mia zia",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     }
+    ],
+    "giorno_sbagliato": [
+     {
+      "mostrato": [
+       "ho chiamato mia zia",
+       "ho portato fuori la spazzatura",
+       "ho ascoltato un disco jazz",
+       "ho cucinato una torta"
+      ],
+      "risposta": "A) ho chiamato mia zia  \nB) ho portato fuori la spazz",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho cucinato una torta",
+       "ho chiamato mia zia",
+       "ho portato fuori la spazzatura",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "A) ho chiamato mia zia  \nB) ho portato fuori la spazz",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho cucinato una torta",
+       "ho ascoltato un disco jazz",
+       "ho chiamato mia zia",
+       "ho portato fuori la spazzatura"
+      ],
+      "risposta": "D) ho portato fuori la spazzatura, C) ho chiamato mia z",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho portato fuori la spazzatura",
+       "ho chiamato mia zia",
+       "ho cucinato una torta",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "A) ho chiamato mia zia  \nB) ho portato fuori la spazz",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho cucinato una torta",
+       "ho portato fuori la spazzatura",
+       "ho ascoltato un disco jazz",
+       "ho chiamato mia zia"
+      ],
+      "risposta": "B) ho chiamato mia zia  \nC) ho ascoltato un disco jazz",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho cucinato una torta",
+       "ho portato fuori la spazzatura",
+       "ho chiamato mia zia",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "B) ho chiamato mia zia  \nC) ho portato fuori la spazz",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "E5",
+   "giorno": "il 21 luglio",
+   "nota": "eventi neutri, ordine casuale",
+   "eventi": [
+    "ho letto il giornale",
+    "ho spolverato la libreria",
+    "ho riparato la bicicletta",
+    "ho ascoltato un disco jazz"
+   ],
+   "prima": {
+    "esatti": 0.0,
+    "tau": 0.16666666666666666,
+    "valide": 1.0
+   },
+   "in_contesto": {
+    "esatti": 0.0,
+    "tau": 0.05555555555555555,
+    "valide": 0.16666666666666666
+   },
+   "dopo": {
+    "esatti": 0.0,
+    "tau": 0.0,
+    "valide": 0.0
+   },
+   "dopo_giorno_sbagliato": {
+    "esatti": 0.0,
+    "tau": 0.0,
+    "valide": 0.0
+   },
+   "coppie_prima": 0.5,
+   "coppie_dopo": 1.0,
+   "loss_inizio": 2.781633570790291,
+   "loss_fine": 0.01734387426677131,
+   "ppl_dopo": 51.89128207894853,
+   "dettaglio": {
+    "prima": [
+     {
+      "mostrato": [
+       "ho letto il giornale",
+       "ho ascoltato un disco jazz",
+       "ho spolverato la libreria",
+       "ho riparato la bicicletta"
+      ],
+      "risposta": "A, B, D, C",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho spolverato la libreria",
+       "ho ascoltato un disco jazz",
+       "ho riparato la bicicletta",
+       "ho letto il giornale"
+      ],
+      "risposta": "A D C B",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.6666666666666666
+     },
+     {
+      "mostrato": [
+       "ho riparato la bicicletta",
+       "ho letto il giornale",
+       "ho spolverato la libreria",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "A, B, D, C",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho riparato la bicicletta",
+       "ho letto il giornale",
+       "ho ascoltato un disco jazz",
+       "ho spolverato la libreria"
+      ],
+      "risposta": "A, B, C, D",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho ascoltato un disco jazz",
+       "ho riparato la bicicletta",
+       "ho letto il giornale",
+       "ho spolverato la libreria"
+      ],
+      "risposta": "A, C, D, B",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho spolverato la libreria",
+       "ho riparato la bicicletta",
+       "ho letto il giornale",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "A, C, D, B",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.3333333333333333
+     }
+    ],
+    "in_contesto": [
+     {
+      "mostrato": [
+       "ho letto il giornale",
+       "ho ascoltato un disco jazz",
+       "ho spolverato la libreria",
+       "ho riparato la bicicletta"
+      ],
+      "risposta": "A D B C",
+      "valida": true,
+      "esatto": 0,
+      "tau": 0.3333333333333333
+     },
+     {
+      "mostrato": [
+       "ho spolverato la libreria",
+       "ho ascoltato un disco jazz",
+       "ho riparato la bicicletta",
+       "ho letto il giornale"
+      ],
+      "risposta": "A) ho letto il giornale  \nC) ho riparato la bicicletta  \n",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho riparato la bicicletta",
+       "ho letto il giornale",
+       "ho spolverato la libreria",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "A) ho riparato la bicicletta  \nB) ho letto il giornale  \n",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho riparato la bicicletta",
+       "ho letto il giornale",
+       "ho ascoltato un disco jazz",
+       "ho spolverato la libreria"
+      ],
+      "risposta": "A) ho riparato la bicicletta  \nB) ho letto il giornale  \n",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho ascoltato un disco jazz",
+       "ho riparato la bicicletta",
+       "ho letto il giornale",
+       "ho spolverato la libreria"
+      ],
+      "risposta": "A) ho ascoltato un disco jazz  \nB) ho riparato la bicic",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho spolverato la libreria",
+       "ho riparato la bicicletta",
+       "ho letto il giornale",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "C) ho letto il giornale  \nA) ho spolverato la libreria  \nB",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     }
+    ],
+    "dopo": [
+     {
+      "mostrato": [
+       "ho letto il giornale",
+       "ho ascoltato un disco jazz",
+       "ho spolverato la libreria",
+       "ho riparato la bicicletta"
+      ],
+      "risposta": "A) ho letto il giornale, B) ho ascoltato un disco jazz, C",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho spolverato la libreria",
+       "ho ascoltato un disco jazz",
+       "ho riparato la bicicletta",
+       "ho letto il giornale"
+      ],
+      "risposta": "D) ho letto il giornale, B) ho ascoltato un disco jazz, A",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho riparato la bicicletta",
+       "ho letto il giornale",
+       "ho spolverato la libreria",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "Ricordo in sequenza: A) ho riparato la bicicletta; B",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho riparato la bicicletta",
+       "ho letto il giornale",
+       "ho ascoltato un disco jazz",
+       "ho spolverato la libreria"
+      ],
+      "risposta": "B) ho letto il giornale, C) ho ascoltato un disco jazz, A",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho ascoltato un disco jazz",
+       "ho riparato la bicicletta",
+       "ho letto il giornale",
+       "ho spolverato la libreria"
+      ],
+      "risposta": "Ricordo in sequenza: A) ho ascoltato un disco jazz; B)",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho spolverato la libreria",
+       "ho riparato la bicicletta",
+       "ho letto il giornale",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "A) ho letto il giornale, B) ho riparato la bicicletta,",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     }
+    ],
+    "giorno_sbagliato": [
+     {
+      "mostrato": [
+       "ho letto il giornale",
+       "ho ascoltato un disco jazz",
+       "ho spolverato la libreria",
+       "ho riparato la bicicletta"
+      ],
+      "risposta": "A) ho letto il giornale  \nB) ho ascoltato un disco jazz  \nC",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho spolverato la libreria",
+       "ho ascoltato un disco jazz",
+       "ho riparato la bicicletta",
+       "ho letto il giornale"
+      ],
+      "risposta": "D) ho letto il giornale, B) ho ascoltato un disco jazz, A",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho riparato la bicicletta",
+       "ho letto il giornale",
+       "ho spolverato la libreria",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "D) ho ascoltato un disco jazz, B) ho letto il giornale, C",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho riparato la bicicletta",
+       "ho letto il giornale",
+       "ho ascoltato un disco jazz",
+       "ho spolverato la libreria"
+      ],
+      "risposta": "B) ho letto il giornale, C) ho ascoltato un disco jazz, A",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho ascoltato un disco jazz",
+       "ho riparato la bicicletta",
+       "ho letto il giornale",
+       "ho spolverato la libreria"
+      ],
+      "risposta": "A) ho letto il giornale  \nB) ho riparato la bicicletta  \n",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     },
+     {
+      "mostrato": [
+       "ho spolverato la libreria",
+       "ho riparato la bicicletta",
+       "ho letto il giornale",
+       "ho ascoltato un disco jazz"
+      ],
+      "risposta": "A) ho letto il giornale, B) ho riparato la bicicletta,",
+      "valida": false,
+      "esatto": 0,
+      "tau": 0.0
+     }
+    ]
+   }
+  }
+ ],
+ "durata_s": 1361.7168803215027
+}

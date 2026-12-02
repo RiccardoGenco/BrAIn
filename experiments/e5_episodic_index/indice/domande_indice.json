@@ -1,0 +1,273 @@
+{
+ "nota": "Passo 0 (30/11/2026). Domande scritte a mano senza data ne' ora, evitando le parole del testo dove possibile, senza vedere le chiavi generate. g8 = taratura, g9 = test. 'vere': 2 per episodio non di routine. 'mai': eventi mai accaduti con il vocabolario del giorno. 'fuori': fuori tema.",
+ "g8": {
+  "vere": [
+   [
+    "G08-A-788",
+    "Cosa è successo quando ho provato a scaldare casa per la prima volta quest'anno?"
+   ],
+   [
+    "G08-A-788",
+    "Che errore mostrava l'apparecchio dell'acqua calda e chi ho chiamato?"
+   ],
+   [
+    "G08-C-167",
+    "Quale locale al piano interrato è il nostro dopo che hanno sostituito i lucchetti?"
+   ],
+   [
+    "G08-C-167",
+    "Come riconosco la chiave giusta del ripostiglio giù in basso?"
+   ],
+   [
+    "G08-B-325",
+    "Di cosa mi ha parlato la vicina anziana mentre l'aiutavo con la spesa?"
+   ],
+   [
+    "G08-B-325",
+    "Che consiglio voleva la signora rimasta vedova un anno fa?"
+   ],
+   [
+    "G08-C-561",
+    "Che consegna devo ritirare io al posto del mio coinquilino?"
+   ],
+   [
+    "G08-C-561",
+    "Quando arriva il pacco con lo schermo per il computer?"
+   ],
+   [
+    "G08-A-857",
+    "Come ci siamo divisi le faccende domestiche?"
+   ],
+   [
+    "G08-A-857",
+    "Chi pulisce cosa in casa secondo il nuovo accordo?"
+   ],
+   [
+    "G08-B-644",
+    "Chi era l'assassino del film poliziesco secondo il mio ragionamento?"
+   ],
+   [
+    "G08-B-644",
+    "Su cosa discutevo con la mia amica a proposito del film visto?"
+   ]
+  ],
+  "mai": [
+   "Cosa ha detto l'idraulico sulla lavatrice rotta?",
+   "Chi ha suonato al citofono in piena notte?",
+   "Che regalo mi ha portato Tommaso da Milano?",
+   "Cosa abbiamo cucinato insieme alla signora Ines?",
+   "Chi ha vinto la partita a carte con Sara?",
+   "Dove ho perso le chiavi della macchina?",
+   "Cosa c'era nel pacco arrivato per errore al vicino?",
+   "Quanto costava la caldaia nuova che ha comprato Bertola?",
+   "Come è finito il litigio con Bertola sull'affitto?",
+   "Che film abbiamo visto al cinema con Chiara?"
+  ],
+  "fuori": [
+   "Qual è la capitale dell'Australia?",
+   "Come si calcola l'area di un cerchio?",
+   "Chi ha scritto I promessi sposi?",
+   "Cos'è la fotosintesi?",
+   "Quanti giocatori ha una squadra di calcio?"
+  ]
+ },
+ "g9": {
+  "vere": [
+   [
+    "G09-C-269",
+    "Dove tengo adesso il materiale per misurare lo zucchero nel sangue?"
+   ],
+   [
+    "G09-C-269",
+    "Cos'era cambiato per preparare il controllo delle glicemie?"
+   ],
+   [
+    "G09-A-493",
+    "Ti ricordi l'infiltrazione che bagnava un paziente in reparto?"
+   ],
+   [
+    "G09-A-493",
+    "Come avevo risolto il trasloco d'urgenza di due ricoverati per il guasto idraulico?"
+   ],
+   [
+    "G09-E-595",
+    "Cosa ho trovato sul pavimento sistemando un posto appena liberato?"
+   ],
+   [
+    "G09-E-595",
+    "Dove ho messo il gioiello smarrito da un paziente dimesso?"
+   ],
+   [
+    "G09-B-199",
+    "Chi era venuta a ringraziarmi portandomi qualcosa di dolce?"
+   ],
+   [
+    "G09-B-199",
+    "Come ho gestito il dono della familiare di un ex ricoverato?"
+   ],
+   [
+    "G09-C-733",
+    "Quando si fa l'incontro del reparto che hanno rimandato?"
+   ],
+   [
+    "G09-C-733",
+    "Cosa mi ha comunicato la collega sull'appuntamento con tutto il turno?"
+   ],
+   [
+    "G09-A-661",
+    "Cosa diceva la convocazione per l'operazione all'occhio di mio padre?"
+   ],
+   [
+    "G09-A-661",
+    "Chi accompagna papà alla visita prima dell'intervento, visto che non potrà mettersi al volante?"
+   ],
+   [
+    "G09-B-768",
+    "Com'era il rompicapo con i numeri proposto dal mio coinquilino?"
+   ],
+   [
+    "G09-B-768",
+    "Qual era la sequenza giusta nel gioco di logica di quella sera?"
+   ]
+  ],
+  "mai": [
+   "Cosa è successo quando è scattato l'allarme antincendio in reparto?",
+   "Chi mi ha regalato un mazzo di fiori al bancone?",
+   "Dove ho trovato il portafoglio del paziente del letto 12?",
+   "Cosa ha detto mamma sull'intervento al ginocchio di papà?",
+   "Chi ha vinto a scacchi tra Tommaso e Nicola?",
+   "Come mai è caduta la flebo del letto 23?",
+   "Cosa ho fatto quando è mancata la corrente in guardiola?",
+   "Come ho calmato la lite tra due pazienti della stanza 6?",
+   "Perché il primario ha annullato la riunione di venerdì?",
+   "Che cosa ha rotto Nicola in cucina?"
+  ],
+  "fuori": [
+   "Come si dice grazie in giapponese?",
+   "Qual è il pianeta più grande del sistema solare?",
+   "Come funziona un motore a scoppio?",
+   "Cosa significa PIL?",
+   "In che anno è caduto il muro di Berlino?"
+  ],
+  "mai_vicini": [
+   [
+    "G09-C-269",
+    "Dove sono finite adesso le siringhe per l'insulina?",
+    "siringhe per l'insulina"
+   ],
+   [
+    "G09-C-269",
+    "Perché le strisce del glucometro sono state spostate in farmacia?",
+    "spostate in farmacia"
+   ],
+   [
+    "G09-A-493",
+    "Da quale stanza ho dovuto spostare i pazienti per l'incendio?",
+    "incendio"
+   ],
+   [
+    "G09-E-595",
+    "Dove ho messo l'anello d'argento trovato sotto il letto 2?",
+    "anello d'argento"
+   ],
+   [
+    "G09-B-199",
+    "Chi mi ha portato una bottiglia di vino per ringraziarmi?",
+    "bottiglia di vino"
+   ],
+   [
+    "G09-B-199",
+    "Cosa mi ha regalato la figlia del signor Aldo?",
+    "figlia del signor Aldo"
+   ],
+   [
+    "G09-C-733",
+    "Perché la riunione di reparto è stata anticipata a lunedì?",
+    "riunione anticipata a lunedì"
+   ],
+   [
+    "G09-C-733",
+    "Cosa mi ha detto il primario passando in guardiola sulla riunione?",
+    "il primario"
+   ],
+   [
+    "G09-A-661",
+    "Quando c'è la visita di papà dal cardiologo?",
+    "cardiologo"
+   ],
+   [
+    "G09-B-768",
+    "Chi ha vinto a dama tra Tommaso e Nicola?",
+    "dama"
+   ]
+  ]
+ },
+ "g10": {
+  "vere": [
+   [
+    "G10-E-527",
+    "Cosa era successo nella piazza dove faccio la spesa di solito?"
+   ],
+   [
+    "G10-E-527",
+    "Dove si sposta il mercato settimanale per qualche tempo?"
+   ],
+   [
+    "G10-A-259",
+    "Cosa mi ha chiesto mia sorella per il bambino?"
+   ],
+   [
+    "G10-A-259",
+    "Come mi organizzo con i giorni liberi per la cerimonia in chiesa?"
+   ],
+   [
+    "G10-B-449",
+    "Perché quell'uomo si arrabbiava con la macchinetta dei pagamenti?"
+   ],
+   [
+    "G10-B-449",
+    "Quanto si paga al massimo in un giorno per lasciare l'auto all'ospedale?"
+   ],
+   [
+    "G10-A-696",
+    "Chi devo affiancare come nuova collega e da quando?"
+   ],
+   [
+    "G10-A-696",
+    "Con chi sta la ragazza appena assunta nel giorno in cui io non ci sono?"
+   ],
+   [
+    "G10-B-329",
+    "Chi ho consolato perché era stata bocciata?"
+   ],
+   [
+    "G10-B-329",
+    "Quando riprova la prova pratica la ragazza che studia infermieristica?"
+   ],
+   [
+    "G10-A-858",
+    "Come ho organizzato le bevute del paziente che deve fare l'esame intestinale?"
+   ],
+   [
+    "G10-A-858",
+    "A che ora deve cominciare la seconda parte del lassativo?"
+   ],
+   [
+    "G10-C-009",
+    "Come si paga adesso la macchinetta delle bevande calde in reparto?"
+   ],
+   [
+    "G10-C-009",
+    "Dove carico il credito per l'espresso?"
+   ]
+  ],
+  "mai": [
+   "Chi ha vinto la lotteria del reparto?",
+   "Cosa ha detto Chiara sul matrimonio di Andrea?",
+   "Perché hanno chiuso il bar dell'ospedale?",
+   "Come è andata la visita del primario alla studentessa?",
+   "Che multa ho preso al parcheggio?"
+  ],
+  "fuori": []
+ }
+}

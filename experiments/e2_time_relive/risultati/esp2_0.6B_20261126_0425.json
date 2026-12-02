@@ -1,0 +1,24 @@
+[
+ {
+  "cond": "ORACLE",
+  "seed": 0,
+  "riordino_orig": {
+   "esatti": 6,
+   "su": 30,
+   "tau": 0.388888888888889,
+   "valide": 1.0,
+   "esempio": "- ho comprato il sale  \n- ho fatto una passeggiata  \n- ho finito l'aceto  \n- sono rientrato a casa"
+  },
+  "riordino_para": {
+   "esatti": 1,
+   "su": 30,
+   "tau": -0.04444444444444443,
+   "valide": 0.6333333333333333,
+   "esempio": "- sono uscito a camminare un po' all'aperto  \n- sono tornati nel mio appartamento  \n- ho preso un pacco di cloruro di sodio al negozio  \n- è rimasta vuota la bottiglia di condimento acido"
+  },
+  "coppie_para": {
+   "giuste": 37,
+   "su": 60
+  }
+ }
+]

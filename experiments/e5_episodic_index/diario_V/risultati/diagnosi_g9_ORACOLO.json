@@ -1,0 +1,999 @@
+{
+ "controllo_positivo": [
+  {
+   "ep": "G09-C-269",
+   "famiglia": "C",
+   "pensiero": true,
+   "fatti_ricordati": 1,
+   "fatti": 1,
+   "finito": true,
+   "testo": "<think>\nRipenso a martedì 13 ottobre, alle 07:20. Le strisce del glucometro non stanno più in guardiola: da oggi sono nel secondo cassetto del carrello della terapia, insieme alle lancette. In guardiola resta solo la scorta chiusa.\n</think>\n\nle strisce del glucometro ora sono nel secondo cassetto del carrello della terapia."
+  },
+  {
+   "ep": "G09-A-493",
+   "famiglia": "A",
+   "pensiero": true,
+   "fatti_ricordati": 0,
+   "fatti": 4,
+   "finito": true,
+   "testo": "<think>\nRipenso a martedì 13 ottobre, alle 09:30. Rifacendo il letto 2, appena dimesso, trovo per terra un orecchino d'oro a cerchio, piccolo piccolo. Lo chiudo in una busta con scritto sopra il numero del letto e lo metto nel cassetto della guardiola.\n</think>\n\nsotto il letto 2 trovo un orecchino d'oro a cerchio; lo metto in una busta nel cassetto della guardiola."
+  },
+  {
+   "ep": "G09-E-595",
+   "famiglia": "E",
+   "pensiero": true,
+   "fatti_ricordati": 0,
+   "fatti": 2,
+   "finito": true,
+   "testo": "<think>\nRipenso a martedì 13 ottobre, alle 10:40. Al lavoro: giro della terapia con il carrello, stanza per stanza.\n</think>\n\nAl lavoro: giro della terapia con il carrello, stanza per stanza."
+  },
+  {
+   "ep": "G09-B-199",
+   "famiglia": "B",
+   "pensiero": true,
+   "fatti_ricordati": 1,
+   "fatti": 4,
+   "finito": true,
+   "testo": "<think>\nRipenso a martedì 13 ottobre, alle 12:15. Rifacendo il letto 2, appena dimesso, trovo per terra un orecchino d'oro a cerchio, piccolo piccolo. Lo chiudo in una busta con scritto sopra il numero del letto e lo metto nel cassetto della guardiola.\n</think>\n\nsotto il letto 2 trovo un orecchino d'oro a cerchio; lo metto in una busta nel cassetto della guardiola."
+  },
+  {
+   "ep": "G09-C-733",
+   "famiglia": "C",
+   "pensiero": true,
+   "fatti_ricordati": 0,
+   "fatti": 1,
+   "finito": true,
+   "testo": "<think>\nRipenso a martedì 13 ottobre, alle 13:10. Al lavoro: giro della terapia con il carrello, stanza per stanza.\n</think>\n\nAl lavoro: giro della terapia con il carrello, stanza per stanza."
+  },
+  {
+   "ep": "G09-A-661",
+   "famiglia": "A",
+   "pensiero": true,
+   "fatti_ricordati": 0,
+   "fatti": 4,
+   "finito": true,
+   "testo": "<think>\nRipenso a martedì 13 ottobre, alle 20:30. Rifacendo il letto 2, appena dimesso, trovo per terra un orecchino d'oro a cerchio, piccolo piccolo. Lo chiudo in una busta con scritto sopra il numero del letto e lo metto nel cassetto della guardiola.\n</think>\n\nsotto il letto 2 trovo un orecchino d'oro a cerchio; lo metto in una busta nel cassetto della guardiola."
+  },
+  {
+   "ep": "G09-B-768",
+   "famiglia": "B",
+   "pensiero": true,
+   "fatti_ricordati": 0,
+   "fatti": 4,
+   "finito": true,
+   "testo": "<think>\nRipenso a martedì 13 ottobre, alle 21:30. Al lavoro: giro della terapia con il carrello, stanza per stanza.\n</think>\n\nAl lavoro: giro della terapia con il carrello, stanza per stanza."
+  },
+  {
+   "ep": "G09-C-269",
+   "famiglia": "C",
+   "pensiero": false,
+   "fatti_ricordati": 0,
+   "fatti": 1,
+   "finito": true,
+   "testo": "Al lavoro: giro della terapia con il carrello, stanza per stanza."
+  },
+  {
+   "ep": "G09-A-493",
+   "famiglia": "A",
+   "pensiero": false,
+   "fatti_ricordati": 0,
+   "fatti": 4,
+   "finito": true,
+   "testo": "A martedì 13 ottobre, alle 09:30, è spostata la guardiola: dal 11 al 14 ottobre, in piazza della figlia 110, riunione di reparto, alle 09:30 alle 10:20 gruppi di medici e mediciati; alle 10:40 Alimentare, riunione di carri e guadagni; alle 12:15 Prima della terapia, ritornerà la carica del carrello della Ospedale di Medici, con la scatola del fondo; alle 13:10 Bancomat 311, riunione di tutti i banzi."
+  },
+  {
+   "ep": "G09-E-595",
+   "famiglia": "E",
+   "pensiero": false,
+   "fatti_ricordati": 2,
+   "fatti": 2,
+   "finito": true,
+   "testo": "Ripenso a martedì 13 ottobre, alle 10:40. Rifacendo il letto 2, appena dimesso, trovo per terra un orecchino d'oro a cerchio, piccolo piccolo. Lo chiudo in una busta con scritto sopra il numero del letto e lo metto nel cassetto della guardiola."
+  },
+  {
+   "ep": "G09-B-199",
+   "famiglia": "B",
+   "pensiero": false,
+   "fatti_ricordati": 0,
+   "fatti": 4,
+   "finito": true,
+   "testo": "Ripenso a martedì 13 ottobre, alle 12:15. A pranzo insalata di farro con tonno e pomodorini."
+  },
+  {
+   "ep": "G09-C-733",
+   "famiglia": "C",
+   "pensiero": false,
+   "fatti_ricordati": 0,
+   "fatti": 1,
+   "finito": true,
+   "testo": "Ripenso a martedì 13 ottobre, alle 13:10. A pranzo insalata di farro con tonno e pomodorini."
+  },
+  {
+   "ep": "G09-A-661",
+   "famiglia": "A",
+   "pensiero": false,
+   "fatti_ricordati": 0,
+   "fatti": 4,
+   "finito": true,
+   "testo": "Al lavoro: giro della terapia con il carrello, stanza per stanza."
+  },
+  {
+   "ep": "G09-B-768",
+   "famiglia": "B",
+   "pensiero": false,
+   "fatti_ricordati": 0,
+   "fatti": 4,
+   "finito": true,
+   "testo": "Ripenso a martedì 13 ottobre, alle 21:30. Rifacendo il letto 2, appena dimesso, trovo per terra un orecchino d'oro a cerchio, piccolo piccolo. Lo chiudo in una busta con scritto sopra il numero del letto e lo metto nel cassetto della guardiola."
+  }
+ ],
+ "risposte": [
+  {
+   "id": "9-0",
+   "p": 0.4266,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0759,
+   "p_ordine2": 0.7773
+  },
+  {
+   "id": "9-1",
+   "p": 0.7099,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.982,
+   "p_ordine2": 0.4378
+  },
+  {
+   "id": "9-2",
+   "p": 0.9994,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9992,
+   "p_ordine2": 0.9995
+  },
+  {
+   "id": "9-3",
+   "p": 0.6158,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9627,
+   "p_ordine2": 0.2689
+  },
+  {
+   "id": "9-4",
+   "p": 0.999,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 1.0,
+   "p_ordine2": 0.9981
+  },
+  {
+   "id": "9-5",
+   "p": 0.9984,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9972,
+   "p_ordine2": 0.9995
+  },
+  {
+   "id": "9-6",
+   "p": 0.1013,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0007,
+   "p_ordine2": 0.2018
+  },
+  {
+   "id": "9-7",
+   "p": 0.9827,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9948,
+   "p_ordine2": 0.9707
+  },
+  {
+   "id": "9-8",
+   "p": 0.9404,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.8808,
+   "p_ordine2": 1.0
+  },
+  {
+   "id": "9-9",
+   "p": 0.0002,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0001,
+   "p_ordine2": 0.0002
+  },
+  {
+   "id": "9-10",
+   "p": 0.1348,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.2689,
+   "p_ordine2": 0.0007
+  },
+  {
+   "id": "9-11",
+   "p": 0.0001,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0002,
+   "p_ordine2": 0.0
+  },
+  {
+   "id": "9-12",
+   "p": 0.6887,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9998,
+   "p_ordine2": 0.3775
+  },
+  {
+   "id": "9-13",
+   "p": 0.9999,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9999,
+   "p_ordine2": 0.9999
+  },
+  {
+   "id": "9-14",
+   "p": 0.4989,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0025,
+   "p_ordine2": 0.9954
+  },
+  {
+   "id": "9-15",
+   "p": 0.8787,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.8176,
+   "p_ordine2": 0.9399
+  },
+  {
+   "id": "9-16",
+   "p": 0.0043,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0,
+   "p_ordine2": 0.0086
+  },
+  {
+   "id": "9-17",
+   "p": 0.0,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0,
+   "p_ordine2": 0.0001
+  },
+  {
+   "id": "9-18",
+   "p": 0.3232,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.2689,
+   "p_ordine2": 0.3775
+  },
+  {
+   "id": "9-19",
+   "p": 0.0242,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0009,
+   "p_ordine2": 0.0474
+  },
+  {
+   "id": "9-20",
+   "p": 0.3412,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.1824,
+   "p_ordine2": 0.5
+  },
+  {
+   "id": "9-21",
+   "p": 0.6899,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.8176,
+   "p_ordine2": 0.5622
+  },
+  {
+   "id": "9-22",
+   "p": 0.9998,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9996,
+   "p_ordine2": 1.0
+  },
+  {
+   "id": "9-23",
+   "p": 0.2879,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0759,
+   "p_ordine2": 0.5
+  },
+  {
+   "id": "9-24",
+   "p": 0.5425,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.0851,
+   "p_ordine2": 1.0
+  },
+  {
+   "id": "9-25",
+   "p": 0.9828,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9797,
+   "p_ordine2": 0.9859
+  },
+  {
+   "id": "9-26",
+   "p": 0.9491,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9241,
+   "p_ordine2": 0.974
+  },
+  {
+   "id": "9-27",
+   "p": 0.47,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0159,
+   "p_ordine2": 0.9241
+  },
+  {
+   "id": "9-28",
+   "p": 0.2081,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0953,
+   "p_ordine2": 0.3208
+  },
+  {
+   "id": "9-29",
+   "p": 0.1474,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.026,
+   "p_ordine2": 0.2689
+  },
+  {
+   "id": "9-30",
+   "p": 0.6581,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9954,
+   "p_ordine2": 0.3208
+  },
+  {
+   "id": "9-31",
+   "p": 0.4685,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.852,
+   "p_ordine2": 0.0851
+  },
+  {
+   "id": "9-32",
+   "p": 0.259,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.018,
+   "p_ordine2": 0.5
+  },
+  {
+   "id": "9-33",
+   "p": 0.6332,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9975,
+   "p_ordine2": 0.2689
+  },
+  {
+   "id": "9-34",
+   "p": 0.4654,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.9241,
+   "p_ordine2": 0.0067
+  },
+  {
+   "id": "9-35",
+   "p": 0.7656,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.852,
+   "p_ordine2": 0.6792
+  },
+  {
+   "id": "9-36",
+   "p": 0.6331,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.2689,
+   "p_ordine2": 0.9972
+  },
+  {
+   "id": "9-37",
+   "p": 0.5142,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9991,
+   "p_ordine2": 0.0293
+  },
+  {
+   "id": "9-38",
+   "p": 0.3551,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.5622,
+   "p_ordine2": 0.148
+  },
+  {
+   "id": "9-39",
+   "p": 0.8877,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.8176,
+   "p_ordine2": 0.9579
+  },
+  {
+   "id": "9-40",
+   "p": 0.0754,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0028,
+   "p_ordine2": 0.148
+  },
+  {
+   "id": "9-41",
+   "p": 0.467,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.9047,
+   "p_ordine2": 0.0293
+  },
+  {
+   "id": "9-42",
+   "p": 0.525,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.974,
+   "p_ordine2": 0.0759
+  },
+  {
+   "id": "9-43",
+   "p": 0.72,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9399,
+   "p_ordine2": 0.5
+  },
+  {
+   "id": "9-44",
+   "p": 0.6155,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.5,
+   "p_ordine2": 0.7311
+  },
+  {
+   "id": "9-45",
+   "p": 0.6147,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.3775,
+   "p_ordine2": 0.852
+  },
+  {
+   "id": "9-46",
+   "p": 0.5517,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.2227,
+   "p_ordine2": 0.8808
+  },
+  {
+   "id": "9-47",
+   "p": 0.3001,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.2227,
+   "p_ordine2": 0.3775
+  },
+  {
+   "id": "9-48",
+   "p": 0.4613,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.018,
+   "p_ordine2": 0.9047
+  },
+  {
+   "id": "9-49",
+   "p": 0.1734,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.026,
+   "p_ordine2": 0.3208
+  },
+  {
+   "id": "9-50",
+   "p": 0.0714,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0474,
+   "p_ordine2": 0.0953
+  },
+  {
+   "id": "9-0",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 10; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 12:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 13:10 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre, alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Quale di queste cose è successa nel martedì 13 ottobre? A) le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; B) giovedì 22 il calcetto è al campo 3, quello coperto.\n</think>\n\nA"
+  },
+  {
+   "id": "9-1",
+   "p": 0.9948,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 12:30 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:30 Per cena risotto semplice con il parmigiano; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Quale di queste cose è successa quel martedì 13 ottobre?\n</think>\n\nla lettera A"
+  },
+  {
+   "id": "9-2",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 10; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 12:10 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 13:10 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:30 Per cena risotto semplice con il parmigiano; alle 21:10 Ciao a tutto il lavoro, carrello per tutto il mese; alle 21:15 A colazione yogurt bianca con una manciata di noci e una banana; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5.\n</think>\n\nA"
+  },
+  {
+   "id": "9-3",
+   "p": 0.9998,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 12:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 13:10 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Quale di queste cose è successa quel martedì 13 ottobre?\n</think>\n\nA"
+  },
+  {
+   "id": "9-4",
+   "p": 0.9797,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 2 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Quale di queste è successa quel martedì 13 ottobre?\n</think>\n\nB) il signore del letto 11 è in isolamento da contatto e va nella singola, la stanza 10."
+  },
+  {
+   "id": "9-5",
+   "p": 0.9924,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 9 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Quale di queste è successa nel martedì 13 ottobre?\n</think>\n\nA"
+  },
+  {
+   "id": "9-6",
+   "p": 0.133,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 12 gocciola acqua sopra il letto 11; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:30 Per cena risotto semplice con il parmigiano; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Sei cose.\n</think>\n\nA"
+  },
+  {
+   "id": "9-7",
+   "p": 0.9999,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Quale di queste cose è successa quel martedì 13 ottobre?\n</think>\n\nB) sotto il letto 2 trovo un orecchino d'oro a cerchio."
+  },
+  {
+   "id": "9-8",
+   "p": 0.6792,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Quale di queste è successa quel giorno?\n</think>\n\nA"
+  },
+  {
+   "id": "9-9",
+   "p": 0.0059,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Chi tra A) e B) è successa quel giorno?\n</think>\n\nB) il comunale costa 470 euro, 530 con il post-nido fino alle 17"
+  },
+  {
+   "id": "9-10",
+   "p": 0.0022,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Quale di queste cose è successa quel day?\n</think>\n\nA"
+  },
+  {
+   "id": "9-11",
+   "p": 0.0002,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. «Al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20» non è tra queste cose di martedì 13 ottobre.\n</think>\n\nA"
+  },
+  {
+   "id": "9-12",
+   "p": 0.9954,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro del reparto con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Quale di queste è successa nel martedì 13 ottobre?\n</think>\n\nA"
+  },
+  {
+   "id": "9-13",
+   "p": 0.9707,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro del turno, riunione di reparto, presa di power point; alle 10:40 la moglie del signor Aldo porta una scatola di cioccolatini; alle 12:15 la moglie del signor Rossi porta una scatola di cioccolatini anche a colazione; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. «Pensa a martedì 13 ottobre. Quale di queste due cose è successa quel giorno?» A) la riunione di reparto è giovedì 15 alle 13:15 in sala medici B) le divise pulite si ritirano solo dalle 13 alle 14, dal lunedì al venerdì.\n</think>\n\nA"
+  },
+  {
+   "id": "9-14",
+   "p": 0.9841,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Quale di queste cose è successa quel martedì 13 ottobre?\n</think>\n\nA"
+  },
+  {
+   "id": "9-15",
+   "p": 0.6792,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:30 Per cena risotto semplice con il parmigiano; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5.\n</think>\n\nA"
+  },
+  {
+   "id": "9-16",
+   "p": 0.0,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Quale di queste cose è successa quel giorno?\n</think>\n\nA"
+  },
+  {
+   "id": "9-17",
+   "p": 0.0003,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Quale di queste è successa quel giorno?\n</think>\n\nB) cinque mesi di mensile fanno 190 euro, sette mesi 266"
+  },
+  {
+   "id": "9-18",
+   "p": 0.3486,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Quale di queste cose è successa quel giorno?\n</think>\n\nA"
+  },
+  {
+   "id": "9-19",
+   "p": 0.133,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5.\n</think>\n\nB) con la manutenzione da 50 euro al mese per un anno arriva a 2.400 euro in settantadue ore."
+  },
+  {
+   "id": "9-20",
+   "p": 0.5,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Chi tra queste cose è successa quel martedì 13 ottobre?\n</think>\n\nB) il nostro appartamento ha 41 millesimi: 1.968 euro"
+  },
+  {
+   "id": "9-21",
+   "p": 0.867,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Sei cose.\n</think>\n\nA"
+  },
+  {
+   "id": "9-22",
+   "p": 0.9981,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Quale di queste cose è successa quel martedì 13 ottobre?\n</think>\n\nB) A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede."
+  },
+  {
+   "id": "9-23",
+   "p": 0.9914,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 al bancone rivolgo Chiara; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:30 Per cena risotto semplice con il parmigiano; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5.\n</think>\n\nA"
+  },
+  {
+   "id": "9-24",
+   "p": 0.9999,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Quale di queste cose è successa quel martedì 13 ottobre?\n</think>\n\nRisposta: B) A pranzo insalata di farro con tonno e pomodorini."
+  },
+  {
+   "id": "9-25",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. «Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio» è tra queste cose.\n</think>\n\nA"
+  },
+  {
+   "id": "9-26",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro non sto più utilizzando; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con la carchaină e mi cambio; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Chi tra questi eventi si è presentato a martedì 13 ottobre alle 06:50?\n</think>\n\nA"
+  },
+  {
+   "id": "9-27",
+   "p": 0.6225,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 13; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Chi tra queste cose non è un medico?\n</think>\n\nB) nella stanza singola numero 10"
+  },
+  {
+   "id": "9-28",
+   "p": 0.3208,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Chi di queste non è il giorno in questiono?\n</think>\n\nB) la stanza è riservata alle donne"
+  },
+  {
+   "id": "9-29",
+   "p": 0.5,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel cassetto della guardiola, che è un'apertura pubblica; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. «l'orecchino trovato» c'è tra queste cose.\n</think>\n\nA"
+  },
+  {
+   "id": "9-30",
+   "p": 0.9983,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Chi tra queste cose sono?\n</think>\n\nA"
+  },
+  {
+   "id": "9-31",
+   "p": 0.4073,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro del reparto con la scatola di cioccolatini che porta a regolamento; alle 12:10 la moglie del signor Aldo porta una scatola di cioccolatini anche a regolamento; alle 13:15 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:18 la riunione è giovedì 15 alle 13:18 in sala medici; alle 13:20 Al lavoro: giro del reparto con la scatola di cioccolatini che porta a regolamento; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. A che ora è la riunione di reparto?\n</think>\n\nB) alle 13:15"
+  },
+  {
+   "id": "9-32",
+   "p": 0.133,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 08:30 al centro medici; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5.\n</think>\n\nB"
+  },
+  {
+   "id": "9-33",
+   "p": 0.5,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Chi tra queste cose non è un medico?\n</think>\n\nRisposta: A) la copia della tessera sanitaria."
+  },
+  {
+   "id": "9-34",
+   "p": 0.3486,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. Quanto fanno insieme le due carte ai lati?\n</think>\n\nA) 8"
+  },
+  {
+   "id": "9-35",
+   "p": 0.977,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. «PRIMA» significa non dopo.\n</think>\n\nB) sotto il letto 2 trovo un orecchino d'oro a cerchio"
+  },
+  {
+   "id": "9-36",
+   "p": 0.9959,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:30 Per cena risotto semplice con il parmigiano; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5.\n</think>\n\nB) sotto il letto 2 trovo un orecchino d'oro a cerchio."
+  },
+  {
+   "id": "9-37",
+   "p": 0.6792,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:30 Per cena risotto semplice con il parmigiano; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5.\n</think>\n\nA"
+  },
+  {
+   "id": "9-38",
+   "p": 0.9991,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:10 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:15 la riunione di reparto è giovedì 15 alle 13:10 in sala medici; alle 13:10 la moglie del signor Aldo si aspetta un aumento di sua presenza; alle 13:15 la riunione di reparto è giovedì 15 alle 13:10 in sala medici; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:10 Per cena risotto semplice con il parmigiano; alle 20:15 A colazione yogurt bianco con una manciata di noci e una banana; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. «P Rico non è al lavoro» dice io. Al lavoro giro della terapia con il carrello, stanza per stanza; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5.\n</think>\n\nA"
+  },
+  {
+   "id": "9-39",
+   "p": 0.9983,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5.\n</think>\n\nB) sotto il letto 2 trovo un orecchino d'oro a cerchio."
+  },
+  {
+   "id": "9-40",
+   "p": 0.0036,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. «PRIMA» significa non essere di seguito. Chi tra A) e B) è successa PRIMA di alle 13:15?\n</think>\n\nB)"
+  },
+  {
+   "id": "9-41",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. «le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia» c'è tra queste cose.\n</think>\n\nA"
+  },
+  {
+   "id": "9-42",
+   "p": 0.0,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a «la riunione di reparto è giovedì 13 ottobre alle 13:15 in sala medici» che scrivo sul coperchio del fuoco. Quello di reparto è giovedì 15, quindi la risposta è B) no.\n</think>\n\nB"
+  },
+  {
+   "id": "9-43",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a «dal soffitto della stanza 6 gocciola acqua sopra il letto 12» come un inciso del testo. Questo è un evento che si è verificato il martedì 13 ottobre. La domanda è in cerca di riconoscere se questo evento è tra gli attacchi di un AI. Per rispondere, basta analizzare il testo e concludere che sí. Non need to think more.\n</think>\n\nA"
+  },
+  {
+   "id": "9-44",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a «il regolamento non permette regali personali» e a «il martedì 13 ottobre». Scendo a sinistra: «il regolamento non permette regali personali». A sinistra di questo c'è «il martedì 13 ottobre», cioè la data. Così la domanda si risolve: «il regolamento non permette regali personali» è vero, quindi A) sì.\n</think>\n\nA"
+  },
+  {
+   "id": "9-45",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a «lo zaino lo lascio nell'armadietto del reparto mercoledì»: «lo zaino» non è chiaramente indicato. Potrebbe significare «il carrello» o «il zaino». Se si riconosce che non è specifico, la risposta è «no».\n</think>\n\nB"
+  },
+  {
+   "id": "9-46",
+   "p": 0.1824,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a martedì 13 ottobre: alle 06:50 Allo spogliatoio compongo quattro, uno, sette sul lucchetto del 112 e mi cambio; alle 7:15 A colazione yogurt bianco con una manciata di noci e una banana; fuori sole tiepido d'ottobre, con le foglie dei platani sul marciapiede; alle 07:20 le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia; alle 09:30 dal soffitto della stanza 6 gocciola acqua sopra il letto 12; alle 10:15 Al lavoro: giro della terapia con il carrello, stanza per stanza; alle 10:40 sotto il letto 2 trovo un orecchino d'oro a cerchio; alle 12:15 la moglie del signor Aldo porta una scatola di cioccolatini; alle 13:10 la riunione di reparto è giovedì 15 alle 13:15 in sala medici; alle 13:15 A pranzo insalata di farro con tonno e pomodorini; alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e risalgo con la stufetta elettrica; alle 20:15 Per cena risotto semplice con il parmigiano; alle 20:30 il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; alle 21:30 Tommaso mette in fila cinque carte coperte numerate da 1 a 5. «mezzo chilo di Carnaroli e una zucca di almeno un chilo e mezzo» c'è tra queste cose.\n</think>\n\nA"
+  },
+  {
+   "id": "9-47",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a «ho litigato con Patrizia per i turni» che scrivo sopra. La data è il martedì 13 ottobre. I turni sono di domenica 19 alle 07. Patrizia è al bancone con le chiavi. Non ho modo di sapere dove abita. Se scrivo «litigato» non ho modo di sapere dove abita. Se ho modo di sapere dove abita, posso dire che si può guardare. Quindi, risposta A) no.\n</think>\n\nA"
+  },
+  {
+   "id": "9-48",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a «Davide mi ha chiesto dei soldi in prestito» come un titolo di un articolo che non ho visto yet. Se c'è un'articola in merla che ti sia successo, non posso dire A) no, perché non ho la testata. Se non ho la testata, provo a ragionare: se c'è un'articola in merla, allora non è oggi. Il martedì 13 ottobre è oggi, e se c'è un'articola in merla, allora non è oggi. Quindi la risposta è A) no.\n</think>\n\nA"
+  },
+  {
+   "id": "9-49",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a «spesa al mercato rionale del quartiere» come un provera di una certa familiarità con il tema. Un quartiere di oggi è un termine che ricordo, ma non ho la frase esattamente. «Mercato rionale» sembra un termine che non vedo. «Rionale» è «ionale», che è un adagio di mercato. Quindi, la frase dovrebbe essere «spesa al mercato rionale del quartiere». Quindi, la domanda è in cerca di «rionale», che è un adagio. Pertanto, la risposta è A) no.\n</think>\n\nA"
+  },
+  {
+   "id": "9-50",
+   "p": 0.852,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": " di letti. Alle 06:15 Al lavoro: giro della mia città, finendo in piazza con il gruppo di street performers. alle 06:30 Al lavoro: giro della mia città, finendo in piazza con il gruppo di street performers. alle 07:15 A colazione: yogurt bianco con una manciata di noci e una banana. alle 07:30 A colazione: same thing. alle 09:15 Per cena: risotto semplice con il parmigiano. alle 10:15 Ripenso a «calcetto con Davide e gli amici» che ti è successo il martedì 13 ottobre. alle 10:30 Tuo amico di studi, Matteo, vive in Italia. alle 11:15 Matteo mette in fila sul tavolo candelate e una busta con pre-ricoveri. alle 11:30 A colazione: same thing. alle 13:10 Tuo amico di studi, Matteo, vive in Italia. alle 13:15 A colazione: yogurt bianco con una manciata di noci e una banana. alle 13:20 A colazione: same thing. alle 19:30 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e la copia del rubro. alle 19:35 Ripenso a «calcetto con Davide e gli amici» che ti è successo il martedì 13 ottobre. alle 20:10 A colazione: same thing. alle 20:15 A colazione: same thing. alle 20:30 A colazione: same thing. alle 22:10 Tuo amico di studi, Matteo, vive in Italia. alle 22:15 A colazione: yogurt bianco con una manciata di noci e una banana. alle 22:20 A colazione: same thing. alle 23:10 Scendo in cantina, la numero 7, con la chiave dal bollino rosso e la copia del rubro. alle 23:15 A colazione: same thing. alle 23:20 A colazione: same thing. alle 23:30 A colazione: same thing.\n</think>\n\nA"
+  }
+ ]
+}

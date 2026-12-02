@@ -1,0 +1,105 @@
+{
+ "misure": {
+  "s_passo": 2.271,
+  "s_passo_eauto": 2.001,
+  "token_s_16": 154.0,
+  "token_s_32": 162.9,
+  "token_pensiero_libero": 457.4,
+  "vram_picco_gb": 5.53,
+  "accordo_forzata_libera": 1.0,
+  "risposte_libere_valide": 10,
+  "pensieri_tagliati_L": 0.375
+ },
+ "G2": {
+  "slot": 88,
+  "tracce_ok": 60,
+  "quota_ok": 0.682,
+  "mediana_token_ragionamento": 0,
+  "scarti": {
+   "non_chiuso": 0,
+   "risposta_sbagliata": 145,
+   "radici_test": 0
+  },
+  "ripiego_ECR": 28,
+  "superata": false
+ },
+ "tagli": [
+  "G2 fallita: E-AUTO sostituita da E+C",
+  "1: L8, E-forz e 2P solo nella notte 1",
+  "2: N0, L e L-pens solo nella notte 1",
+  "3: MIX solo nella notte 1 (pilota)",
+  "oltre 7 ore: 3 notti per tutti, estensione (notte 4+) in una seconda notte di GPU"
+ ],
+ "piano": {
+  "N0": [
+   1
+  ],
+  "L": [
+   1
+  ],
+  "LPENS": [
+   1
+  ],
+  "L8": [
+   1
+  ],
+  "E": [
+   1,
+   2,
+   3
+  ],
+  "ECR": [
+   1,
+   2,
+   3
+  ],
+  "EAUTO": [],
+  "MCT": [
+   1,
+   2,
+   3
+  ],
+  "PAM": [
+   1,
+   2,
+   3
+  ],
+  "MIX": [
+   1
+  ],
+  "EC": [
+   1,
+   2,
+   3
+  ],
+  "EFORZ": [
+   1
+  ],
+  "2P": [
+   1
+  ]
+ },
+ "notti": [
+  1,
+  2,
+  3
+ ],
+ "minuti_stimati": 306.3,
+ "voci": {
+  "N0": 8.4,
+  "L": 8.4,
+  "LPENS": 4.8,
+  "L8": 8.4,
+  "E": 41.7,
+  "ECR": 41.7,
+  "MCT": 41.7,
+  "PAM": 59.0,
+  "MIX": 13.9,
+  "EC": 41.7,
+  "EFORZ": 1.5,
+  "2P": 4.8,
+  "base_per_notte": 5.1,
+  "pre_volo_generici_porta": 25
+ },
+ "minuti_pre_volo": 4.9
+}

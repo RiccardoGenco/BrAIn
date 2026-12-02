@@ -1,0 +1,7 @@
+{
+ "notte_porta": 1,
+ "L_ordine_T": 0.9062,
+ "Lnopens_ordine_T": 0.6042,
+ "pensiero": true,
+ "regola": "pensiero se L - L-nopens > 5.0 punti"
+}

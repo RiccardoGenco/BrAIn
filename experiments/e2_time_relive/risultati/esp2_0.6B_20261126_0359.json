@@ -1,0 +1,415 @@
+[
+ {
+  "cond": "C0",
+  "seed": 0,
+  "ricordo": {
+   "perfetti": 0,
+   "su": 5,
+   "testi": [
+    "Ecco una lista cronologica delle cose che ho fatto il 3 marzo:\n\n1. **Inserimento del nome del personaggio** – Ho inserito il nome del personaggio nel database.\n2. **Inserimento del nome del personaggio** – Ho inserito il nome del personaggio nel database.\n3. **Inserimento del nome del personaggio** – Ho inserito il nome del personaggio nel database.\n4",
+    "Ecco le cose che ho fatto il 9 aprile, in ordine cronologico:\n\n1. **Risultati del primo test** – Ho completato il primo test di informatica, dove ho trovato 100% di buoni risultati.  \n2. **Risultati del secondo test** – Ho completato il secondo test di informatica, dove ho trovato 95% di bu",
+    "Ecco le cose che ho fatto il 17 maggio, in ordine cronologico:\n\n1. **Rispondere a una richiesta di assistenza** (se fosse un problema specifico, ma in generale, il 17 maggio è un'ottima data per rispondere a domande)  \n2. **Rispondere a un messaggio di amicizia** (se fos",
+    "Ecco le cose che ho fatto il 2 giugno, in ordine cronologico:\n\n1. **Inserimento di un nuovo file** - Ho inserito un nuovo file nel sistema per il progetto.\n2. **Conferma di un nuovo utente** - Ho confermato l'accesso al sistema per un nuovo utente.\n3. **Conferma di un nuovo progetto** - Ho confer",
+    "Ecco una lista cronologica delle cose che ho fatto il 21 luglio:\n\n1. **Inserimento di un nuovo progetto** – Ho creato un nuovo progetto in base a un'idea originale, che ha avviato un'organizzazione o un'attività.\n\n2. **Conferenza di lavoro** – Organizzato con i membri del team per discussione e lavoro su un progetto specific"
+   ]
+  },
+  "riordino_orig": {
+   "esatti": 1,
+   "su": 30,
+   "tau": -0.05555555555555555,
+   "valide": 0.8666666666666667,
+   "esempio": "- ho finito l'aceto  \n- ho rientrato a casa  \n- ho comprato il sale  \n- ho fatto una passeggiata"
+  },
+  "riordino_para": {
+   "esatti": 0,
+   "su": 30,
+   "tau": -0.05555555555555556,
+   "valide": 0.8666666666666667,
+   "esempio": "- sono uscito a camminare un po' all'aperto  \n- ho preso un pacco di cloruro di sodio al negozio  \n- sono tornato nel mio appartamento  \n- è rimasta vuota la bottiglia di condimento acido"
+  },
+  "ricorda_poi_ragiona_para": {
+   "esatti": 0,
+   "su": 30,
+   "tau": -0.011111111111111118,
+   "valide": 0.43333333333333335,
+   "esempio": "1. sono tornato nel mio appartamento  \n2. ho preso un pacco di cloruro di sodio al negozio  \n3. sono uscito a camminare un po' all'aperto  \n4. è rimasta vuota la bottiglia di condimento acido"
+  },
+  "coppie_para": {
+   "giuste": 31,
+   "su": 60
+  },
+  "orologio": {
+   "originali": {
+    "giorni_ordine_esatto": 0,
+    "tau_dentro_giorno": -0.06666666666666667,
+    "coppie_tra_giorni": 0.65,
+    "corr": 0.3239718973636627
+   },
+   "riformulati": {
+    "giorni_ordine_esatto": 0,
+    "tau_dentro_giorno": 0.0,
+    "coppie_tra_giorni": 0.55625,
+    "corr": 0.2690085470676422
+   }
+  },
+  "lettore_lodo": {
+   "originali": 0.2,
+   "riformulati": 0.2
+  },
+  "ppl": 33.35506380339352
+ },
+ {
+  "cond": "A",
+  "seed": 0,
+  "ricordo": {
+   "perfetti": 3,
+   "su": 5,
+   "testi": [
+    "Il 3 marzo, in sequenza: 1) ho finito l'aceto; 2) ho comprato il sale; 3) ho fatto una passeggiata; 4) ho fatto una passeggiata nuova.",
+    "Il 9 aprile, in sequenza: 1) ho finito l'aceto; 2) ho comprato il sale; 3) ho fatto una passeggiata; 4) ho fatto una passeggiata nuova.",
+    "Il 17 maggio, in sequenza: 1) ho cucito un bottone; 2) ho chiamato mia zia; 3) ho innaffiato il basilico; 4) ho ascoltato un disco jazz.",
+    "Il 2 giugno, in sequenza: 1) ho chiamato mia zia; 2) ho portato fuori la spazzatura; 3) ho cucinato una torta; 4) ho ascoltato un disco jazz.",
+    "Ricordo bene il 21 luglio: per prima cosa ho letto il giornale; subito dopo ho spolverato la libreria; poi ho riparato la bicicletta; per ultima cosa ho ascoltato un disco jazz."
+   ]
+  },
+  "riordino_orig": {
+   "esatti": 1,
+   "su": 30,
+   "tau": 0.06666666666666665,
+   "valide": 0.8333333333333334,
+   "esempio": "1. ho fatto una passeggiata  \n2. ho finito l'aceto  \n3. sono rientrato a casa  \n4. ho comprato il sale"
+  },
+  "riordino_para": {
+   "esatti": 1,
+   "su": 30,
+   "tau": 1.8503717077085942e-18,
+   "valide": 0.5,
+   "esempio": "1. ho preso un pacco di cloruro di sodio al negozio  \n2. sono tornato nel mio appartamento  \n3. sono uscito a cambinare un po' all'aperto  \n4. è rimasta vuota la bottiglia di condimento acido"
+  },
+  "ricorda_poi_ragiona_para": {
+   "esatti": 0,
+   "su": 30,
+   "tau": 0.0,
+   "valide": 0.06666666666666667,
+   "esempio": "1) ho finito l'aceto  \n2) ho comprato il sale  \n3) ho fatto una passeggiata  \n4) ho fatto una passeggiata nuova"
+  },
+  "coppie_para": {
+   "giuste": 20,
+   "su": 60
+  },
+  "orologio": {
+   "originali": {
+    "giorni_ordine_esatto": 0,
+    "tau_dentro_giorno": 0.06666666666666668,
+    "coppie_tra_giorni": 0.66875,
+    "corr": 0.44470101594924927
+   },
+   "riformulati": {
+    "giorni_ordine_esatto": 0,
+    "tau_dentro_giorno": -0.06666666666666667,
+    "coppie_tra_giorni": 0.58125,
+    "corr": 0.3067097067832947
+   }
+  },
+  "lettore_lodo": {
+   "originali": 0.26666666666666666,
+   "riformulati": 0.13333333333333333
+  },
+  "ppl": 60.119184699432225
+ },
+ {
+  "cond": "A",
+  "seed": 1,
+  "ricordo": {
+   "perfetti": 5,
+   "su": 5,
+   "testi": [
+    "Il 3 marzo, in sequenza: 1) ho finito l'aceto; 2) ho comprato il sale; 3) ho fatto una passeggiata; 4) sono rientrato a casa.",
+    "Ricordo bene il 9 aprile: 1) sono rientrato a casa; 2) ho finito l'aceto; 3) ho fatto una passeggiata; 4) ho comprato il sale.",
+    "Ricordo bene il 17 maggio: 1) ho cucito un bottone; 2) ho chiamato mia zia; 3) ho innaffiato il basilico; 4) ho ascoltato un disco jazz.",
+    "Il 2 giugno, in sequenza: 1) ho chiamato mia zia; 2) ho portato fuori la spazzatura; 3) ho cucinato una torta; 4) ho ascoltato un disco jazz.",
+    "Ricordo bene il 21 luglio: 1) ho letto il giornale; 2) ho spolverato la libreria; 3) ho riparato la bicicletta; 4) ho ascoltato un disco jazz."
+   ]
+  },
+  "riordino_orig": {
+   "esatti": 1,
+   "su": 30,
+   "tau": -0.1,
+   "valide": 1.0,
+   "esempio": "1. ho fatto una passeggiata  \n2. sono rientrato a casa  \n3. ho comprato il sale  \n4. ho finito l'aceto"
+  },
+  "riordino_para": {
+   "esatti": 1,
+   "su": 30,
+   "tau": -0.03333333333333334,
+   "valide": 0.4666666666666667,
+   "esempio": "1. sono tornato nel mio appartamento  \n2. ho preso un pacco di cloruro di sodio al negozio  \n3. sono uscito a cambinare un po' all'aperto  \n4. sono rientrato nel mio appartamento"
+  },
+  "ricorda_poi_ragiona_para": {
+   "esatti": 0,
+   "su": 30,
+   "tau": 0.04444444444444444,
+   "valide": 0.2,
+   "esempio": "Riga 1: sono tornato nel mio appartamento; 2: ho finito l'aceto; 3: ho comprato il sale; 4: ho fatto una passeggiata."
+  },
+  "coppie_para": {
+   "giuste": 18,
+   "su": 60
+  },
+  "orologio": {
+   "originali": {
+    "giorni_ordine_esatto": 0,
+    "tau_dentro_giorno": -0.2,
+    "coppie_tra_giorni": 0.5625,
+    "corr": 0.15350499749183655
+   },
+   "riformulati": {
+    "giorni_ordine_esatto": 0,
+    "tau_dentro_giorno": -0.06666666666666667,
+    "coppie_tra_giorni": 0.5,
+    "corr": 0.16092240810394287
+   }
+  },
+  "lettore_lodo": {
+   "originali": 0.2,
+   "riformulati": 0.06666666666666667
+  },
+  "ppl": 60.10084237065105
+ },
+ {
+  "cond": "B",
+  "seed": 0,
+  "ricordo": {
+   "perfetti": 1,
+   "su": 5,
+   "testi": [
+    "A ritroso:  \n\n1. **3 marzo**: Ho comprato il primo bottone.  \n2. **3 marzo**: Ho finito l'aceto.  \n3. **3 marzo**: Ho fatto una passeggiata.  \n4. **3 marzo**: Ho comprato il primo bottone.",
+    "Il 9 aprile, in ordine cronologico, ho fatto le seguenti cose:\n\n1. **Ho finito l'aceto.**  \n2. **Ho comprato il sale.**  \n3. **Ho fatto una passeggiata.**  \n4. **Ho cucinato una torta.**  \n5. **Ho riparato la bicicletta.**",
+    "Il 17 maggio, in ordine cronologico, ho fatto le seguenti cose:\n\n1. **Ho chiamato mia zia.**  \n2. **Ho portato fuori la spazzatura.**  \n3. **Ho cucinato una torta.**  \n4. **Ho ascoltato un disco jazz.**  \n5. **Ho letto un libro.**",
+    "Il 2 giugno, in ordine cronologico, ho fatto le seguenti cose:\n\n1. **Ho chiamato mia zia.**  \n2. **Ho portato fuori la spazzatura.**  \n3. **Ho cucinato una torta.**  \n4. **Ho ascoltato un disco jazz.**  \n5. **Ho riparato la bicicletta.",
+    "Il 21 luglio, in ordine cronologico, ho fatto le seguenti cose:\n\n1. **Ho chiamato mia zia.**  \n2. **Ho portato fuori la spazzatura.**  \n3. **Ho cucinato una torta.**  \n4. **Ho letto un giornale.**  \n5. **Ho spolverato la libreria.**"
+   ]
+  },
+  "riordino_orig": {
+   "esatti": 2,
+   "su": 30,
+   "tau": 0.3333333333333333,
+   "valide": 1.0,
+   "esempio": "1. ho finito l'aceto  \n2. sono rientrato a casa  \n3. ho fatto una passeggiata  \n4. ho comprato il sale"
+  },
+  "riordino_para": {
+   "esatti": 3,
+   "su": 30,
+   "tau": 0.022222222222222223,
+   "valide": 0.5333333333333333,
+   "esempio": "1. sono uscito a cambinare un po'  \n2. ho preso un pacco di cloruro di sodio  \n3. sono tornato nel mio appartamento  \n4. è rimasta vuota la bottiglia"
+  },
+  "ricorda_poi_ragiona_para": {
+   "esatti": 0,
+   "su": 30,
+   "tau": 0.03333333333333333,
+   "valide": 0.13333333333333333,
+   "esempio": "1. Sono tornato nel mio appartamento.  \n2. È rimasta vuota la bottiglia di condimento acido.  \n3. Sono uscito a cambindo un po' all'aperto.  \n4. Ho preso un pacco di cloruro di sodio."
+  },
+  "coppie_para": {
+   "giuste": 27,
+   "su": 60
+  },
+  "orologio": {
+   "originali": {
+    "giorni_ordine_esatto": 0,
+    "tau_dentro_giorno": 0.06666666666666668,
+    "coppie_tra_giorni": 0.68125,
+    "corr": 0.3558831512928009
+   },
+   "riformulati": {
+    "giorni_ordine_esatto": 0,
+    "tau_dentro_giorno": -0.06666666666666667,
+    "coppie_tra_giorni": 0.6,
+    "corr": 0.2865495979785919
+   }
+  },
+  "lettore_lodo": {
+   "originali": 0.2666666666666667,
+   "riformulati": 0.2
+  },
+  "ppl": 55.34703659859419
+ },
+ {
+  "cond": "B",
+  "seed": 1,
+  "ricordo": {
+   "perfetti": 2,
+   "su": 5,
+   "testi": [
+    "Ricordo bene il 3 marzo:  \n1. **Ho finito l'aceto**.  \n2. **Ho comprato il sale**.  \n3. **Ho fatto una passeggiata**.  \n4. **Ho insegnato mia zia la scuola**.",
+    "Ricordo bene il 9 aprile:  \n1. **Ho finito l'aceto**.  \n2. **Ho comprato il sale**.  \n3. **Ho fatto una passeggiata**.  \n4. **Ho riparato il motorino**.",
+    "Ricordo bene il 17 maggio:  \n1. Ho cucito un bottone.  \n2. Ho chiamato mia zia.  \n3. Ho innaffiato il basilico.  \n4. Ho ascoltato un disco jazz.",
+    "Ricordo bene il 2 giugno:  \n1. Ho chiamato mia zia.  \n2. Ho portato fuori la spazzatura.  \n3. Ho cucinato una torta.  \n4. Ho ascoltato un disco jazz.",
+    "Ricordo bene il 21 luglio:  \n\n1. **Riscaldato il camino**.  \n2. **Fotografo la spazzatura**.  \n3. **Preparato la spazzatura**.  \n4. **Riscaldato il camino**.  \n5. **Fotografo la spazzatura**."
+   ]
+  },
+  "riordino_orig": {
+   "esatti": 3,
+   "su": 30,
+   "tau": 0.4000000000000001,
+   "valide": 0.9666666666666667,
+   "esempio": "1. ho finito l'aceto  \n2. sono rientrato a casa  \n3. ho comprato il sale  \n4. ho fatto una passeggiata"
+  },
+  "riordino_para": {
+   "esatti": 1,
+   "su": 30,
+   "tau": -0.02222222222222223,
+   "valide": 0.5333333333333333,
+   "esempio": "1. sono uscito a cambinare un po'  \n2. ho preso un pacco di cloruro di sodio al negozio  \n3. sono tornato nel mio appartamento  \n4. è rimasta vuota la bottiglia di condimento"
+  },
+  "ricorda_poi_ragiona_para": {
+   "esatti": 0,
+   "su": 30,
+   "tau": -0.03333333333333333,
+   "valide": 0.2,
+   "esempio": "1. sono tornato nel mio appartamento  \n2. sono uscito a cambinare  \n3. ho preso un pacco di cloruro di sodio  \n4- ho insegnato mia zia la scuola"
+  },
+  "coppie_para": {
+   "giuste": 27,
+   "su": 60
+  },
+  "orologio": {
+   "originali": {
+    "giorni_ordine_esatto": 0,
+    "tau_dentro_giorno": 0.0,
+    "coppie_tra_giorni": 0.6875,
+    "corr": 0.34437862038612366
+   },
+   "riformulati": {
+    "giorni_ordine_esatto": 0,
+    "tau_dentro_giorno": 0.0,
+    "coppie_tra_giorni": 0.55,
+    "corr": 0.23794414103031158
+   }
+  },
+  "lettore_lodo": {
+   "originali": 0.26666666666666666,
+   "riformulati": 0.13333333333333333
+  },
+  "ppl": 53.73306662322983
+ },
+ {
+  "cond": "B_CLOCK",
+  "seed": 0,
+  "ricordo": {
+   "perfetti": 4,
+   "su": 5,
+   "testi": [
+    "Ricordo bene il 3 marzo: per prima cosa ho finito l'aceto; subito dopo ho comprato il sale; poi ho fatto una passeggiata; per ultima cosa sono rientrato a casa.",
+    "Ricordo bene il 9 aprile: per prima cosa ho finito l'aceto; subito dopo ho comprato il sale; poi ho fatto una passeggiata; per ultima cosa sono rientrato a casa.",
+    "Ricordo bene il 17 maggio: per prima cosa ho cucito un bottone; subito dopo ho chiamato mia zia; poi ho innaffiato il basilico; per ultima cosa ho ascoltato un disco jazz.",
+    "Ricordo bene il 2 giugno: per prima cosa ho chiamato mia zia; subito dopo ho portato fuori la spazzatura; poi ho cucinato una torta; per ultima cosa ho ascoltato un disco jazz.",
+    "Ricordo bene il 21 luglio: per prima cosa ho letto il giornale; subito dopo ho spolverato la libreria; poi ho riparato la bicicletta; per ultima cosa ho ascoltato un disco jazz."
+   ]
+  },
+  "riordino_orig": {
+   "esatti": 2,
+   "su": 30,
+   "tau": 0.32222222222222213,
+   "valide": 1.0,
+   "esempio": "1. ho finito l'aceto  \n2. sono rientrato a casa  \n3. ho fatto una passeggiata  \n4. ho comprato il sale"
+  },
+  "riordino_para": {
+   "esatti": 1,
+   "su": 30,
+   "tau": 0.06666666666666665,
+   "valide": 0.5,
+   "esempio": "1. sono uscito a cambinare un po'  \n2. ho preso un pacco di cloruro di sodio al negozio  \n3. sono tornato nel mio appartamento  \n4. è rimasta vuota la bottiglia di condimento"
+  },
+  "ricorda_poi_ragiona_para": {
+   "esatti": 1,
+   "su": 30,
+   "tau": 0.02222222222222222,
+   "valide": 0.3,
+   "esempio": "1. sono uscito a cambinare  \n2. sono tornato nel mio appartamento  \n3. ho preso un pacco di cloruro di sodio  \n4. è rimasta vuota la bottiglia"
+  },
+  "coppie_para": {
+   "giuste": 30,
+   "su": 60
+  },
+  "orologio": {
+   "originali": {
+    "giorni_ordine_esatto": 5,
+    "tau_dentro_giorno": 1.0,
+    "coppie_tra_giorni": 1.0,
+    "corr": 0.9998615980148315
+   },
+   "riformulati": {
+    "giorni_ordine_esatto": 1,
+    "tau_dentro_giorno": 0.0,
+    "coppie_tra_giorni": 0.9625,
+    "corr": 0.9479625225067139
+   }
+  },
+  "lettore_lodo": {
+   "originali": 0.2666666666666667,
+   "riformulati": -0.2
+  },
+  "ppl": 64.37199785407972
+ },
+ {
+  "cond": "B_CLOCK",
+  "seed": 1,
+  "ricordo": {
+   "perfetti": 2,
+   "su": 5,
+   "testi": [
+    "1. **3 marzo**: Ho finito l'aceto.  \n2. **3 marzo**: Ho comprato il sale.  \n3. **3 marzo**: Ho fatto una passeggiata.  \n4. **3 marzo**: Ho fatto una passeggiata.",
+    "Risultato:  \n\n1. **Riscrivo il documento**: Il 9 aprile prima riscrivo il documento.  \n2. **Fotografio la scuola**: Subito dopo, ho fotografio la scuola.  \n3. **Ricordo il primo corso di liceo**: Poi, ho ricordo il primo corso di liceo.  \n4. **R",
+    "1. Ho finito l'aceto.  \n2. Ho comprato il sale.  \n3. Ho fatto una passeggiata.  \n4. Ho fatto una passeggiata.  \n5. Ho fatto una passeggiata.",
+    "Ricordo bene il 2 giugno:  \n1. Ho chiamato mia zia.  \n2. Ho portato fuori la spazzatura.  \n3. Ho cucinato una torta.  \n4. Ho ascoltato un disco jazz.",
+    "Ricordo bene il 21 luglio:  \n1. Ho letto il giornale.  \n2. Ho spolverato la libreria.  \n3. Ho riparato la bicicletta.  \n4. Ho ascoltato un disco jazz.  \n5. Ho assegnato la tasse."
+   ]
+  },
+  "riordino_orig": {
+   "esatti": 1,
+   "su": 30,
+   "tau": 0.23333333333333336,
+   "valide": 1.0,
+   "esempio": "1. ho finito l'aceto  \n2. ho fatto una passeggiata  \n3. ho comprato il sale  \n4. sono rientrato a casa"
+  },
+  "riordino_para": {
+   "esatti": 0,
+   "su": 30,
+   "tau": -0.01111111111111112,
+   "valide": 0.5,
+   "esempio": "1. sono uscito a cambinare un po' all'aperto  \n2. sono tornato nel mio appartamento  \n3. ho preso un pacco di cloruro di sodio al negozio  \n4. è rimasta vuota la bottiglia di condimento"
+  },
+  "ricorda_poi_ragiona_para": {
+   "esatti": 1,
+   "su": 30,
+   "tau": 0.05555555555555555,
+   "valide": 0.1,
+   "esempio": "1. sono tornato nel mio appartamento  \n2. ho preso un pacco di cloruro di sodio al negozio  \n3. sono uscito a cambinare un po' all'aperto  \n4- è rimasta vuota la bottiglia"
+  },
+  "coppie_para": {
+   "giuste": 25,
+   "su": 60
+  },
+  "orologio": {
+   "originali": {
+    "giorni_ordine_esatto": 5,
+    "tau_dentro_giorno": 1.0,
+    "coppie_tra_giorni": 1.0,
+    "corr": 0.9999228715896606
+   },
+   "riformulati": {
+    "giorni_ordine_esatto": 0,
+    "tau_dentro_giorno": -0.06666666666666667,
+    "coppie_tra_giorni": 0.9375,
+    "corr": 0.8829843401908875
+   }
+  },
+  "lettore_lodo": {
+   "originali": 0.06666666666666667,
+   "riformulati": 0.13333333333333336
+  },
+  "ppl": 95.76776026701529
+ }
+]

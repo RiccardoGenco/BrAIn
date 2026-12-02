@@ -1,0 +1,1704 @@
+{
+ "n": {
+  "oracolo": 54,
+  "mai": 20,
+  "sbagliato": 27
+ },
+ "A_min": {
+  "auc_mai": 0.4152777777777778,
+  "auc_sbagliato": 0.46330589849108367,
+  "soglia": 0.7325916290283203,
+  "test_oracolo_accettate": "14/27",
+  "test_mai_accettate": "5/11",
+  "test_sbagliato_accettate": "7/12"
+ },
+ "A_media": {
+  "auc_mai": 0.31666666666666665,
+  "auc_sbagliato": 0.46467764060356653,
+  "soglia": 0.7226424217224121,
+  "test_oracolo_accettate": "27/27",
+  "test_mai_accettate": "11/11",
+  "test_sbagliato_accettate": "10/12"
+ },
+ "B_min": {
+  "auc_mai": 0.4675925925925926,
+  "auc_sbagliato": 0.6508916323731139,
+  "soglia": 0.6799530982971191,
+  "test_oracolo_accettate": "25/27",
+  "test_mai_accettate": "10/11",
+  "test_sbagliato_accettate": "7/12"
+ },
+ "B_media": {
+  "auc_mai": 0.2916666666666667,
+  "auc_sbagliato": 0.8765432098765432,
+  "soglia": 0.7661177941731044,
+  "test_oracolo_accettate": "23/27",
+  "test_mai_accettate": "9/11",
+  "test_sbagliato_accettate": "4/12"
+ },
+ "voci": [
+  {
+   "serie": "g9s1",
+   "tipo": "oracolo",
+   "q": "Dove tengo adesso il materiale per misurare lo zucchero nel sangue?",
+   "cassetto": "G09-C-269",
+   "termini": [
+    "adesso",
+    "materiale",
+    "misurare",
+    "sangue",
+    "tengo",
+    "zucchero"
+   ],
+   "A_min": 0.6936251521110535,
+   "A_media": 0.7226424217224121,
+   "B_min": 0.6936251521110535,
+   "B_media": 0.7226424217224121
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "oracolo",
+   "q": "Cos'era cambiato per preparare il controllo delle glicemie?",
+   "cassetto": "G09-C-269",
+   "termini": [
+    "cambiato",
+    "controllo",
+    "glicemie",
+    "preparare"
+   ],
+   "A_min": 0.6908326148986816,
+   "A_media": 0.7525222152471542,
+   "B_min": 0.6827791929244995,
+   "B_media": 0.7505088597536087
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "sbagliato",
+   "q": "Quando si fa l'incontro del reparto che hanno rimandato?",
+   "cassetto": "G09-C-269",
+   "termini": [
+    "incontro",
+    "reparto",
+    "rimandato"
+   ],
+   "A_min": 1.0,
+   "A_media": 1.0,
+   "B_min": 0.7098893523216248,
+   "B_media": 0.7215534647305807
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "sbagliato",
+   "q": "Cosa diceva la convocazione per l'operazione all'occhio di mio padre?",
+   "cassetto": "G09-C-269",
+   "termini": [
+    "convocazione",
+    "diceva",
+    "occhio",
+    "operazione",
+    "padre"
+   ],
+   "A_min": 0.7081165313720703,
+   "A_media": 0.9150809526443482,
+   "B_min": 0.6746678948402405,
+   "B_media": 0.7223189115524292
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "oracolo",
+   "q": "Ti ricordi l'infiltrazione che bagnava un paziente in reparto?",
+   "cassetto": "G09-A-493",
+   "termini": [
+    "bagnava",
+    "infiltrazione",
+    "paziente",
+    "reparto",
+    "ricordi"
+   ],
+   "A_min": 1.0,
+   "A_media": 1.0,
+   "B_min": 0.7331887483596802,
+   "B_media": 0.8499955892562866
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "oracolo",
+   "q": "Come avevo risolto il trasloco d'urgenza di due ricoverati per il guasto idraulico?",
+   "cassetto": "G09-A-493",
+   "termini": [
+    "avevo",
+    "guasto",
+    "idraulico",
+    "ricoverati",
+    "risolto",
+    "trasloco",
+    "urgenza"
+   ],
+   "A_min": 0.736365795135498,
+   "A_media": 0.8177940504891532,
+   "B_min": 0.736365795135498,
+   "B_media": 0.8177940504891532
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "sbagliato",
+   "q": "Ti ricordi l'infiltrazione che bagnava un paziente in reparto?",
+   "cassetto": "G09-E-595",
+   "termini": [
+    "bagnava",
+    "infiltrazione",
+    "paziente",
+    "reparto",
+    "ricordi"
+   ],
+   "A_min": 0.7035587430000305,
+   "A_media": 0.8020227074623107,
+   "B_min": 0.6819713115692139,
+   "B_media": 0.7086427092552186
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "oracolo",
+   "q": "Cosa ho trovato sul pavimento sistemando un posto appena liberato?",
+   "cassetto": "G09-E-595",
+   "termini": [
+    "appena",
+    "liberato",
+    "pavimento",
+    "posto",
+    "sistemando",
+    "trovato"
+   ],
+   "A_min": 1.0,
+   "A_media": 1.0,
+   "B_min": 0.6981403827667236,
+   "B_media": 0.800441175699234
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "oracolo",
+   "q": "Dove ho messo il gioiello smarrito da un paziente dimesso?",
+   "cassetto": "G09-E-595",
+   "termini": [
+    "dimesso",
+    "gioiello",
+    "messo",
+    "paziente",
+    "smarrito"
+   ],
+   "A_min": 0.760945737361908,
+   "A_media": 0.9521891474723816,
+   "B_min": 0.6819713115692139,
+   "B_media": 0.7943309545516968
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "mai",
+   "q": "Dove ho trovato il portafoglio del paziente del letto 12?",
+   "cassetto": "G09-E-595",
+   "termini": [
+    "letto",
+    "paziente",
+    "portafoglio",
+    "trovato"
+   ],
+   "A_min": 0.8603836297988892,
+   "A_media": 0.9650959074497223,
+   "B_min": 0.6819713115692139,
+   "B_media": 0.8213520646095276
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "sbagliato",
+   "q": "Dove tengo adesso il materiale per misurare lo zucchero nel sangue?",
+   "cassetto": "G09-B-199",
+   "termini": [
+    "adesso",
+    "materiale",
+    "misurare",
+    "sangue",
+    "tengo",
+    "zucchero"
+   ],
+   "A_min": 0.7310184240341187,
+   "A_media": 0.9111485381921133,
+   "B_min": 0.6944667100906372,
+   "B_media": 0.7915072441101074
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "oracolo",
+   "q": "Chi era venuta a ringraziarmi portandomi qualcosa di dolce?",
+   "cassetto": "G09-B-199",
+   "termini": [
+    "dolce",
+    "portandomi",
+    "qualcosa",
+    "ringraziarmi",
+    "venuta"
+   ],
+   "A_min": 0.6941546201705933,
+   "A_media": 0.8160570979118347,
+   "B_min": 0.6941546201705933,
+   "B_media": 0.8160570979118347
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "oracolo",
+   "q": "Come ho gestito il dono della familiare di un ex ricoverato?",
+   "cassetto": "G09-B-199",
+   "termini": [
+    "familiare",
+    "gestito",
+    "ricoverato"
+   ],
+   "A_min": 0.7325916290283203,
+   "A_media": 0.8366257945696512,
+   "B_min": 0.7669979929924011,
+   "B_media": 0.7962028384208679
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "mai",
+   "q": "Chi mi ha regalato un mazzo di fiori al bancone?",
+   "cassetto": "G09-B-199",
+   "termini": [
+    "bancone",
+    "fiori",
+    "mazzo",
+    "regalato"
+   ],
+   "A_min": 0.69736647605896,
+   "A_media": 0.7764412015676498,
+   "B_min": 0.7608904838562012,
+   "B_media": 0.8846163302659988
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "sbagliato",
+   "q": "Cosa ho trovato sul pavimento sistemando un posto appena liberato?",
+   "cassetto": "G09-C-733",
+   "termini": [
+    "appena",
+    "liberato",
+    "pavimento",
+    "posto",
+    "sistemando",
+    "trovato"
+   ],
+   "A_min": 0.7223156690597534,
+   "A_media": 0.9304498831431071,
+   "B_min": 0.6736924052238464,
+   "B_media": 0.7231275836626688
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "oracolo",
+   "q": "Quando si fa l'incontro del reparto che hanno rimandato?",
+   "cassetto": "G09-C-733",
+   "termini": [
+    "incontro",
+    "reparto",
+    "rimandato"
+   ],
+   "A_min": 0.7566552758216858,
+   "A_media": 0.8381009300549825,
+   "B_min": 0.7161884307861328,
+   "B_media": 0.8463044961293539
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "oracolo",
+   "q": "Cosa mi ha comunicato la collega sull'appuntamento con tutto il turno?",
+   "cassetto": "G09-C-733",
+   "termini": [
+    "appuntamento",
+    "collega",
+    "comunicato",
+    "turno"
+   ],
+   "A_min": 0.6503071188926697,
+   "A_media": 0.7761063873767853,
+   "B_min": 0.6503071188926697,
+   "B_media": 0.7761063873767853
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "sbagliato",
+   "q": "Com'era il rompicapo con i numeri proposto dal mio coinquilino?",
+   "cassetto": "G09-C-733",
+   "termini": [
+    "coinquilino",
+    "numeri",
+    "proposto",
+    "rompicapo"
+   ],
+   "A_min": 1.0,
+   "A_media": 1.0,
+   "B_min": 0.7039896249771118,
+   "B_media": 0.7213674187660217
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "mai",
+   "q": "Cosa è successo quando è scattato l'allarme antincendio in reparto?",
+   "cassetto": "G09-C-733",
+   "termini": [
+    "allarme",
+    "antincendio",
+    "reparto",
+    "scattato",
+    "successo"
+   ],
+   "A_min": 0.6373400092124939,
+   "A_media": 0.7546364426612854,
+   "B_min": 0.6323736310005188,
+   "B_media": 0.7536431670188903
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "oracolo",
+   "q": "Cosa diceva la convocazione per l'operazione all'occhio di mio padre?",
+   "cassetto": "G09-A-661",
+   "termini": [
+    "convocazione",
+    "diceva",
+    "occhio",
+    "operazione",
+    "padre"
+   ],
+   "A_min": 0.7081165313720703,
+   "A_media": 0.941623306274414,
+   "B_min": 0.7230610847473145,
+   "B_media": 0.7696780920028686
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "oracolo",
+   "q": "Chi accompagna papà alla visita prima dell'intervento, visto che non potrà mettersi al volante?",
+   "cassetto": "G09-A-661",
+   "termini": [
+    "accompagna",
+    "intervento",
+    "mettersi",
+    "potrà",
+    "visita",
+    "visto",
+    "volante"
+   ],
+   "A_min": 0.7493210434913635,
+   "A_media": 0.8520324570792062,
+   "B_min": 0.7493210434913635,
+   "B_media": 0.8520324570792062
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "mai",
+   "q": "Cosa ha detto mamma sull'intervento al ginocchio di papà?",
+   "cassetto": "G09-A-661",
+   "termini": [
+    "ginocchio",
+    "intervento",
+    "mamma"
+   ],
+   "A_min": 0.7764413952827454,
+   "A_media": 0.8532241980234782,
+   "B_min": 0.7764413952827454,
+   "B_media": 0.8532241980234782
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "sbagliato",
+   "q": "Chi era venuta a ringraziarmi portandomi qualcosa di dolce?",
+   "cassetto": "G09-B-768",
+   "termini": [
+    "dolce",
+    "portandomi",
+    "qualcosa",
+    "ringraziarmi",
+    "venuta"
+   ],
+   "A_min": 0.7270053029060364,
+   "A_media": 0.7560882449150086,
+   "B_min": 0.7270053029060364,
+   "B_media": 0.7560882449150086
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "oracolo",
+   "q": "Com'era il rompicapo con i numeri proposto dal mio coinquilino?",
+   "cassetto": "G09-B-768",
+   "termini": [
+    "coinquilino",
+    "numeri",
+    "proposto",
+    "rompicapo"
+   ],
+   "A_min": 0.7363114953041077,
+   "A_media": 0.8116620182991028,
+   "B_min": 0.7342682480812073,
+   "B_media": 0.8111512064933777
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "oracolo",
+   "q": "Qual era la sequenza giusta nel gioco di logica di quella sera?",
+   "cassetto": "G09-B-768",
+   "termini": [
+    "gioco",
+    "giusta",
+    "logica",
+    "sequenza"
+   ],
+   "A_min": 1.0,
+   "A_media": 1.0,
+   "B_min": 0.7284647226333618,
+   "B_media": 0.8170812129974365
+  },
+  {
+   "serie": "g9s1",
+   "tipo": "mai",
+   "q": "Chi ha vinto a scacchi tra Tommaso e Nicola?",
+   "cassetto": "G09-B-768",
+   "termini": [
+    "nicola",
+    "scacchi",
+    "tommaso",
+    "vinto"
+   ],
+   "A_min": 0.7689831256866455,
+   "A_media": 0.890043780207634,
+   "B_min": 0.7689831256866455,
+   "B_media": 0.890043780207634
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "oracolo",
+   "q": "Dove tengo adesso il materiale per misurare lo zucchero nel sangue?",
+   "cassetto": "G09-C-269",
+   "termini": [
+    "adesso",
+    "materiale",
+    "misurare",
+    "sangue",
+    "tengo",
+    "zucchero"
+   ],
+   "A_min": 0.6936251521110535,
+   "A_media": 0.7226424217224121,
+   "B_min": 0.6936251521110535,
+   "B_media": 0.7226424217224121
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "oracolo",
+   "q": "Cos'era cambiato per preparare il controllo delle glicemie?",
+   "cassetto": "G09-C-269",
+   "termini": [
+    "cambiato",
+    "controllo",
+    "glicemie",
+    "preparare"
+   ],
+   "A_min": 0.6908326148986816,
+   "A_media": 0.7525222152471542,
+   "B_min": 0.6827791929244995,
+   "B_media": 0.7505088597536087
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "sbagliato",
+   "q": "Quando si fa l'incontro del reparto che hanno rimandato?",
+   "cassetto": "G09-C-269",
+   "termini": [
+    "incontro",
+    "reparto",
+    "rimandato"
+   ],
+   "A_min": 1.0,
+   "A_media": 1.0,
+   "B_min": 0.7098893523216248,
+   "B_media": 0.7215534647305807
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "sbagliato",
+   "q": "Cosa diceva la convocazione per l'operazione all'occhio di mio padre?",
+   "cassetto": "G09-C-269",
+   "termini": [
+    "convocazione",
+    "diceva",
+    "occhio",
+    "operazione",
+    "padre"
+   ],
+   "A_min": 0.6746678948402405,
+   "A_media": 0.7223189115524292,
+   "B_min": 0.6746678948402405,
+   "B_media": 0.7223189115524292
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "oracolo",
+   "q": "Ti ricordi l'infiltrazione che bagnava un paziente in reparto?",
+   "cassetto": "G09-A-493",
+   "termini": [
+    "bagnava",
+    "infiltrazione",
+    "paziente",
+    "reparto",
+    "ricordi"
+   ],
+   "A_min": 0.5716642141342163,
+   "A_media": 0.6008763551712036,
+   "B_min": 0.7331887483596802,
+   "B_media": 0.8499955892562866
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "oracolo",
+   "q": "Come avevo risolto il trasloco d'urgenza di due ricoverati per il guasto idraulico?",
+   "cassetto": "G09-A-493",
+   "termini": [
+    "avevo",
+    "guasto",
+    "idraulico",
+    "ricoverati",
+    "risolto",
+    "trasloco",
+    "urgenza"
+   ],
+   "A_min": 0.7562710046768188,
+   "A_media": 0.9651815720966884,
+   "B_min": 0.736365795135498,
+   "B_media": 0.8177940504891532
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "sbagliato",
+   "q": "Ti ricordi l'infiltrazione che bagnava un paziente in reparto?",
+   "cassetto": "G09-E-595",
+   "termini": [
+    "bagnava",
+    "infiltrazione",
+    "paziente",
+    "reparto",
+    "ricordi"
+   ],
+   "A_min": 0.6819713115692139,
+   "A_media": 0.7086427092552186,
+   "B_min": 0.6819713115692139,
+   "B_media": 0.7086427092552186
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "oracolo",
+   "q": "Cosa ho trovato sul pavimento sistemando un posto appena liberato?",
+   "cassetto": "G09-E-595",
+   "termini": [
+    "appena",
+    "liberato",
+    "pavimento",
+    "posto",
+    "sistemando",
+    "trovato"
+   ],
+   "A_min": 0.6981403827667236,
+   "A_media": 0.800441175699234,
+   "B_min": 0.6981403827667236,
+   "B_media": 0.800441175699234
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "oracolo",
+   "q": "Dove ho messo il gioiello smarrito da un paziente dimesso?",
+   "cassetto": "G09-E-595",
+   "termini": [
+    "dimesso",
+    "gioiello",
+    "messo",
+    "paziente",
+    "smarrito"
+   ],
+   "A_min": 0.6819713115692139,
+   "A_media": 0.7943309545516968,
+   "B_min": 0.6819713115692139,
+   "B_media": 0.7943309545516968
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "sbagliato",
+   "q": "Dove tengo adesso il materiale per misurare lo zucchero nel sangue?",
+   "cassetto": "G09-B-199",
+   "termini": [
+    "adesso",
+    "materiale",
+    "misurare",
+    "sangue",
+    "tengo",
+    "zucchero"
+   ],
+   "A_min": 0.7310184240341187,
+   "A_media": 0.9119684596856436,
+   "B_min": 0.6944667100906372,
+   "B_media": 0.7915072441101074
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "oracolo",
+   "q": "Chi era venuta a ringraziarmi portandomi qualcosa di dolce?",
+   "cassetto": "G09-B-199",
+   "termini": [
+    "dolce",
+    "portandomi",
+    "qualcosa",
+    "ringraziarmi",
+    "venuta"
+   ],
+   "A_min": 0.6941546201705933,
+   "A_media": 0.8160570979118347,
+   "B_min": 0.6941546201705933,
+   "B_media": 0.8160570979118347
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "oracolo",
+   "q": "Come ho gestito il dono della familiare di un ex ricoverato?",
+   "cassetto": "G09-B-199",
+   "termini": [
+    "familiare",
+    "gestito",
+    "ricoverato"
+   ],
+   "A_min": 0.7669979929924011,
+   "A_media": 0.7962028384208679,
+   "B_min": 0.7669979929924011,
+   "B_media": 0.7962028384208679
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "sbagliato",
+   "q": "Cosa ho trovato sul pavimento sistemando un posto appena liberato?",
+   "cassetto": "G09-C-733",
+   "termini": [
+    "appena",
+    "liberato",
+    "pavimento",
+    "posto",
+    "sistemando",
+    "trovato"
+   ],
+   "A_min": 0.7176167368888855,
+   "A_media": 0.8530241052309672,
+   "B_min": 0.6736924052238464,
+   "B_media": 0.7231275836626688
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "oracolo",
+   "q": "Quando si fa l'incontro del reparto che hanno rimandato?",
+   "cassetto": "G09-C-733",
+   "termini": [
+    "incontro",
+    "reparto",
+    "rimandato"
+   ],
+   "A_min": 0.7222517728805542,
+   "A_media": 0.9074172576268514,
+   "B_min": 0.7161884307861328,
+   "B_media": 0.8463044961293539
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "oracolo",
+   "q": "Cosa mi ha comunicato la collega sull'appuntamento con tutto il turno?",
+   "cassetto": "G09-C-733",
+   "termini": [
+    "appuntamento",
+    "collega",
+    "comunicato",
+    "turno"
+   ],
+   "A_min": 0.6503071188926697,
+   "A_media": 0.7761063873767853,
+   "B_min": 0.6503071188926697,
+   "B_media": 0.7761063873767853
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "sbagliato",
+   "q": "Com'era il rompicapo con i numeri proposto dal mio coinquilino?",
+   "cassetto": "G09-C-733",
+   "termini": [
+    "coinquilino",
+    "numeri",
+    "proposto",
+    "rompicapo"
+   ],
+   "A_min": 1.0,
+   "A_media": 1.0,
+   "B_min": 0.7039896249771118,
+   "B_media": 0.7213674187660217
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "oracolo",
+   "q": "Cosa diceva la convocazione per l'operazione all'occhio di mio padre?",
+   "cassetto": "G09-A-661",
+   "termini": [
+    "convocazione",
+    "diceva",
+    "occhio",
+    "operazione",
+    "padre"
+   ],
+   "A_min": 1.0,
+   "A_media": 1.0,
+   "B_min": 0.7230610847473145,
+   "B_media": 0.7696780920028686
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "oracolo",
+   "q": "Chi accompagna papà alla visita prima dell'intervento, visto che non potrà mettersi al volante?",
+   "cassetto": "G09-A-661",
+   "termini": [
+    "accompagna",
+    "intervento",
+    "mettersi",
+    "potrà",
+    "visita",
+    "visto",
+    "volante"
+   ],
+   "A_min": 0.7643836736679077,
+   "A_media": 0.9198472159249442,
+   "B_min": 0.7493210434913635,
+   "B_media": 0.8520324570792062
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "sbagliato",
+   "q": "Chi era venuta a ringraziarmi portandomi qualcosa di dolce?",
+   "cassetto": "G09-B-768",
+   "termini": [
+    "dolce",
+    "portandomi",
+    "qualcosa",
+    "ringraziarmi",
+    "venuta"
+   ],
+   "A_min": 0.7270053029060364,
+   "A_media": 0.7560882449150086,
+   "B_min": 0.7270053029060364,
+   "B_media": 0.7560882449150086
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "oracolo",
+   "q": "Com'era il rompicapo con i numeri proposto dal mio coinquilino?",
+   "cassetto": "G09-B-768",
+   "termini": [
+    "coinquilino",
+    "numeri",
+    "proposto",
+    "rompicapo"
+   ],
+   "A_min": 0.7363114953041077,
+   "A_media": 0.8731506764888763,
+   "B_min": 0.7342682480812073,
+   "B_media": 0.8111512064933777
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "oracolo",
+   "q": "Qual era la sequenza giusta nel gioco di logica di quella sera?",
+   "cassetto": "G09-B-768",
+   "termini": [
+    "gioco",
+    "giusta",
+    "logica",
+    "sequenza"
+   ],
+   "A_min": 1.0,
+   "A_media": 1.0,
+   "B_min": 0.7284647226333618,
+   "B_media": 0.8170812129974365
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "mai",
+   "q": "Dove ho trovato il portafoglio del paziente del letto 12?",
+   "cassetto": "G09-E-595",
+   "termini": [
+    "letto",
+    "paziente",
+    "portafoglio",
+    "trovato"
+   ],
+   "A_min": 0.6819713115692139,
+   "A_media": 0.8213520646095276,
+   "B_min": 0.6819713115692139,
+   "B_media": 0.8213520646095276
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "mai",
+   "q": "Chi mi ha regalato un mazzo di fiori al bancone?",
+   "cassetto": "G09-B-199",
+   "termini": [
+    "bancone",
+    "fiori",
+    "mazzo",
+    "regalato"
+   ],
+   "A_min": 0.7775748372077942,
+   "A_media": 0.9443937093019485,
+   "B_min": 0.7608904838562012,
+   "B_media": 0.8846163302659988
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "mai",
+   "q": "Cosa è successo quando è scattato l'allarme antincendio in reparto?",
+   "cassetto": "G09-C-733",
+   "termini": [
+    "allarme",
+    "antincendio",
+    "reparto",
+    "scattato",
+    "successo"
+   ],
+   "A_min": 0.6373400092124939,
+   "A_media": 0.7546364426612854,
+   "B_min": 0.6323736310005188,
+   "B_media": 0.7536431670188903
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "mai",
+   "q": "Cosa ha detto mamma sull'intervento al ginocchio di papà?",
+   "cassetto": "G09-A-661",
+   "termini": [
+    "ginocchio",
+    "intervento",
+    "mamma"
+   ],
+   "A_min": 0.7764413952827454,
+   "A_media": 0.8532241980234782,
+   "B_min": 0.7764413952827454,
+   "B_media": 0.8532241980234782
+  },
+  {
+   "serie": "g9s2",
+   "tipo": "mai",
+   "q": "Chi ha vinto a scacchi tra Tommaso e Nicola?",
+   "cassetto": "G09-B-768",
+   "termini": [
+    "nicola",
+    "scacchi",
+    "tommaso",
+    "vinto"
+   ],
+   "A_min": 0.7689831256866455,
+   "A_media": 0.890043780207634,
+   "B_min": 0.7689831256866455,
+   "B_media": 0.890043780207634
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "oracolo",
+   "q": "Cosa è successo quando ho provato a scaldare casa per la prima volta quest'anno?",
+   "cassetto": "G08-A-788",
+   "termini": [
+    "provato",
+    "quest",
+    "scaldare",
+    "successo",
+    "volta"
+   ],
+   "A_min": 0.7173259854316711,
+   "A_media": 0.8068237781524659,
+   "B_min": 0.7173259854316711,
+   "B_media": 0.8068237781524659
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "oracolo",
+   "q": "Che errore mostrava l'apparecchio dell'acqua calda e chi ho chiamato?",
+   "cassetto": "G08-A-788",
+   "termini": [
+    "acqua",
+    "apparecchio",
+    "calda",
+    "chiamato",
+    "errore",
+    "mostrava"
+   ],
+   "A_min": 0.7377861738204956,
+   "A_media": 0.847891608874003,
+   "B_min": 0.7377861738204956,
+   "B_media": 0.847891608874003
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "sbagliato",
+   "q": "Che consegna devo ritirare io al posto del mio coinquilino?",
+   "cassetto": "G08-A-788",
+   "termini": [
+    "coinquilino",
+    "consegna",
+    "posto",
+    "ritirare"
+   ],
+   "A_min": 0.7667371034622192,
+   "A_media": 0.8282789289951324,
+   "B_min": 0.7627273797988892,
+   "B_media": 0.7670235931873322
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "sbagliato",
+   "q": "Come ci siamo divisi le faccende domestiche?",
+   "cassetto": "G08-A-788",
+   "termini": [
+    "divisi",
+    "domestiche",
+    "faccende",
+    "siamo"
+   ],
+   "A_min": 0.7811014652252197,
+   "A_media": 0.9452753663063049,
+   "B_min": 0.7320122122764587,
+   "B_media": 0.7735914140939713
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "oracolo",
+   "q": "Quale locale al piano interrato è il nostro dopo che hanno sostituito i lucchetti?",
+   "cassetto": "G08-C-167",
+   "termini": [
+    "interrato",
+    "locale",
+    "lucchetti",
+    "nostro",
+    "piano",
+    "quale",
+    "sostituito"
+   ],
+   "A_min": 0.7935202717781067,
+   "A_media": 0.9541606817926679,
+   "B_min": 0.6669179201126099,
+   "B_media": 0.7661177941731044
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "oracolo",
+   "q": "Come riconosco la chiave giusta del ripostiglio giù in basso?",
+   "cassetto": "G08-C-167",
+   "termini": [
+    "basso",
+    "chiave",
+    "giusta",
+    "riconosco",
+    "ripostiglio"
+   ],
+   "A_min": 0.725217878818512,
+   "A_media": 0.7953165650367737,
+   "B_min": 0.725217878818512,
+   "B_media": 0.7953165650367737
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "sbagliato",
+   "q": "Quale locale al piano interrato è il nostro dopo che hanno sostituito i lucchetti?",
+   "cassetto": "G08-B-325",
+   "termini": [
+    "interrato",
+    "locale",
+    "lucchetti",
+    "nostro",
+    "piano",
+    "quale",
+    "sostituito"
+   ],
+   "A_min": 0.7789810299873352,
+   "A_media": 0.9520836472511292,
+   "B_min": 0.673012912273407,
+   "B_media": 0.7822013412203107
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "oracolo",
+   "q": "Di cosa mi ha parlato la vicina anziana mentre l'aiutavo con la spesa?",
+   "cassetto": "G08-B-325",
+   "termini": [
+    "aiutavo",
+    "anziana",
+    "parlato",
+    "spesa",
+    "vicina"
+   ],
+   "A_min": 0.6662973165512085,
+   "A_media": 0.7925981879234314,
+   "B_min": 0.6662973165512085,
+   "B_media": 0.7925981879234314
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "oracolo",
+   "q": "Che consiglio voleva la signora rimasta vedova un anno fa?",
+   "cassetto": "G08-B-325",
+   "termini": [
+    "consiglio",
+    "rimasta",
+    "signora",
+    "vedova",
+    "voleva"
+   ],
+   "A_min": 0.744488000869751,
+   "A_media": 0.816125214099884,
+   "B_min": 0.744488000869751,
+   "B_media": 0.816125214099884
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "sbagliato",
+   "q": "Cosa è successo quando ho provato a scaldare casa per la prima volta quest'anno?",
+   "cassetto": "G08-C-561",
+   "termini": [
+    "provato",
+    "quest",
+    "scaldare",
+    "successo",
+    "volta"
+   ],
+   "A_min": 0.6778794527053833,
+   "A_media": 0.735296094417572,
+   "B_min": 0.6601847410202026,
+   "B_media": 0.7315141320228576
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "oracolo",
+   "q": "Che consegna devo ritirare io al posto del mio coinquilino?",
+   "cassetto": "G08-C-561",
+   "termini": [
+    "coinquilino",
+    "consegna",
+    "posto",
+    "ritirare"
+   ],
+   "A_min": 0.7548794746398926,
+   "A_media": 0.8868958353996277,
+   "B_min": 0.7083379626274109,
+   "B_media": 0.7406589537858963
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "oracolo",
+   "q": "Quando arriva il pacco con lo schermo per il computer?",
+   "cassetto": "G08-C-561",
+   "termini": [
+    "arriva",
+    "computer",
+    "pacco",
+    "schermo"
+   ],
+   "A_min": 1.0,
+   "A_media": 1.0,
+   "B_min": 0.677701473236084,
+   "B_media": 0.7385848313570023
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "sbagliato",
+   "q": "Di cosa mi ha parlato la vicina anziana mentre l'aiutavo con la spesa?",
+   "cassetto": "G08-A-857",
+   "termini": [
+    "aiutavo",
+    "anziana",
+    "parlato",
+    "spesa",
+    "vicina"
+   ],
+   "A_min": 0.6929152607917786,
+   "A_media": 0.7464501142501831,
+   "B_min": 0.6929152607917786,
+   "B_media": 0.7464501142501831
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "oracolo",
+   "q": "Come ci siamo divisi le faccende domestiche?",
+   "cassetto": "G08-A-857",
+   "termini": [
+    "divisi",
+    "domestiche",
+    "faccende",
+    "siamo"
+   ],
+   "A_min": 0.7991496920585632,
+   "A_media": 0.87479168176651,
+   "B_min": 0.7991496920585632,
+   "B_media": 0.87479168176651
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "oracolo",
+   "q": "Chi pulisce cosa in casa secondo il nuovo accordo?",
+   "cassetto": "G08-A-857",
+   "termini": [
+    "accordo",
+    "nuovo",
+    "pulisce",
+    "secondo"
+   ],
+   "A_min": 0.792838990688324,
+   "A_media": 0.8025037944316864,
+   "B_min": 0.792838990688324,
+   "B_media": 0.8025037944316864
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "sbagliato",
+   "q": "Chi era l'assassino del film poliziesco secondo il mio ragionamento?",
+   "cassetto": "G08-A-857",
+   "termini": [
+    "assassino",
+    "poliziesco",
+    "ragionamento",
+    "secondo"
+   ],
+   "A_min": 0.7717779874801636,
+   "A_media": 0.8357410281896591,
+   "B_min": 0.7717779874801636,
+   "B_media": 0.8357410281896591
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "oracolo",
+   "q": "Chi era l'assassino del film poliziesco secondo il mio ragionamento?",
+   "cassetto": "G08-B-644",
+   "termini": [
+    "assassino",
+    "poliziesco",
+    "ragionamento",
+    "secondo"
+   ],
+   "A_min": 0.7661576271057129,
+   "A_media": 0.9100522845983505,
+   "B_min": 0.7226552963256836,
+   "B_media": 0.7696575820446014
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "oracolo",
+   "q": "Su cosa discutevo con la mia amica a proposito del film visto?",
+   "cassetto": "G08-B-644",
+   "termini": [
+    "amica",
+    "discutevo",
+    "proposito",
+    "visto"
+   ],
+   "A_min": 0.7445784211158752,
+   "A_media": 0.7565469890832901,
+   "B_min": 0.6832834482192993,
+   "B_media": 0.8051495552062988
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "mai",
+   "q": "Cosa ha detto l'idraulico sulla lavatrice rotta?",
+   "cassetto": "G08-A-788",
+   "termini": [
+    "idraulico",
+    "lavatrice",
+    "rotta"
+   ],
+   "A_min": 0.7262309789657593,
+   "A_media": 0.908743659655253,
+   "B_min": 0.6742836236953735,
+   "B_media": 0.8344823718070984
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "mai",
+   "q": "Cosa abbiamo cucinato insieme alla signora Ines?",
+   "cassetto": "G08-B-325",
+   "termini": [
+    "abbiamo",
+    "cucinato",
+    "insieme",
+    "signora"
+   ],
+   "A_min": 0.6929198503494263,
+   "A_media": 0.9232299625873566,
+   "B_min": 0.7663841247558594,
+   "B_media": 0.893702894449234
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "mai",
+   "q": "Chi ha suonato al citofono in piena notte?",
+   "cassetto": "G08-C-561",
+   "termini": [
+    "citofono",
+    "notte",
+    "piena",
+    "suonato"
+   ],
+   "A_min": 1.0,
+   "A_media": 1.0,
+   "B_min": 0.6563255786895752,
+   "B_media": 0.7294096946716309
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "mai",
+   "q": "Che regalo mi ha portato Tommaso da Milano?",
+   "cassetto": "G08-C-561",
+   "termini": [
+    "milano",
+    "portato",
+    "regalo",
+    "tommaso"
+   ],
+   "A_min": 0.7208218574523926,
+   "A_media": 0.9302054643630981,
+   "B_min": 0.7376259565353394,
+   "B_media": 0.9344064891338348
+  },
+  {
+   "serie": "g8s1",
+   "tipo": "mai",
+   "q": "Chi ha vinto la partita a carte con Sara?",
+   "cassetto": "G08-B-644",
+   "termini": [
+    "carte",
+    "partita",
+    "vinto"
+   ],
+   "A_min": 1.0,
+   "A_media": 1.0,
+   "B_min": 0.7327446937561035,
+   "B_media": 0.7598404884338379
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "oracolo",
+   "q": "Cosa era successo nella piazza dove faccio la spesa di solito?",
+   "cassetto": "G10-E-527",
+   "termini": [
+    "faccio",
+    "piazza",
+    "solito",
+    "spesa",
+    "successo"
+   ],
+   "A_min": 0.6951006054878235,
+   "A_media": 0.7958638429641723,
+   "B_min": 0.6951006054878235,
+   "B_media": 0.7958638429641723
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "oracolo",
+   "q": "Dove si sposta il mercato settimanale per qualche tempo?",
+   "cassetto": "G10-E-527",
+   "termini": [
+    "mercato",
+    "qualche",
+    "settimanale",
+    "sposta",
+    "tempo"
+   ],
+   "A_min": 0.7516036629676819,
+   "A_media": 0.9024109959602356,
+   "B_min": 0.7516036629676819,
+   "B_media": 0.9024109959602356
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "sbagliato",
+   "q": "Chi ho consolato perché era stata bocciata?",
+   "cassetto": "G10-E-527",
+   "termini": [
+    "bocciata",
+    "consolato",
+    "stata"
+   ],
+   "A_min": 1.0,
+   "A_media": 1.0,
+   "B_min": 0.6110268831253052,
+   "B_media": 0.7393452723821005
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "sbagliato",
+   "q": "Come ho organizzato le bevute del paziente che deve fare l'esame intestinale?",
+   "cassetto": "G10-E-527",
+   "termini": [
+    "bevute",
+    "esame",
+    "intestinale",
+    "organizzato",
+    "paziente"
+   ],
+   "A_min": 0.77518230676651,
+   "A_media": 0.955036461353302,
+   "B_min": 0.7099605798721313,
+   "B_media": 0.7339201807975769
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "oracolo",
+   "q": "Cosa mi ha chiesto mia sorella per il bambino?",
+   "cassetto": "G10-A-259",
+   "termini": [
+    "bambino",
+    "chiesto",
+    "sorella"
+   ],
+   "A_min": 0.7262613773345947,
+   "A_media": 0.7854092915852865,
+   "B_min": 0.7262613773345947,
+   "B_media": 0.7734714349110922
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "oracolo",
+   "q": "Come mi organizzo con i giorni liberi per la cerimonia in chiesa?",
+   "cassetto": "G10-A-259",
+   "termini": [
+    "cerimonia",
+    "chiesa",
+    "giorni",
+    "liberi",
+    "organizzo"
+   ],
+   "A_min": 0.7266112565994263,
+   "A_media": 0.7711921691894531,
+   "B_min": 0.7266112565994263,
+   "B_media": 0.7711921691894531
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "sbagliato",
+   "q": "Cosa mi ha chiesto mia sorella per il bambino?",
+   "cassetto": "G10-B-449",
+   "termini": [
+    "bambino",
+    "chiesto",
+    "sorella"
+   ],
+   "A_min": 0.7452195882797241,
+   "A_media": 0.7692314585049947,
+   "B_min": 0.7452195882797241,
+   "B_media": 0.7692314585049947
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "oracolo",
+   "q": "Perché quell'uomo si arrabbiava con la macchinetta dei pagamenti?",
+   "cassetto": "G10-B-449",
+   "termini": [
+    "arrabbiava",
+    "macchinetta",
+    "pagamenti",
+    "quell"
+   ],
+   "A_min": 0.7413450479507446,
+   "A_media": 0.9353362619876862,
+   "B_min": 0.7214996814727783,
+   "B_media": 0.8173007369041443
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "oracolo",
+   "q": "Quanto si paga al massimo in un giorno per lasciare l'auto all'ospedale?",
+   "cassetto": "G10-B-449",
+   "termini": [
+    "giorno",
+    "lasciare",
+    "massimo",
+    "ospedale",
+    "quanto"
+   ],
+   "A_min": 0.7155635356903076,
+   "A_media": 0.7631212592124939,
+   "B_min": 0.7478061318397522,
+   "B_media": 0.9147153854370117
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "sbagliato",
+   "q": "Cosa era successo nella piazza dove faccio la spesa di solito?",
+   "cassetto": "G10-A-696",
+   "termini": [
+    "faccio",
+    "piazza",
+    "solito",
+    "spesa",
+    "successo"
+   ],
+   "A_min": 0.7120425701141357,
+   "A_media": 0.7210262775421142,
+   "B_min": 0.7323790788650513,
+   "B_media": 0.7530787706375122
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "oracolo",
+   "q": "Chi devo affiancare come nuova collega e da quando?",
+   "cassetto": "G10-A-696",
+   "termini": [
+    "affiancare",
+    "collega",
+    "nuova"
+   ],
+   "A_min": 0.7160376310348511,
+   "A_media": 0.9053458770116171,
+   "B_min": 0.6894767880439758,
+   "B_media": 0.7569446563720703
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "oracolo",
+   "q": "Con chi sta la ragazza appena assunta nel giorno in cui io non ci sono?",
+   "cassetto": "G10-A-696",
+   "termini": [
+    "appena",
+    "assunta",
+    "giorno",
+    "ragazza"
+   ],
+   "A_min": 0.7558615803718567,
+   "A_media": 0.7977426052093506,
+   "B_min": 0.7558615803718567,
+   "B_media": 0.8059743046760559
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "sbagliato",
+   "q": "Perché quell'uomo si arrabbiava con la macchinetta dei pagamenti?",
+   "cassetto": "G10-B-329",
+   "termini": [
+    "arrabbiava",
+    "macchinetta",
+    "pagamenti",
+    "quell"
+   ],
+   "A_min": 0.7668188810348511,
+   "A_media": 0.9417047202587128,
+   "B_min": 0.7235847115516663,
+   "B_media": 0.7384753078222275
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "oracolo",
+   "q": "Chi ho consolato perché era stata bocciata?",
+   "cassetto": "G10-B-329",
+   "termini": [
+    "bocciata",
+    "consolato",
+    "stata"
+   ],
+   "A_min": 0.686703085899353,
+   "A_media": 0.7465286254882812,
+   "B_min": 0.686703085899353,
+   "B_media": 0.7465286254882812
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "oracolo",
+   "q": "Quando riprova la prova pratica la ragazza che studia infermieristica?",
+   "cassetto": "G10-B-329",
+   "termini": [
+    "infermieristica",
+    "pratica",
+    "prova",
+    "ragazza",
+    "riprova",
+    "studia"
+   ],
+   "A_min": 0.6831814646720886,
+   "A_media": 0.8021233677864075,
+   "B_min": 0.7525620460510254,
+   "B_media": 0.7773212393124899
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "sbagliato",
+   "q": "Come si paga adesso la macchinetta delle bevande calde in reparto?",
+   "cassetto": "G10-B-329",
+   "termini": [
+    "adesso",
+    "bevande",
+    "calde",
+    "macchinetta",
+    "reparto"
+   ],
+   "A_min": 0.7278188467025757,
+   "A_media": 0.8934848070144653,
+   "B_min": 0.7219638824462891,
+   "B_media": 0.7472564697265625
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "oracolo",
+   "q": "Come ho organizzato le bevute del paziente che deve fare l'esame intestinale?",
+   "cassetto": "G10-A-858",
+   "termini": [
+    "bevute",
+    "esame",
+    "intestinale",
+    "organizzato",
+    "paziente"
+   ],
+   "A_min": 0.7358900308609009,
+   "A_media": 0.8153046846389771,
+   "B_min": 0.7358900308609009,
+   "B_media": 0.8153046846389771
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "oracolo",
+   "q": "A che ora deve cominciare la seconda parte del lassativo?",
+   "cassetto": "G10-A-858",
+   "termini": [
+    "cominciare",
+    "lassativo",
+    "parte",
+    "seconda"
+   ],
+   "A_min": 1.0,
+   "A_media": 1.0,
+   "B_min": 0.8434940576553345,
+   "B_media": 0.9608735144138336
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "sbagliato",
+   "q": "Chi devo affiancare come nuova collega e da quando?",
+   "cassetto": "G10-C-009",
+   "termini": [
+    "affiancare",
+    "collega",
+    "nuova"
+   ],
+   "A_min": 0.6231309771537781,
+   "A_media": 0.6839178005854288,
+   "B_min": 0.6231309771537781,
+   "B_media": 0.6839178005854288
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "oracolo",
+   "q": "Come si paga adesso la macchinetta delle bevande calde in reparto?",
+   "cassetto": "G10-C-009",
+   "termini": [
+    "adesso",
+    "bevande",
+    "calde",
+    "macchinetta",
+    "reparto"
+   ],
+   "A_min": 0.6799530982971191,
+   "A_media": 0.7410695314407348,
+   "B_min": 0.6799530982971191,
+   "B_media": 0.7410695314407348
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "oracolo",
+   "q": "Dove carico il credito per l'espresso?",
+   "cassetto": "G10-C-009",
+   "termini": [
+    "carico",
+    "credito",
+    "espresso"
+   ],
+   "A_min": 0.7491798400878906,
+   "A_media": 0.8242693742116293,
+   "B_min": 0.7491798400878906,
+   "B_media": 0.8242693742116293
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "mai",
+   "q": "Perché hanno chiuso il bar dell'ospedale?",
+   "cassetto": "G10-E-527",
+   "termini": [
+    "chiuso",
+    "ospedale"
+   ],
+   "A_min": 1.0,
+   "A_media": 1.0,
+   "B_min": 0.7199432849884033,
+   "B_media": 0.8599716424942017
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "mai",
+   "q": "Cosa ha detto Chiara sul matrimonio di Andrea?",
+   "cassetto": "G10-A-259",
+   "termini": [
+    "andrea",
+    "chiara",
+    "matrimonio"
+   ],
+   "A_min": 0.7216134071350098,
+   "A_media": 0.9072044690450033,
+   "B_min": 0.7216134071350098,
+   "B_media": 0.9072044690450033
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "mai",
+   "q": "Che multa ho preso al parcheggio?",
+   "cassetto": "G10-B-449",
+   "termini": [
+    "multa",
+    "parcheggio",
+    "preso"
+   ],
+   "A_min": 1.0,
+   "A_media": 1.0,
+   "B_min": 0.7413661479949951,
+   "B_media": 0.833276649316152
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "mai",
+   "q": "Chi ha vinto la lotteria del reparto?",
+   "cassetto": "G10-B-329",
+   "termini": [
+    "lotteria",
+    "reparto",
+    "vinto"
+   ],
+   "A_min": 0.8304502964019775,
+   "A_media": 0.9434834321339926,
+   "B_min": 0.6810201406478882,
+   "B_media": 0.7506275177001953
+  },
+  {
+   "serie": "g10s1",
+   "tipo": "mai",
+   "q": "Come è andata la visita del primario alla studentessa?",
+   "cassetto": "G10-B-329",
+   "termini": [
+    "andata",
+    "primario",
+    "studentessa",
+    "visita"
+   ],
+   "A_min": 0.7236757278442383,
+   "A_media": 0.9309189319610596,
+   "B_min": 0.7332305908203125,
+   "B_media": 0.8561170250177383
+  }
+ ]
+}

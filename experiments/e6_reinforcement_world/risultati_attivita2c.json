@@ -1,0 +1,786 @@
+{
+ "hash_tenute": "7e4fb614e767",
+ "strati_provati": [
+  4,
+  8,
+  12,
+  16,
+  20,
+  24
+ ],
+ "oracolo_2B": {
+  "4": {
+   "cat_A": {
+    "un essere a quattro zampe": 1.0,
+    "un esemplare selvatico": 1.0,
+    "una piccola rivendita": 0.583,
+    "un punto vendita": 0.333,
+    "un individuo": 1.0,
+    "un passante": 0.0,
+    "un passaggio fra le case": 0.0,
+    "un vicolo": 1.0
+   },
+   "cat_A_media": 0.615,
+   "cat_B": {
+    "un quadrupede": 1.0,
+    "un essere peloso": 1.0,
+    "uno stand di merci": 0.528,
+    "un'edicola": 1.0,
+    "un signore": 1.0,
+    "uno sconosciuto": 1.0,
+    "una mulattiera": 1.0,
+    "un camminamento": 1.0
+   },
+   "cat_B_media": 0.941,
+   "col_A": {
+    "color vermiglio": 0.979,
+    "color corallo": 0.75,
+    "color salvia": 0.5,
+    "color oliva": 0.208,
+    "color indaco": 0.875,
+    "color cobalto": 0.604
+   },
+   "col_A_media": 0.653,
+   "col_B": {
+    "color rubino": 0.958,
+    "color carminio": 1.0,
+    "color menta": 0.458,
+    "color muschio": 0.125,
+    "color zaffiro": 0.125,
+    "color oltremare": 0.729
+   },
+   "col_B_media": 0.566
+  },
+  "8": {
+   "cat_A": {
+    "un essere a quattro zampe": 1.0,
+    "un esemplare selvatico": 1.0,
+    "una piccola rivendita": 1.0,
+    "un punto vendita": 1.0,
+    "un individuo": 1.0,
+    "un passante": 0.0,
+    "un passaggio fra le case": 0.167,
+    "un vicolo": 1.0
+   },
+   "cat_A_media": 0.771,
+   "cat_B": {
+    "un quadrupede": 1.0,
+    "un essere peloso": 1.0,
+    "uno stand di merci": 1.0,
+    "un'edicola": 1.0,
+    "un signore": 1.0,
+    "uno sconosciuto": 0.944,
+    "una mulattiera": 1.0,
+    "un camminamento": 1.0
+   },
+   "cat_B_media": 0.993,
+   "col_A": {
+    "color vermiglio": 1.0,
+    "color corallo": 1.0,
+    "color salvia": 0.375,
+    "color oliva": 0.375,
+    "color indaco": 0.792,
+    "color cobalto": 0.708
+   },
+   "col_A_media": 0.708,
+   "col_B": {
+    "color rubino": 1.0,
+    "color carminio": 1.0,
+    "color menta": 0.771,
+    "color muschio": 0.0,
+    "color zaffiro": 0.0,
+    "color oltremare": 0.771
+   },
+   "col_B_media": 0.59
+  },
+  "12": {
+   "cat_A": {
+    "un essere a quattro zampe": 1.0,
+    "un esemplare selvatico": 1.0,
+    "una piccola rivendita": 1.0,
+    "un punto vendita": 1.0,
+    "un individuo": 1.0,
+    "un passante": 0.111,
+    "un passaggio fra le case": 0.167,
+    "un vicolo": 1.0
+   },
+   "cat_A_media": 0.785,
+   "cat_B": {
+    "un quadrupede": 1.0,
+    "un essere peloso": 1.0,
+    "uno stand di merci": 1.0,
+    "un'edicola": 1.0,
+    "un signore": 1.0,
+    "uno sconosciuto": 1.0,
+    "una mulattiera": 1.0,
+    "un camminamento": 1.0
+   },
+   "cat_B_media": 1.0,
+   "col_A": {
+    "color vermiglio": 1.0,
+    "color corallo": 1.0,
+    "color salvia": 0.229,
+    "color oliva": 0.354,
+    "color indaco": 0.583,
+    "color cobalto": 0.5
+   },
+   "col_A_media": 0.611,
+   "col_B": {
+    "color rubino": 1.0,
+    "color carminio": 1.0,
+    "color menta": 0.833,
+    "color muschio": 0.208,
+    "color zaffiro": 0.0,
+    "color oltremare": 0.292
+   },
+   "col_B_media": 0.556
+  },
+  "16": {
+   "cat_A": {
+    "un essere a quattro zampe": 1.0,
+    "un esemplare selvatico": 1.0,
+    "una piccola rivendita": 1.0,
+    "un punto vendita": 1.0,
+    "un individuo": 1.0,
+    "un passante": 0.778,
+    "un passaggio fra le case": 0.278,
+    "un vicolo": 1.0
+   },
+   "cat_A_media": 0.882,
+   "cat_B": {
+    "un quadrupede": 1.0,
+    "un essere peloso": 1.0,
+    "uno stand di merci": 1.0,
+    "un'edicola": 1.0,
+    "un signore": 1.0,
+    "uno sconosciuto": 1.0,
+    "una mulattiera": 1.0,
+    "un camminamento": 1.0
+   },
+   "cat_B_media": 1.0,
+   "col_A": {
+    "color vermiglio": 1.0,
+    "color corallo": 1.0,
+    "color salvia": 0.5,
+    "color oliva": 0.375,
+    "color indaco": 0.354,
+    "color cobalto": 0.729
+   },
+   "col_A_media": 0.66,
+   "col_B": {
+    "color rubino": 1.0,
+    "color carminio": 1.0,
+    "color menta": 0.875,
+    "color muschio": 0.312,
+    "color zaffiro": 0.0,
+    "color oltremare": 0.708
+   },
+   "col_B_media": 0.649
+  },
+  "20": {
+   "cat_A": {
+    "un essere a quattro zampe": 1.0,
+    "un esemplare selvatico": 1.0,
+    "una piccola rivendita": 1.0,
+    "un punto vendita": 0.5,
+    "un individuo": 1.0,
+    "un passante": 0.639,
+    "un passaggio fra le case": 0.556,
+    "un vicolo": 1.0
+   },
+   "cat_A_media": 0.837,
+   "cat_B": {
+    "un quadrupede": 1.0,
+    "un essere peloso": 1.0,
+    "uno stand di merci": 1.0,
+    "un'edicola": 1.0,
+    "un signore": 1.0,
+    "uno sconosciuto": 1.0,
+    "una mulattiera": 0.972,
+    "un camminamento": 1.0
+   },
+   "cat_B_media": 0.997,
+   "col_A": {
+    "color vermiglio": 1.0,
+    "color corallo": 1.0,
+    "color salvia": 0.479,
+    "color oliva": 0.479,
+    "color indaco": 0.25,
+    "color cobalto": 0.125
+   },
+   "col_A_media": 0.556,
+   "col_B": {
+    "color rubino": 1.0,
+    "color carminio": 1.0,
+    "color menta": 0.938,
+    "color muschio": 0.396,
+    "color zaffiro": 0.0,
+    "color oltremare": 0.583
+   },
+   "col_B_media": 0.653
+  },
+  "24": {
+   "cat_A": {
+    "un essere a quattro zampe": 1.0,
+    "un esemplare selvatico": 0.917,
+    "una piccola rivendita": 0.944,
+    "un punto vendita": 0.056,
+    "un individuo": 1.0,
+    "un passante": 0.583,
+    "un passaggio fra le case": 0.833,
+    "un vicolo": 1.0
+   },
+   "cat_A_media": 0.792,
+   "cat_B": {
+    "un quadrupede": 1.0,
+    "un essere peloso": 1.0,
+    "uno stand di merci": 1.0,
+    "un'edicola": 1.0,
+    "un signore": 0.972,
+    "uno sconosciuto": 0.972,
+    "una mulattiera": 1.0,
+    "un camminamento": 1.0
+   },
+   "cat_B_media": 0.993,
+   "col_A": {
+    "color vermiglio": 1.0,
+    "color corallo": 1.0,
+    "color salvia": 0.25,
+    "color oliva": 0.5,
+    "color indaco": 0.396,
+    "color cobalto": 0.312
+   },
+   "col_A_media": 0.576,
+   "col_B": {
+    "color rubino": 1.0,
+    "color carminio": 1.0,
+    "color menta": 0.812,
+    "color muschio": 0.25,
+    "color zaffiro": 0.562,
+    "color oltremare": 0.729
+   },
+   "col_B_media": 0.726
+  }
+ },
+ "2B": {
+  "strato": 12,
+  "cfg": [
+   "ridge",
+   64,
+   10.0,
+   true
+  ],
+  "conv": 0.714,
+  "conv_varianti": {
+   "ridge": 0.689,
+   "ridge_maestro": 0.714,
+   "knn_maestro": 0.635
+  },
+  "N50_giorno": {
+   "primaria": 0.761,
+   "dentro": 0.622,
+   "paure": 0.357,
+   "per_seme": [
+    0.747,
+    0.752,
+    0.766,
+    0.783,
+    0.874,
+    0.685,
+    0.727,
+    0.752
+   ],
+   "semi_sopra_065": 8
+  },
+  "N50_A": {
+   "primaria": 0.627,
+   "dentro": 0.541,
+   "paure": 0.361,
+   "per_seme": [
+    0.63,
+    0.647,
+    0.614,
+    0.676,
+    0.704,
+    0.681,
+    0.509,
+    0.558
+   ],
+   "semi_sopra_065": 3
+  },
+  "N50_B": {
+   "primaria": 0.675,
+   "dentro": 0.563,
+   "paure": 0.414,
+   "per_seme": [
+    0.674,
+    0.71,
+    0.698,
+    0.727,
+    0.597,
+    0.708,
+    0.646,
+    0.644
+   ],
+   "semi_sopra_065": 5
+  },
+  "N100_giorno": {
+   "primaria": 0.831,
+   "dentro": 0.694,
+   "paure": 0.373,
+   "per_seme": [
+    0.829,
+    0.892,
+    0.791,
+    0.859,
+    0.845,
+    0.822,
+    0.802,
+    0.806
+   ],
+   "semi_sopra_065": 8
+  },
+  "N100_A": {
+   "primaria": 0.643,
+   "dentro": 0.539,
+   "paure": 0.423,
+   "per_seme": [
+    0.505,
+    0.682,
+    0.647,
+    0.712,
+    0.666,
+    0.678,
+    0.57,
+    0.682
+   ],
+   "semi_sopra_065": 5
+  },
+  "N100_B": {
+   "primaria": 0.717,
+   "dentro": 0.604,
+   "paure": 0.431,
+   "per_seme": [
+    0.605,
+    0.735,
+    0.666,
+    0.792,
+    0.697,
+    0.825,
+    0.696,
+    0.719
+   ],
+   "semi_sopra_065": 7
+  },
+  "N160_giorno": {
+   "primaria": 0.877,
+   "dentro": 0.753,
+   "paure": 0.344,
+   "per_seme": [
+    0.843,
+    0.928,
+    0.818,
+    0.931,
+    0.918,
+    0.869,
+    0.866,
+    0.845
+   ],
+   "semi_sopra_065": 8
+  },
+  "N160_A": {
+   "primaria": 0.707,
+   "dentro": 0.592,
+   "paure": 0.357,
+   "per_seme": [
+    0.587,
+    0.792,
+    0.626,
+    0.664,
+    0.774,
+    0.786,
+    0.731,
+    0.696
+   ],
+   "semi_sopra_065": 6
+  },
+  "N160_B": {
+   "primaria": 0.723,
+   "dentro": 0.611,
+   "paure": 0.405,
+   "per_seme": [
+    0.618,
+    0.781,
+    0.683,
+    0.798,
+    0.763,
+    0.789,
+    0.759,
+    0.596
+   ],
+   "semi_sopra_065": 6,
+   "bootstrap_5_95": [
+    0.678,
+    0.779
+   ]
+  },
+  "N320_giorno": {
+   "primaria": 0.91,
+   "dentro": 0.809,
+   "paure": 0.354,
+   "per_seme": [
+    0.889,
+    0.949,
+    0.867,
+    0.965,
+    0.935,
+    0.924,
+    0.876,
+    0.873
+   ],
+   "semi_sopra_065": 8
+  },
+  "N320_A": {
+   "primaria": 0.7,
+   "dentro": 0.596,
+   "paure": 0.377,
+   "per_seme": [
+    0.571,
+    0.817,
+    0.633,
+    0.705,
+    0.697,
+    0.724,
+    0.741,
+    0.715
+   ],
+   "semi_sopra_065": 6
+  },
+  "N320_B": {
+   "primaria": 0.722,
+   "dentro": 0.614,
+   "paure": 0.445,
+   "per_seme": [
+    0.623,
+    0.807,
+    0.689,
+    0.814,
+    0.725,
+    0.747,
+    0.755,
+    0.618
+   ],
+   "semi_sopra_065": 6
+  },
+  "N800_giorno": {
+   "primaria": 0.933,
+   "dentro": 0.842,
+   "paure": 0.363,
+   "per_seme": [
+    0.92,
+    0.972,
+    0.888,
+    0.974,
+    0.961,
+    0.946,
+    0.89,
+    0.91
+   ],
+   "semi_sopra_065": 8
+  },
+  "N800_A": {
+   "primaria": 0.671,
+   "dentro": 0.606,
+   "paure": 0.409,
+   "per_seme": [
+    0.594,
+    0.758,
+    0.656,
+    0.651,
+    0.684,
+    0.664,
+    0.665,
+    0.693
+   ],
+   "semi_sopra_065": 7
+  },
+  "N800_B": {
+   "primaria": 0.689,
+   "dentro": 0.591,
+   "paure": 0.476,
+   "per_seme": [
+    0.578,
+    0.752,
+    0.623,
+    0.776,
+    0.7,
+    0.71,
+    0.734,
+    0.643
+   ],
+   "semi_sopra_065": 5
+  }
+ },
+ "verdetto_2B": "GENERALIZZA SOLO PER CATEGORIA (non PASSA)",
+ "embedder": {
+  "strato": 18,
+  "cfg": [
+   "ridge",
+   32,
+   10.0,
+   true
+  ],
+  "conv": 0.709,
+  "conv_varianti": {
+   "ridge": 0.688,
+   "ridge_maestro": 0.709,
+   "knn_maestro": 0.595
+  },
+  "N50_giorno": {
+   "primaria": 0.739,
+   "dentro": 0.588,
+   "paure": 0.359,
+   "per_seme": [
+    0.719,
+    0.702,
+    0.736,
+    0.733,
+    0.869,
+    0.707,
+    0.709,
+    0.736
+   ],
+   "semi_sopra_065": 8
+  },
+  "N50_A": {
+   "primaria": 0.683,
+   "dentro": 0.549,
+   "paure": 0.309,
+   "per_seme": [
+    0.778,
+    0.732,
+    0.659,
+    0.727,
+    0.662,
+    0.69,
+    0.599,
+    0.621
+   ],
+   "semi_sopra_065": 6
+  },
+  "N50_B": {
+   "primaria": 0.638,
+   "dentro": 0.515,
+   "paure": 0.35,
+   "per_seme": [
+    0.713,
+    0.656,
+    0.62,
+    0.7,
+    0.568,
+    0.589,
+    0.662,
+    0.596
+   ],
+   "semi_sopra_065": 4
+  },
+  "N100_giorno": {
+   "primaria": 0.816,
+   "dentro": 0.666,
+   "paure": 0.389,
+   "per_seme": [
+    0.802,
+    0.848,
+    0.758,
+    0.854,
+    0.859,
+    0.832,
+    0.802,
+    0.774
+   ],
+   "semi_sopra_065": 8
+  },
+  "N100_A": {
+   "primaria": 0.682,
+   "dentro": 0.534,
+   "paure": 0.319,
+   "per_seme": [
+    0.769,
+    0.687,
+    0.681,
+    0.677,
+    0.542,
+    0.708,
+    0.704,
+    0.692
+   ],
+   "semi_sopra_065": 7
+  },
+  "N100_B": {
+   "primaria": 0.701,
+   "dentro": 0.549,
+   "paure": 0.324,
+   "per_seme": [
+    0.724,
+    0.614,
+    0.68,
+    0.849,
+    0.603,
+    0.72,
+    0.72,
+    0.7
+   ],
+   "semi_sopra_065": 6
+  },
+  "N160_giorno": {
+   "primaria": 0.864,
+   "dentro": 0.712,
+   "paure": 0.37,
+   "per_seme": [
+    0.847,
+    0.911,
+    0.782,
+    0.927,
+    0.913,
+    0.861,
+    0.851,
+    0.823
+   ],
+   "semi_sopra_065": 8
+  },
+  "N160_A": {
+   "primaria": 0.73,
+   "dentro": 0.566,
+   "paure": 0.286,
+   "per_seme": [
+    0.779,
+    0.775,
+    0.736,
+    0.655,
+    0.624,
+    0.771,
+    0.762,
+    0.738
+   ],
+   "semi_sopra_065": 7
+  },
+  "N160_B": {
+   "primaria": 0.728,
+   "dentro": 0.565,
+   "paure": 0.254,
+   "per_seme": [
+    0.716,
+    0.715,
+    0.741,
+    0.766,
+    0.709,
+    0.74,
+    0.723,
+    0.711
+   ],
+   "semi_sopra_065": 8,
+   "bootstrap_5_95": [
+    0.699,
+    0.763
+   ]
+  },
+  "N320_giorno": {
+   "primaria": 0.884,
+   "dentro": 0.743,
+   "paure": 0.387,
+   "per_seme": [
+    0.87,
+    0.929,
+    0.828,
+    0.947,
+    0.93,
+    0.882,
+    0.857,
+    0.832
+   ],
+   "semi_sopra_065": 8
+  },
+  "N320_A": {
+   "primaria": 0.73,
+   "dentro": 0.556,
+   "paure": 0.271,
+   "per_seme": [
+    0.714,
+    0.769,
+    0.764,
+    0.713,
+    0.613,
+    0.763,
+    0.793,
+    0.711
+   ],
+   "semi_sopra_065": 7
+  },
+  "N320_B": {
+   "primaria": 0.745,
+   "dentro": 0.57,
+   "paure": 0.231,
+   "per_seme": [
+    0.684,
+    0.739,
+    0.78,
+    0.799,
+    0.731,
+    0.755,
+    0.754,
+    0.715
+   ],
+   "semi_sopra_065": 8
+  },
+  "N800_giorno": {
+   "primaria": 0.904,
+   "dentro": 0.769,
+   "paure": 0.41,
+   "per_seme": [
+    0.902,
+    0.952,
+    0.859,
+    0.945,
+    0.947,
+    0.903,
+    0.882,
+    0.84
+   ],
+   "semi_sopra_065": 8
+  },
+  "N800_A": {
+   "primaria": 0.751,
+   "dentro": 0.582,
+   "paure": 0.335,
+   "per_seme": [
+    0.76,
+    0.752,
+    0.785,
+    0.699,
+    0.638,
+    0.774,
+    0.802,
+    0.798
+   ],
+   "semi_sopra_065": 7
+  },
+  "N800_B": {
+   "primaria": 0.781,
+   "dentro": 0.59,
+   "paure": 0.267,
+   "per_seme": [
+    0.737,
+    0.765,
+    0.791,
+    0.805,
+    0.771,
+    0.821,
+    0.773,
+    0.782
+   ],
+   "semi_sopra_065": 8
+  }
+ },
+ "secondi": 347,
+ "vram_gb": 5.68
+}

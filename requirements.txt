@@ -1,0 +1,14 @@
+# Core (GPU experiments). Versions used during the research; newer ones should work.
+torch>=2.6
+transformers>=4.57
+peft>=0.17
+accelerate>=1.0
+safetensors
+tokenizers
+numpy
+# 4-bit judges / proposers (Qwen3-4B, Qwen3-8B)
+bitsandbytes>=0.45
+# Figures
+matplotlib>=3.8
+# Optional, Windows speed-ups for Qwen3.5 (linear-attention layers):
+#   triton-windows, flash-linear-attention

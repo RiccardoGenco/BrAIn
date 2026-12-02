@@ -1,0 +1,2056 @@
+{
+ "modello_chiavi": "VUOTE",
+ "n_pool": 291,
+ "metodi": {
+  "T-BM25": {
+   "g8": {
+    "vere": [
+     {
+      "q": "Cosa è successo quando ho provato a scaldare casa per la prima volta quest'anno?",
+      "rango": 41,
+      "primo": "G19-B-145",
+      "max": 5.778709130558703,
+      "margine": 0.5287517658236336
+     },
+     {
+      "q": "Che errore mostrava l'apparecchio dell'acqua calda e chi ho chiamato?",
+      "rango": 19,
+      "primo": "G16-D-uso2",
+      "max": 4.877284575400355,
+      "margine": 0.330206063167763
+     },
+     {
+      "q": "Quale locale al piano interrato è il nostro dopo che hanno sostituito i lucchetti?",
+      "rango": 53,
+      "primo": "G09-D-uso0",
+      "max": 6.655510752078248,
+      "margine": 0.6673845281762851
+     },
+     {
+      "q": "Come riconosco la chiave giusta del ripostiglio giù in basso?",
+      "rango": 50,
+      "primo": "G13-D-uso1",
+      "max": 10.848047837397134,
+      "margine": 5.290385473817548
+     },
+     {
+      "q": "Di cosa mi ha parlato la vicina anziana mentre l'aiutavo con la spesa?",
+      "rango": 12,
+      "primo": "G18-C-406",
+      "max": 8.178764227909422,
+      "margine": 2.626485024412192
+     },
+     {
+      "q": "Che consiglio voleva la signora rimasta vedova un anno fa?",
+      "rango": 4,
+      "primo": "G14-D-uso1",
+      "max": 5.626141514953766,
+      "margine": 0.12430184179029968
+     },
+     {
+      "q": "Che consegna devo ritirare io al posto del mio coinquilino?",
+      "rango": 67,
+      "primo": "G13-C-014",
+      "max": 5.669758091143432,
+      "margine": 0.11877911366953775
+     },
+     {
+      "q": "Quando arriva il pacco con lo schermo per il computer?",
+      "rango": 75,
+      "primo": "G15-D-uso1",
+      "max": 6.0540448470837545,
+      "margine": 0.4279033321299881
+     },
+     {
+      "q": "Come ci siamo divisi le faccende domestiche?",
+      "rango": 4,
+      "primo": "G10-D-989",
+      "max": 4.197780718631197,
+      "margine": 0.4975647585930201
+     },
+     {
+      "q": "Chi pulisce cosa in casa secondo il nuovo accordo?",
+      "rango": 33,
+      "primo": "G16-C-590",
+      "max": 6.348797041660603,
+      "margine": 0.12887836061998925
+     },
+     {
+      "q": "Chi era l'assassino del film poliziesco secondo il mio ragionamento?",
+      "rango": 2,
+      "primo": "G11-E-146",
+      "max": 4.765637552558951,
+      "margine": 0.1954058259218101
+     },
+     {
+      "q": "Su cosa discutevo con la mia amica a proposito del film visto?",
+      "rango": 1,
+      "primo": "G08-B-644",
+      "max": 7.140332973839766,
+      "margine": 3.5009106627867927
+     }
+    ],
+    "altre": [
+     {
+      "q": "Cosa ha detto l'idraulico sulla lavatrice rotta?",
+      "tipo": "mai",
+      "primo": "G21-D-uso2",
+      "max": 5.553183864575438,
+      "margine": 0.6134497153441885
+     },
+     {
+      "q": "Chi ha suonato al citofono in piena notte?",
+      "tipo": "mai",
+      "primo": "G22-D-uso9",
+      "max": 6.035197119293671,
+      "margine": 0.40905560433990473
+     },
+     {
+      "q": "Che regalo mi ha portato Tommaso da Milano?",
+      "tipo": "mai",
+      "primo": "G08-C-561",
+      "max": 6.851059535039269,
+      "margine": 1.8555719493860705
+     },
+     {
+      "q": "Cosa abbiamo cucinato insieme alla signora Ines?",
+      "tipo": "mai",
+      "primo": "G08-B-325",
+      "max": 5.44947215478661,
+      "margine": 0.6911423369098362
+     },
+     {
+      "q": "Chi ha vinto la partita a carte con Sara?",
+      "tipo": "mai",
+      "primo": "G20-E-997",
+      "max": 5.273864417173213,
+      "margine": 0.15132945167831302
+     },
+     {
+      "q": "Dove ho perso le chiavi della macchina?",
+      "tipo": "mai",
+      "primo": "G08-C-167",
+      "max": 6.148071345040846,
+      "margine": 0.6462316718773797
+     },
+     {
+      "q": "Cosa c'era nel pacco arrivato per errore al vicino?",
+      "tipo": "mai",
+      "primo": "G22-D-uso5",
+      "max": 5.626141514953766,
+      "margine": 0.5710435302194252
+     },
+     {
+      "q": "Quanto costava la caldaia nuova che ha comprato Bertola?",
+      "tipo": "mai",
+      "primo": "G16-A-001",
+      "max": 6.898868917826811,
+      "margine": 0.011374201601757505
+     },
+     {
+      "q": "Come è finito il litigio con Bertola sull'affitto?",
+      "tipo": "mai",
+      "primo": "G16-A-001",
+      "max": 8.033998685013607,
+      "margine": 1.998801565719936
+     },
+     {
+      "q": "Che film abbiamo visto al cinema con Chiara?",
+      "tipo": "mai",
+      "primo": "G08-B-644",
+      "max": 7.140332973839766,
+      "margine": 1.697209956407061
+     },
+     {
+      "q": "Qual è la capitale dell'Australia?",
+      "tipo": "fuori",
+      "primo": "G19-D-uso1",
+      "max": 4.012760879533763,
+      "margine": 0.4747488681064529
+     },
+     {
+      "q": "Come si calcola l'area di un cerchio?",
+      "tipo": "fuori",
+      "primo": "G11-D-uso2",
+      "max": 5.920289070985085,
+      "margine": 0.8892338441017076
+     },
+     {
+      "q": "Chi ha scritto I promessi sposi?",
+      "tipo": "fuori",
+      "primo": "G19-C-013",
+      "max": 4.347749354850976,
+      "margine": 0.16962877450157787
+     },
+     {
+      "q": "Cos'è la fotosintesi?",
+      "tipo": "fuori",
+      "primo": "G01-D-colazione",
+      "max": 0.0,
+      "margine": 0.0
+     },
+     {
+      "q": "Quanti giocatori ha una squadra di calcio?",
+      "tipo": "fuori",
+      "primo": "G19-B-305",
+      "max": 2.845888193415682,
+      "margine": 0.2757869462130573
+     }
+    ],
+    "top1": 0.08333333333333333,
+    "top3": 0.16666666666666666
+   },
+   "g9": {
+    "vere": [
+     {
+      "q": "Dove tengo adesso il materiale per misurare lo zucchero nel sangue?",
+      "rango": 58,
+      "primo": "G22-D-uso0",
+      "max": 6.193984155438453,
+      "margine": 1.1629289285550755
+     },
+     {
+      "q": "Cos'era cambiato per preparare il controllo delle glicemie?",
+      "rango": 73,
+      "primo": "G11-A-132",
+      "max": 6.822211300408894,
+      "margine": 1.4350429511392457
+     },
+     {
+      "q": "Ti ricordi l'infiltrazione che bagnava un paziente in reparto?",
+      "rango": 8,
+      "primo": "G14-D-uso1",
+      "max": 6.0540448470837545,
+      "margine": 1.1094707040811986
+     },
+     {
+      "q": "Come avevo risolto il trasloco d'urgenza di due ricoverati per il guasto idraulico?",
+      "rango": 21,
+      "primo": "G23-D-uso1",
+      "max": 7.003402789833575,
+      "margine": 0.9117682669842742
+     },
+     {
+      "q": "Cosa ho trovato sul pavimento sistemando un posto appena liberato?",
+      "rango": 4,
+      "primo": "G14-D-uso0",
+      "max": 6.825026372097241,
+      "margine": 0.48239674469908156
+     },
+     {
+      "q": "Dove ho messo il gioiello smarrito da un paziente dimesso?",
+      "rango": 2,
+      "primo": "G11-D-uso2",
+      "max": 5.920289070985085,
+      "margine": 0.8892338441017076
+     },
+     {
+      "q": "Chi era venuta a ringraziarmi portandomi qualcosa di dolce?",
+      "rango": 6,
+      "primo": "G20-C-426",
+      "max": 5.792315836609797,
+      "margine": 3.2319729753868085
+     },
+     {
+      "q": "Come ho gestito il dono della familiare di un ex ricoverato?",
+      "rango": 53,
+      "primo": "G13-A-772",
+      "max": 3.019661788203028,
+      "margine": 0.3992954776272657
+     },
+     {
+      "q": "Quando si fa l'incontro del reparto che hanno rimandato?",
+      "rango": 3,
+      "primo": "G23-D-uso8",
+      "max": 4.649147012465533,
+      "margine": 0.688588631185667
+     },
+     {
+      "q": "Cosa mi ha comunicato la collega sull'appuntamento con tutto il turno?",
+      "rango": 5,
+      "primo": "G14-C-041",
+      "max": 9.096313987920336,
+      "margine": 3.061116868626665
+     },
+     {
+      "q": "Cosa diceva la convocazione per l'operazione all'occhio di mio padre?",
+      "rango": 82,
+      "primo": "G18-C-983",
+      "max": 5.677513054856824,
+      "margine": 1.3736999093210658
+     },
+     {
+      "q": "Chi accompagna papà alla visita prima dell'intervento, visto che non potrà mettersi al volante?",
+      "rango": 2,
+      "primo": "G18-A-590",
+      "max": 13.280803475693439,
+      "margine": 4.628534830365719
+     },
+     {
+      "q": "Com'era il rompicapo con i numeri proposto dal mio coinquilino?",
+      "rango": 60,
+      "primo": "G17-D-895",
+      "max": 4.91059378561504,
+      "margine": 1.2711714745620668
+     },
+     {
+      "q": "Qual era la sequenza giusta nel gioco di logica di quella sera?",
+      "rango": 6,
+      "primo": "G18-D-uso2",
+      "max": 6.303418428823361,
+      "margine": 2.429593590901277
+     }
+    ],
+    "altre": [
+     {
+      "q": "Cosa è successo quando è scattato l'allarme antincendio in reparto?",
+      "tipo": "mai",
+      "primo": "G23-D-uso8",
+      "max": 4.649147012465533,
+      "margine": 0.688588631185667
+     },
+     {
+      "q": "Chi mi ha regalato un mazzo di fiori al bancone?",
+      "tipo": "mai",
+      "primo": "G02-D-589",
+      "max": 4.599293435680676,
+      "margine": 1.8722584994711737
+     },
+     {
+      "q": "Dove ho trovato il portafoglio del paziente del letto 12?",
+      "tipo": "mai",
+      "primo": "G19-E-670",
+      "max": 6.136998464868244,
+      "margine": 1.1924243218656878
+     },
+     {
+      "q": "Cosa ha detto mamma sull'intervento al ginocchio di papà?",
+      "tipo": "mai",
+      "primo": "G18-A-590",
+      "max": 13.077423147649125,
+      "margine": 4.714644087644661
+     },
+     {
+      "q": "Chi ha vinto a scacchi tra Tommaso e Nicola?",
+      "tipo": "mai",
+      "primo": "G09-B-768",
+      "max": 7.383721881269787,
+      "margine": 2.1098574640965744
+     },
+     {
+      "q": "Come mai è caduta la flebo del letto 23?",
+      "tipo": "mai",
+      "primo": "G24-D-uso4",
+      "max": 3.981458144008245,
+      "margine": 0.10140759605120753
+     },
+     {
+      "q": "Cosa ho fatto quando è mancata la corrente in guardiola?",
+      "tipo": "mai",
+      "primo": "G12-C-832",
+      "max": 4.665221756076698,
+      "margine": 0.1280809247825072
+     },
+     {
+      "q": "Come ho calmato la lite tra due pazienti della stanza 6?",
+      "tipo": "mai",
+      "primo": "G09-A-493",
+      "max": 8.60606223047944,
+      "margine": 2.0319302704088233
+     },
+     {
+      "q": "Perché il primario ha annullato la riunione di venerdì?",
+      "tipo": "mai",
+      "primo": "G11-D-uso3",
+      "max": 6.34262962739816,
+      "margine": 1.182788675037596
+     },
+     {
+      "q": "Che cosa ha rotto Nicola in cucina?",
+      "tipo": "mai",
+      "primo": "G20-C-426",
+      "max": 5.792315836609797,
+      "margine": 0.6697808711148969
+     },
+     {
+      "q": "Come si dice grazie in giapponese?",
+      "tipo": "fuori",
+      "primo": "G10-A-696",
+      "max": 4.1230452979204735,
+      "margine": 1.2077676316014494
+     },
+     {
+      "q": "Qual è il pianeta più grande del sistema solare?",
+      "tipo": "fuori",
+      "primo": "G18-C-406",
+      "max": 5.189295695585855,
+      "margine": 2.869790780329948
+     },
+     {
+      "q": "Come funziona un motore a scoppio?",
+      "tipo": "fuori",
+      "primo": "G10-C-009",
+      "max": 5.189295695585855,
+      "margine": 0.42136355446923623
+     },
+     {
+      "q": "Cosa significa PIL?",
+      "tipo": "fuori",
+      "primo": "G01-D-colazione",
+      "max": 0.0,
+      "margine": 0.0
+     },
+     {
+      "q": "In che anno è caduto il muro di Berlino?",
+      "tipo": "fuori",
+      "primo": "G19-B-145",
+      "max": 2.9471941749496073,
+      "margine": 0.1496601633391439
+     }
+    ],
+    "top1": 0.0,
+    "top3": 0.21428571428571427
+   }
+  },
+  "T-EMB": {
+   "g8": {
+    "vere": [
+     {
+      "q": "Cosa è successo quando ho provato a scaldare casa per la prima volta quest'anno?",
+      "rango": 202,
+      "primo": "G17-D-uso0",
+      "max": 0.5842193365097046,
+      "margine": 0.005219578742980957
+     },
+     {
+      "q": "Che errore mostrava l'apparecchio dell'acqua calda e chi ho chiamato?",
+      "rango": 1,
+      "primo": "G08-A-788",
+      "max": 0.6187483072280884,
+      "margine": 0.018664956092834473
+     },
+     {
+      "q": "Quale locale al piano interrato è il nostro dopo che hanno sostituito i lucchetti?",
+      "rango": 161,
+      "primo": "G14-C-059",
+      "max": 0.6309621334075928,
+      "margine": 0.0018171072006225586
+     },
+     {
+      "q": "Come riconosco la chiave giusta del ripostiglio giù in basso?",
+      "rango": 179,
+      "primo": "G13-D-uso1",
+      "max": 0.6239121556282043,
+      "margine": 0.042846858501434326
+     },
+     {
+      "q": "Di cosa mi ha parlato la vicina anziana mentre l'aiutavo con la spesa?",
+      "rango": 261,
+      "primo": "G18-C-406",
+      "max": 0.6224983930587769,
+      "margine": 0.014736771583557129
+     },
+     {
+      "q": "Che consiglio voleva la signora rimasta vedova un anno fa?",
+      "rango": 159,
+      "primo": "G11-E-146",
+      "max": 0.6933881044387817,
+      "margine": 0.07501453161239624
+     },
+     {
+      "q": "Che consegna devo ritirare io al posto del mio coinquilino?",
+      "rango": 63,
+      "primo": "G03-D-abitudine0",
+      "max": 0.5944201946258545,
+      "margine": 0.0
+     },
+     {
+      "q": "Quando arriva il pacco con lo schermo per il computer?",
+      "rango": 3,
+      "primo": "G23-D-uso9",
+      "max": 0.5656114816665649,
+      "margine": 0.014208674430847168
+     },
+     {
+      "q": "Come ci siamo divisi le faccende domestiche?",
+      "rango": 101,
+      "primo": "G20-D-uso1",
+      "max": 0.5576378703117371,
+      "margine": 0.04371267557144165
+     },
+     {
+      "q": "Chi pulisce cosa in casa secondo il nuovo accordo?",
+      "rango": 44,
+      "primo": "G14-C-041",
+      "max": 0.6007345914840698,
+      "margine": 0.010474562644958496
+     },
+     {
+      "q": "Chi era l'assassino del film poliziesco secondo il mio ragionamento?",
+      "rango": 21,
+      "primo": "G13-D-uso0",
+      "max": 0.6073018312454224,
+      "margine": 0.012848138809204102
+     },
+     {
+      "q": "Su cosa discutevo con la mia amica a proposito del film visto?",
+      "rango": 58,
+      "primo": "G19-D-uso0",
+      "max": 0.6130187511444092,
+      "margine": 0.01512300968170166
+     }
+    ],
+    "altre": [
+     {
+      "q": "Cosa ha detto l'idraulico sulla lavatrice rotta?",
+      "tipo": "mai",
+      "primo": "G17-D-uso1",
+      "max": 0.6472157835960388,
+      "margine": 0.06154453754425049
+     },
+     {
+      "q": "Chi ha suonato al citofono in piena notte?",
+      "tipo": "mai",
+      "primo": "G20-B-972",
+      "max": 0.5718622207641602,
+      "margine": 0.008382797241210938
+     },
+     {
+      "q": "Che regalo mi ha portato Tommaso da Milano?",
+      "tipo": "mai",
+      "primo": "G08-C-561",
+      "max": 0.7127811908721924,
+      "margine": 0.014662086963653564
+     },
+     {
+      "q": "Cosa abbiamo cucinato insieme alla signora Ines?",
+      "tipo": "mai",
+      "primo": "G02-D-589",
+      "max": 0.5523675084114075,
+      "margine": 0.0038234591484069824
+     },
+     {
+      "q": "Chi ha vinto la partita a carte con Sara?",
+      "tipo": "mai",
+      "primo": "G17-D-uso2",
+      "max": 0.6304823756217957,
+      "margine": 0.02960890531539917
+     },
+     {
+      "q": "Dove ho perso le chiavi della macchina?",
+      "tipo": "mai",
+      "primo": "G19-D-uso0",
+      "max": 0.5871481895446777,
+      "margine": 0.004466891288757324
+     },
+     {
+      "q": "Cosa c'era nel pacco arrivato per errore al vicino?",
+      "tipo": "mai",
+      "primo": "G18-D-uso2",
+      "max": 0.5923079252243042,
+      "margine": 0.014852821826934814
+     },
+     {
+      "q": "Quanto costava la caldaia nuova che ha comprato Bertola?",
+      "tipo": "mai",
+      "primo": "G12-D-uso1",
+      "max": 0.6280747652053833,
+      "margine": 0.025002479553222656
+     },
+     {
+      "q": "Come è finito il litigio con Bertola sull'affitto?",
+      "tipo": "mai",
+      "primo": "G17-D-uso3",
+      "max": 0.6440388560295105,
+      "margine": 0.01409292221069336
+     },
+     {
+      "q": "Che film abbiamo visto al cinema con Chiara?",
+      "tipo": "mai",
+      "primo": "G14-D-uso1",
+      "max": 0.6150834560394287,
+      "margine": 0.07447516918182373
+     },
+     {
+      "q": "Qual è la capitale dell'Australia?",
+      "tipo": "fuori",
+      "primo": "G23-D-uso9",
+      "max": 0.4938141703605652,
+      "margine": 0.03746649622917175
+     },
+     {
+      "q": "Come si calcola l'area di un cerchio?",
+      "tipo": "fuori",
+      "primo": "G13-D-colazione",
+      "max": 0.6515788435935974,
+      "margine": 0.06217527389526367
+     },
+     {
+      "q": "Chi ha scritto I promessi sposi?",
+      "tipo": "fuori",
+      "primo": "G17-D-uso0",
+      "max": 0.6310917139053345,
+      "margine": 0.08225768804550171
+     },
+     {
+      "q": "Cos'è la fotosintesi?",
+      "tipo": "fuori",
+      "primo": "G22-D-uso2",
+      "max": 0.6491210460662842,
+      "margine": 0.0023565292358398438
+     },
+     {
+      "q": "Quanti giocatori ha una squadra di calcio?",
+      "tipo": "fuori",
+      "primo": "G13-C-542",
+      "max": 0.6535516977310181,
+      "margine": 0.05098748207092285
+     }
+    ],
+    "top1": 0.08333333333333333,
+    "top3": 0.16666666666666666
+   },
+   "g9": {
+    "vere": [
+     {
+      "q": "Dove tengo adesso il materiale per misurare lo zucchero nel sangue?",
+      "rango": 55,
+      "primo": "G10-D-uso2",
+      "max": 0.5803927183151245,
+      "margine": 0.030279457569122314
+     },
+     {
+      "q": "Cos'era cambiato per preparare il controllo delle glicemie?",
+      "rango": 24,
+      "primo": "G23-D-uso1",
+      "max": 0.5837974548339844,
+      "margine": 0.0027536749839782715
+     },
+     {
+      "q": "Ti ricordi l'infiltrazione che bagnava un paziente in reparto?",
+      "rango": 70,
+      "primo": "G14-D-uso0",
+      "max": 0.590867280960083,
+      "margine": 0.00026667118072509766
+     },
+     {
+      "q": "Come avevo risolto il trasloco d'urgenza di due ricoverati per il guasto idraulico?",
+      "rango": 54,
+      "primo": "G01-D-cena",
+      "max": 0.6198090314865112,
+      "margine": 0.0
+     },
+     {
+      "q": "Cosa ho trovato sul pavimento sistemando un posto appena liberato?",
+      "rango": 227,
+      "primo": "G15-D-uso0",
+      "max": 0.597062349319458,
+      "margine": 0.02352738380432129
+     },
+     {
+      "q": "Dove ho messo il gioiello smarrito da un paziente dimesso?",
+      "rango": 38,
+      "primo": "G18-D-uso2",
+      "max": 0.6493741273880005,
+      "margine": 0.01021718978881836
+     },
+     {
+      "q": "Chi era venuta a ringraziarmi portandomi qualcosa di dolce?",
+      "rango": 51,
+      "primo": "G03-D-pranzo",
+      "max": 0.5410269498825073,
+      "margine": 0.0024277567863464355
+     },
+     {
+      "q": "Come ho gestito il dono della familiare di un ex ricoverato?",
+      "rango": 10,
+      "primo": "G24-D-uso1",
+      "max": 0.6153765916824341,
+      "margine": 0.035861849784851074
+     },
+     {
+      "q": "Quando si fa l'incontro del reparto che hanno rimandato?",
+      "rango": 56,
+      "primo": "G16-C-888",
+      "max": 0.5922361612319946,
+      "margine": 0.0037790536880493164
+     },
+     {
+      "q": "Cosa mi ha comunicato la collega sull'appuntamento con tutto il turno?",
+      "rango": 2,
+      "primo": "G11-D-uso3",
+      "max": 0.6632146835327148,
+      "margine": 0.0530475378036499
+     },
+     {
+      "q": "Cosa diceva la convocazione per l'operazione all'occhio di mio padre?",
+      "rango": 25,
+      "primo": "G09-B-199",
+      "max": 0.630776584148407,
+      "margine": 0.015083849430084229
+     },
+     {
+      "q": "Chi accompagna papà alla visita prima dell'intervento, visto che non potrà mettersi al volante?",
+      "rango": 5,
+      "primo": "G18-C-983",
+      "max": 0.6217856407165527,
+      "margine": 0.0016060471534729004
+     },
+     {
+      "q": "Com'era il rompicapo con i numeri proposto dal mio coinquilino?",
+      "rango": 93,
+      "primo": "G18-D-uso2",
+      "max": 0.5985705256462097,
+      "margine": 0.015583455562591553
+     },
+     {
+      "q": "Qual era la sequenza giusta nel gioco di logica di quella sera?",
+      "rango": 108,
+      "primo": "G18-D-uso2",
+      "max": 0.5737602114677429,
+      "margine": 0.030331194400787354
+     }
+    ],
+    "altre": [
+     {
+      "q": "Cosa è successo quando è scattato l'allarme antincendio in reparto?",
+      "tipo": "mai",
+      "primo": "G16-D-uso4",
+      "max": 0.5618709325790405,
+      "margine": 0.0028020739555358887
+     },
+     {
+      "q": "Chi mi ha regalato un mazzo di fiori al bancone?",
+      "tipo": "mai",
+      "primo": "G22-D-uso5",
+      "max": 0.6352729797363281,
+      "margine": 0.05174362659454346
+     },
+     {
+      "q": "Dove ho trovato il portafoglio del paziente del letto 12?",
+      "tipo": "mai",
+      "primo": "G21-B-492",
+      "max": 0.5994426012039185,
+      "margine": 0.0033212900161743164
+     },
+     {
+      "q": "Cosa ha detto mamma sull'intervento al ginocchio di papà?",
+      "tipo": "mai",
+      "primo": "G07-D-abitudine3",
+      "max": 0.573743462562561,
+      "margine": 0.0
+     },
+     {
+      "q": "Chi ha vinto a scacchi tra Tommaso e Nicola?",
+      "tipo": "mai",
+      "primo": "G08-D-cena",
+      "max": 0.6712957620620728,
+      "margine": 0.0
+     },
+     {
+      "q": "Come mai è caduta la flebo del letto 23?",
+      "tipo": "mai",
+      "primo": "G13-D-uso2",
+      "max": 0.606342077255249,
+      "margine": 0.029818177223205566
+     },
+     {
+      "q": "Cosa ho fatto quando è mancata la corrente in guardiola?",
+      "tipo": "mai",
+      "primo": "G09-C-269",
+      "max": 0.6550676822662354,
+      "margine": 0.07631433010101318
+     },
+     {
+      "q": "Come ho calmato la lite tra due pazienti della stanza 6?",
+      "tipo": "mai",
+      "primo": "G03-D-lavoro",
+      "max": 0.6957722902297974,
+      "margine": 0.0
+     },
+     {
+      "q": "Perché il primario ha annullato la riunione di venerdì?",
+      "tipo": "mai",
+      "primo": "G01-D-cena",
+      "max": 0.6516745686531067,
+      "margine": 0.0
+     },
+     {
+      "q": "Che cosa ha rotto Nicola in cucina?",
+      "tipo": "mai",
+      "primo": "G17-D-uso5",
+      "max": 0.5925755500793457,
+      "margine": 0.017859697341918945
+     },
+     {
+      "q": "Come si dice grazie in giapponese?",
+      "tipo": "fuori",
+      "primo": "G03-D-abitudine0",
+      "max": 0.5890345573425293,
+      "margine": 0.0
+     },
+     {
+      "q": "Qual è il pianeta più grande del sistema solare?",
+      "tipo": "fuori",
+      "primo": "G14-E-429",
+      "max": 0.5554947853088379,
+      "margine": 0.0004937052726745605
+     },
+     {
+      "q": "Come funziona un motore a scoppio?",
+      "tipo": "fuori",
+      "primo": "G19-D-uso5",
+      "max": 0.5049793720245361,
+      "margine": 0.003762364387512207
+     },
+     {
+      "q": "Cosa significa PIL?",
+      "tipo": "fuori",
+      "primo": "G06-D-abitudine2",
+      "max": 0.5305204391479492,
+      "margine": 0.0
+     },
+     {
+      "q": "In che anno è caduto il muro di Berlino?",
+      "tipo": "fuori",
+      "primo": "G11-D-uso3",
+      "max": 0.5727989673614502,
+      "margine": 0.010105252265930176
+     }
+    ],
+    "top1": 0.0,
+    "top3": 0.07142857142857142
+   }
+  },
+  "T-EMBc": {
+   "g8": {
+    "vere": [
+     {
+      "q": "Cosa è successo quando ho provato a scaldare casa per la prima volta quest'anno?",
+      "rango": 219,
+      "primo": "G24-D-abitudine0",
+      "max": 0.20874345302581787,
+      "margine": 0.0307910293340683
+     },
+     {
+      "q": "Che errore mostrava l'apparecchio dell'acqua calda e chi ho chiamato?",
+      "rango": 1,
+      "primo": "G08-A-788",
+      "max": 0.2237749993801117,
+      "margine": 9.590387344360352e-05
+     },
+     {
+      "q": "Quale locale al piano interrato è il nostro dopo che hanno sostituito i lucchetti?",
+      "rango": 160,
+      "primo": "G14-C-059",
+      "max": 0.2867799997329712,
+      "margine": 0.023099184036254883
+     },
+     {
+      "q": "Come riconosco la chiave giusta del ripostiglio giù in basso?",
+      "rango": 175,
+      "primo": "G24-D-abitudine0",
+      "max": 0.25586867332458496,
+      "margine": 0.001994997262954712
+     },
+     {
+      "q": "Di cosa mi ha parlato la vicina anziana mentre l'aiutavo con la spesa?",
+      "rango": 265,
+      "primo": "G18-C-406",
+      "max": 0.23266863822937012,
+      "margine": 0.05485549569129944
+     },
+     {
+      "q": "Che consiglio voleva la signora rimasta vedova un anno fa?",
+      "rango": 195,
+      "primo": "G11-E-146",
+      "max": 0.2881874442100525,
+      "margine": 0.11870887875556946
+     },
+     {
+      "q": "Che consegna devo ritirare io al posto del mio coinquilino?",
+      "rango": 79,
+      "primo": "G24-D-abitudine0",
+      "max": 0.19202333688735962,
+      "margine": 0.01848486065864563
+     },
+     {
+      "q": "Quando arriva il pacco con lo schermo per il computer?",
+      "rango": 1,
+      "primo": "G08-C-561",
+      "max": 0.22180838882923126,
+      "margine": 0.037166476249694824
+     },
+     {
+      "q": "Come ci siamo divisi le faccende domestiche?",
+      "rango": 38,
+      "primo": "G20-D-uso1",
+      "max": 0.25874054431915283,
+      "margine": 0.06169164180755615
+     },
+     {
+      "q": "Chi pulisce cosa in casa secondo il nuovo accordo?",
+      "rango": 37,
+      "primo": "G12-D-238",
+      "max": 0.1643112599849701,
+      "margine": 6.660819053649902e-05
+     },
+     {
+      "q": "Chi era l'assassino del film poliziesco secondo il mio ragionamento?",
+      "rango": 35,
+      "primo": "G13-D-uso0",
+      "max": 0.2009524255990982,
+      "margine": 0.01027911901473999
+     },
+     {
+      "q": "Su cosa discutevo con la mia amica a proposito del film visto?",
+      "rango": 61,
+      "primo": "G24-D-abitudine0",
+      "max": 0.20648548007011414,
+      "margine": 0.010354310274124146
+     }
+    ],
+    "altre": [
+     {
+      "q": "Cosa ha detto l'idraulico sulla lavatrice rotta?",
+      "tipo": "mai",
+      "primo": "G17-D-uso1",
+      "max": 0.29986366629600525,
+      "margine": 0.0553932785987854
+     },
+     {
+      "q": "Chi ha suonato al citofono in piena notte?",
+      "tipo": "mai",
+      "primo": "G20-B-972",
+      "max": 0.21305494010448456,
+      "margine": 0.01763707399368286
+     },
+     {
+      "q": "Che regalo mi ha portato Tommaso da Milano?",
+      "tipo": "mai",
+      "primo": "G08-C-561",
+      "max": 0.2664644122123718,
+      "margine": 0.0019202232360839844
+     },
+     {
+      "q": "Cosa abbiamo cucinato insieme alla signora Ines?",
+      "tipo": "mai",
+      "primo": "G10-D-uso2",
+      "max": 0.16928358376026154,
+      "margine": 0.005011126399040222
+     },
+     {
+      "q": "Chi ha vinto la partita a carte con Sara?",
+      "tipo": "mai",
+      "primo": "G17-D-uso2",
+      "max": 0.24040156602859497,
+      "margine": 0.04961055517196655
+     },
+     {
+      "q": "Dove ho perso le chiavi della macchina?",
+      "tipo": "mai",
+      "primo": "G11-D-uso2",
+      "max": 0.2263876348733902,
+      "margine": 0.0066077858209609985
+     },
+     {
+      "q": "Cosa c'era nel pacco arrivato per errore al vicino?",
+      "tipo": "mai",
+      "primo": "G18-D-uso2",
+      "max": 0.21741950511932373,
+      "margine": 0.03644287586212158
+     },
+     {
+      "q": "Quanto costava la caldaia nuova che ha comprato Bertola?",
+      "tipo": "mai",
+      "primo": "G12-D-uso1",
+      "max": 0.2691945731639862,
+      "margine": 0.023970037698745728
+     },
+     {
+      "q": "Come è finito il litigio con Bertola sull'affitto?",
+      "tipo": "mai",
+      "primo": "G12-D-uso1",
+      "max": 0.2137874960899353,
+      "margine": 0.007860183715820312
+     },
+     {
+      "q": "Che film abbiamo visto al cinema con Chiara?",
+      "tipo": "mai",
+      "primo": "G14-D-uso1",
+      "max": 0.2548328638076782,
+      "margine": 0.05669085681438446
+     },
+     {
+      "q": "Qual è la capitale dell'Australia?",
+      "tipo": "fuori",
+      "primo": "G23-D-uso9",
+      "max": 0.20339180529117584,
+      "margine": 0.027605846524238586
+     },
+     {
+      "q": "Come si calcola l'area di un cerchio?",
+      "tipo": "fuori",
+      "primo": "G13-D-colazione",
+      "max": 0.3176480531692505,
+      "margine": 0.08826103806495667
+     },
+     {
+      "q": "Chi ha scritto I promessi sposi?",
+      "tipo": "fuori",
+      "primo": "G17-D-uso0",
+      "max": 0.3079829216003418,
+      "margine": 0.08272793889045715
+     },
+     {
+      "q": "Cos'è la fotosintesi?",
+      "tipo": "fuori",
+      "primo": "G22-D-uso2",
+      "max": 0.3609796166419983,
+      "margine": 0.02554851770401001
+     },
+     {
+      "q": "Quanti giocatori ha una squadra di calcio?",
+      "tipo": "fuori",
+      "primo": "G13-C-542",
+      "max": 0.2608600854873657,
+      "margine": 0.07786862552165985
+     }
+    ],
+    "top1": 0.16666666666666666,
+    "top3": 0.16666666666666666
+   },
+   "g9": {
+    "vere": [
+     {
+      "q": "Dove tengo adesso il materiale per misurare lo zucchero nel sangue?",
+      "rango": 61,
+      "primo": "G22-D-uso9",
+      "max": 0.20615556836128235,
+      "margine": 0.0010957717895507812
+     },
+     {
+      "q": "Cos'era cambiato per preparare il controllo delle glicemie?",
+      "rango": 37,
+      "primo": "G11-D-uso1",
+      "max": 0.24777448177337646,
+      "margine": 0.03222733736038208
+     },
+     {
+      "q": "Ti ricordi l'infiltrazione che bagnava un paziente in reparto?",
+      "rango": 117,
+      "primo": "G14-D-uso0",
+      "max": 0.1775122731924057,
+      "margine": 0.009012535214424133
+     },
+     {
+      "q": "Come avevo risolto il trasloco d'urgenza di due ricoverati per il guasto idraulico?",
+      "rango": 98,
+      "primo": "G07-D-cena",
+      "max": 0.21783414483070374,
+      "margine": 0.015490740537643433
+     },
+     {
+      "q": "Cosa ho trovato sul pavimento sistemando un posto appena liberato?",
+      "rango": 222,
+      "primo": "G24-D-abitudine0",
+      "max": 0.20351460576057434,
+      "margine": 0.0006029009819030762
+     },
+     {
+      "q": "Dove ho messo il gioiello smarrito da un paziente dimesso?",
+      "rango": 103,
+      "primo": "G18-D-uso2",
+      "max": 0.2572004795074463,
+      "margine": 0.03157356381416321
+     },
+     {
+      "q": "Chi era venuta a ringraziarmi portandomi qualcosa di dolce?",
+      "rango": 79,
+      "primo": "G03-D-pranzo",
+      "max": 0.18108327686786652,
+      "margine": 0.016078278422355652
+     },
+     {
+      "q": "Come ho gestito il dono della familiare di un ex ricoverato?",
+      "rango": 11,
+      "primo": "G24-D-uso1",
+      "max": 0.23458649218082428,
+      "margine": 0.031980231404304504
+     },
+     {
+      "q": "Quando si fa l'incontro del reparto che hanno rimandato?",
+      "rango": 97,
+      "primo": "G22-D-uso9",
+      "max": 0.20642821490764618,
+      "margine": 0.017281726002693176
+     },
+     {
+      "q": "Cosa mi ha comunicato la collega sull'appuntamento con tutto il turno?",
+      "rango": 3,
+      "primo": "G11-D-uso3",
+      "max": 0.2680642306804657,
+      "margine": 0.060945093631744385
+     },
+     {
+      "q": "Cosa diceva la convocazione per l'operazione all'occhio di mio padre?",
+      "rango": 34,
+      "primo": "G09-B-199",
+      "max": 0.19011056423187256,
+      "margine": 0.004382923245429993
+     },
+     {
+      "q": "Chi accompagna papà alla visita prima dell'intervento, visto che non potrà mettersi al volante?",
+      "rango": 1,
+      "primo": "G09-A-661",
+      "max": 0.23949460685253143,
+      "margine": 0.03436592221260071
+     },
+     {
+      "q": "Com'era il rompicapo con i numeri proposto dal mio coinquilino?",
+      "rango": 91,
+      "primo": "G18-D-uso2",
+      "max": 0.2482376992702484,
+      "margine": 0.018104135990142822
+     },
+     {
+      "q": "Qual era la sequenza giusta nel gioco di logica di quella sera?",
+      "rango": 88,
+      "primo": "G18-D-uso2",
+      "max": 0.21648767590522766,
+      "margine": 0.04044415056705475
+     }
+    ],
+    "altre": [
+     {
+      "q": "Cosa è successo quando è scattato l'allarme antincendio in reparto?",
+      "tipo": "mai",
+      "primo": "G21-C-249",
+      "max": 0.18142029643058777,
+      "margine": 0.0005088448524475098
+     },
+     {
+      "q": "Chi mi ha regalato un mazzo di fiori al bancone?",
+      "tipo": "mai",
+      "primo": "G22-D-uso5",
+      "max": 0.24892745912075043,
+      "margine": 0.048047199845314026
+     },
+     {
+      "q": "Dove ho trovato il portafoglio del paziente del letto 12?",
+      "tipo": "mai",
+      "primo": "G21-B-492",
+      "max": 0.18557575345039368,
+      "margine": 0.004535943269729614
+     },
+     {
+      "q": "Cosa ha detto mamma sull'intervento al ginocchio di papà?",
+      "tipo": "mai",
+      "primo": "G07-D-abitudine3",
+      "max": 0.21266978979110718,
+      "margine": 0.013033464550971985
+     },
+     {
+      "q": "Chi ha vinto a scacchi tra Tommaso e Nicola?",
+      "tipo": "mai",
+      "primo": "G11-D-cena",
+      "max": 0.2970980107784271,
+      "margine": 0.0031149685382843018
+     },
+     {
+      "q": "Come mai è caduta la flebo del letto 23?",
+      "tipo": "mai",
+      "primo": "G10-D-abitudine0",
+      "max": 0.21909472346305847,
+      "margine": 0.01757565140724182
+     },
+     {
+      "q": "Cosa ho fatto quando è mancata la corrente in guardiola?",
+      "tipo": "mai",
+      "primo": "G09-C-269",
+      "max": 0.31269025802612305,
+      "margine": 0.07291454076766968
+     },
+     {
+      "q": "Come ho calmato la lite tra due pazienti della stanza 6?",
+      "tipo": "mai",
+      "primo": "G09-D-lavoro",
+      "max": 0.32619571685791016,
+      "margine": 0.007135212421417236
+     },
+     {
+      "q": "Perché il primario ha annullato la riunione di venerdì?",
+      "tipo": "mai",
+      "primo": "G12-D-cena",
+      "max": 0.28673940896987915,
+      "margine": 0.0068822503089904785
+     },
+     {
+      "q": "Che cosa ha rotto Nicola in cucina?",
+      "tipo": "mai",
+      "primo": "G17-D-uso5",
+      "max": 0.18959340453147888,
+      "margine": 0.02361157536506653
+     },
+     {
+      "q": "Come si dice grazie in giapponese?",
+      "tipo": "fuori",
+      "primo": "G10-D-abitudine0",
+      "max": 0.20160840451717377,
+      "margine": 0.005522534251213074
+     },
+     {
+      "q": "Qual è il pianeta più grande del sistema solare?",
+      "tipo": "fuori",
+      "primo": "G22-D-uso8",
+      "max": 0.17298030853271484,
+      "margine": 0.00413939356803894
+     },
+     {
+      "q": "Come funziona un motore a scoppio?",
+      "tipo": "fuori",
+      "primo": "G24-D-abitudine0",
+      "max": 0.2072892189025879,
+      "margine": 0.038679420948028564
+     },
+     {
+      "q": "Cosa significa PIL?",
+      "tipo": "fuori",
+      "primo": "G09-C-269",
+      "max": 0.17555949091911316,
+      "margine": 0.01395416259765625
+     },
+     {
+      "q": "In che anno è caduto il muro di Berlino?",
+      "tipo": "fuori",
+      "primo": "G18-A-070",
+      "max": 0.17458775639533997,
+      "margine": 0.022503137588500977
+     }
+    ],
+    "top1": 0.07142857142857142,
+    "top3": 0.14285714285714285
+   }
+  },
+  "T-RRF": {
+   "g8": {
+    "vere": [
+     {
+      "q": "Cosa è successo quando ho provato a scaldare casa per la prima volta quest'anno?",
+      "rango": 81,
+      "primo": "G07-D-pranzo",
+      "max": 0.03128054740957967,
+      "margine": 0.0004821584022354358
+     },
+     {
+      "q": "Che errore mostrava l'apparecchio dell'acqua calda e chi ho chiamato?",
+      "rango": 5,
+      "primo": "G19-D-uso1",
+      "max": 0.03076923076923077,
+      "margine": 0.00021885763490241128
+     },
+     {
+      "q": "Quale locale al piano interrato è il nostro dopo che hanno sostituito i lucchetti?",
+      "rango": 96,
+      "primo": "G10-C-009",
+      "max": 0.031754032258064516,
+      "margine": 0.00043521650078533897
+     },
+     {
+      "q": "Come riconosco la chiave giusta del ripostiglio giù in basso?",
+      "rango": 90,
+      "primo": "G13-D-uso1",
+      "max": 0.03278688524590164,
+      "margine": 0.0015063378363219734
+     },
+     {
+      "q": "Di cosa mi ha parlato la vicina anziana mentre l'aiutavo con la spesa?",
+      "rango": 38,
+      "primo": "G18-C-406",
+      "max": 0.03278688524590164,
+      "margine": 0.003077378203648118
+     },
+     {
+      "q": "Che consiglio voleva la signora rimasta vedova un anno fa?",
+      "rango": 20,
+      "primo": "G14-D-uso1",
+      "max": 0.03047794966520434,
+      "margine": 6.320312142554102e-05
+     },
+     {
+      "q": "Che consegna devo ritirare io al posto del mio coinquilino?",
+      "rango": 62,
+      "primo": "G17-D-uso7",
+      "max": 0.02715098147128967,
+      "margine": 0.0007575388483388526
+     },
+     {
+      "q": "Quando arriva il pacco con lo schermo per il computer?",
+      "rango": 5,
+      "primo": "G15-D-uso1",
+      "max": 0.030679156908665108,
+      "margine": 0.0007216339933957122
+     },
+     {
+      "q": "Come ci siamo divisi le faccende domestiche?",
+      "rango": 11,
+      "primo": "G02-D-cena",
+      "max": 0.02667140825035562,
+      "margine": 0.0008638824428298109
+     },
+     {
+      "q": "Chi pulisce cosa in casa secondo il nuovo accordo?",
+      "rango": 20,
+      "primo": "G14-C-041",
+      "max": 0.03252247488101534,
+      "margine": 0.00025601638504864355
+     },
+     {
+      "q": "Chi era l'assassino del film poliziesco secondo il mio ragionamento?",
+      "rango": 3,
+      "primo": "G11-E-146",
+      "max": 0.032266458495966696,
+      "margine": 0.0028292290587372607
+     },
+     {
+      "q": "Su cosa discutevo con la mia amica a proposito del film visto?",
+      "rango": 3,
+      "primo": "G03-D-abitudine0",
+      "max": 0.028531243721117136,
+      "margine": 0.00328580192588572
+     }
+    ],
+    "altre": [
+     {
+      "q": "Cosa ha detto l'idraulico sulla lavatrice rotta?",
+      "tipo": "mai",
+      "primo": "G17-D-uso1",
+      "max": 0.03252247488101534,
+      "margine": 0.00025601638504864355
+     },
+     {
+      "q": "Chi ha suonato al citofono in piena notte?",
+      "tipo": "mai",
+      "primo": "G16-C-200",
+      "max": 0.029827662395050816,
+      "margine": 0.001456034023422443
+     },
+     {
+      "q": "Che regalo mi ha portato Tommaso da Milano?",
+      "tipo": "mai",
+      "primo": "G08-C-561",
+      "max": 0.03278688524590164,
+      "margine": 0.003144339474323611
+     },
+     {
+      "q": "Cosa abbiamo cucinato insieme alla signora Ines?",
+      "tipo": "mai",
+      "primo": "G10-D-uso2",
+      "max": 0.02964254577157803,
+      "margine": 0.0018966598167368537
+     },
+     {
+      "q": "Chi ha vinto la partita a carte con Sara?",
+      "tipo": "mai",
+      "primo": "G21-D-uso3",
+      "max": 0.029857397504456328,
+      "margine": 0.0012626262626262638
+     },
+     {
+      "q": "Dove ho perso le chiavi della macchina?",
+      "tipo": "mai",
+      "primo": "G19-D-uso0",
+      "max": 0.032266458495966696,
+      "margine": 8.393979837664767e-06
+     },
+     {
+      "q": "Cosa c'era nel pacco arrivato per errore al vicino?",
+      "tipo": "mai",
+      "primo": "G19-B-357",
+      "max": 0.02967032967032967,
+      "margine": 0.002809374614149894
+     },
+     {
+      "q": "Quanto costava la caldaia nuova che ha comprato Bertola?",
+      "tipo": "mai",
+      "primo": "G12-D-uso1",
+      "max": 0.032018442622950824,
+      "margine": 0.0005204267499349519
+     },
+     {
+      "q": "Come è finito il litigio con Bertola sull'affitto?",
+      "tipo": "mai",
+      "primo": "G17-D-uso3",
+      "max": 0.032018442622950824,
+      "margine": 0.0002644103648863083
+     },
+     {
+      "q": "Che film abbiamo visto al cinema con Chiara?",
+      "tipo": "mai",
+      "primo": "G14-D-uso1",
+      "max": 0.03177805800756621,
+      "margine": 2.4025749501693783e-05
+     },
+     {
+      "q": "Qual è la capitale dell'Australia?",
+      "tipo": "fuori",
+      "primo": "G19-D-uso1",
+      "max": 0.03252247488101534,
+      "margine": 0.00025601638504864355
+     },
+     {
+      "q": "Come si calcola l'area di un cerchio?",
+      "tipo": "fuori",
+      "primo": "G11-D-uso2",
+      "max": 0.02889344262295082,
+      "margine": 0.0016712204007285972
+     },
+     {
+      "q": "Chi ha scritto I promessi sposi?",
+      "tipo": "fuori",
+      "primo": "G03-D-abitudine0",
+      "max": 0.02878726010616578,
+      "margine": 0.004342815661721334
+     },
+     {
+      "q": "Cos'è la fotosintesi?",
+      "tipo": "fuori",
+      "primo": "G03-D-abitudine0",
+      "max": 0.027598020555767037,
+      "margine": 0.001400656364188766
+     },
+     {
+      "q": "Quanti giocatori ha una squadra di calcio?",
+      "tipo": "fuori",
+      "primo": "G09-B-199",
+      "max": 0.02946236559139785,
+      "margine": 0.0031284585345992266
+     }
+    ],
+    "top1": 0.0,
+    "top3": 0.16666666666666666
+   },
+   "g9": {
+    "vere": [
+     {
+      "q": "Dove tengo adesso il materiale per misurare lo zucchero nel sangue?",
+      "rango": 38,
+      "primo": "G10-D-989",
+      "max": 0.03200204813108039,
+      "margine": 0.0014516749967520282
+     },
+     {
+      "q": "Cos'era cambiato per preparare il controllo delle glicemie?",
+      "rango": 32,
+      "primo": "G01-D-lavoro",
+      "max": 0.0315136476426799,
+      "margine": 0.00023310023310023353
+     },
+     {
+      "q": "Ti ricordi l'infiltrazione che bagnava un paziente in reparto?",
+      "rango": 16,
+      "primo": "G01-D-cena",
+      "max": 0.027346637102734665,
+      "margine": 0.00136822954537974
+     },
+     {
+      "q": "Come avevo risolto il trasloco d'urgenza di due ricoverati per il guasto idraulico?",
+      "rango": 17,
+      "primo": "G20-D-uso1",
+      "max": 0.028438886647841874,
+      "margine": 0.0009591200376404818
+     },
+     {
+      "q": "Cosa ho trovato sul pavimento sistemando un posto appena liberato?",
+      "rango": 23,
+      "primo": "G15-D-uso0",
+      "max": 0.03252247488101534,
+      "margine": 0.003308519437551699
+     },
+     {
+      "q": "Dove ho messo il gioiello smarrito da un paziente dimesso?",
+      "rango": 4,
+      "primo": "G03-D-abitudine0",
+      "max": 0.027730294396961064,
+      "margine": 0.0003049212626327069
+     },
+     {
+      "q": "Chi era venuta a ringraziarmi portandomi qualcosa di dolce?",
+      "rango": 5,
+      "primo": "G03-D-pranzo",
+      "max": 0.029051670471052088,
+      "margine": 0.0027619879313695514
+     },
+     {
+      "q": "Come ho gestito il dono della familiare di un ex ricoverato?",
+      "rango": 7,
+      "primo": "G03-D-pranzo",
+      "max": 0.02946236559139785,
+      "margine": 0.0031990677190574246
+     },
+     {
+      "q": "Quando si fa l'incontro del reparto che hanno rimandato?",
+      "rango": 4,
+      "primo": "G09-A-493",
+      "max": 0.029418126757516764,
+      "margine": 0.0015920398009950237
+     },
+     {
+      "q": "Cosa mi ha comunicato la collega sull'appuntamento con tutto il turno?",
+      "rango": 2,
+      "primo": "G11-D-uso3",
+      "max": 0.031544957774465976,
+      "margine": 3.131013178607478e-05
+     },
+     {
+      "q": "Cosa diceva la convocazione per l'operazione all'occhio di mio padre?",
+      "rango": 27,
+      "primo": "G18-C-983",
+      "max": 0.03177805800756621,
+      "margine": 0.0002644103648863083
+     },
+     {
+      "q": "Chi accompagna papà alla visita prima dell'intervento, visto che non potrà mettersi al volante?",
+      "rango": 1,
+      "primo": "G09-A-661",
+      "max": 0.0315136476426799,
+      "margine": 1.5631769664029016e-05
+     },
+     {
+      "q": "Com'era il rompicapo con i numeri proposto dal mio coinquilino?",
+      "rango": 65,
+      "primo": "G17-D-895",
+      "max": 0.031099324975891997,
+      "margine": 0.0005489518415636371
+     },
+     {
+      "q": "Qual era la sequenza giusta nel gioco di logica di quella sera?",
+      "rango": 7,
+      "primo": "G18-D-uso2",
+      "max": 0.03278688524590164,
+      "margine": 0.005550233009249405
+     }
+    ],
+    "altre": [
+     {
+      "q": "Cosa è successo quando è scattato l'allarme antincendio in reparto?",
+      "tipo": "mai",
+      "primo": "G02-D-lavoro",
+      "max": 0.027809742999616416,
+      "margine": 0.0010240287139021281
+     },
+     {
+      "q": "Chi mi ha regalato un mazzo di fiori al bancone?",
+      "tipo": "mai",
+      "primo": "G02-D-589",
+      "max": 0.032266458495966696,
+      "margine": 0.004061330290838491
+     },
+     {
+      "q": "Dove ho trovato il portafoglio del paziente del letto 12?",
+      "tipo": "mai",
+      "primo": "G13-D-uso2",
+      "max": 0.028438886647841874,
+      "margine": 0.0003996709615673652
+     },
+     {
+      "q": "Cosa ha detto mamma sull'intervento al ginocchio di papà?",
+      "tipo": "mai",
+      "primo": "G07-D-abitudine3",
+      "max": 0.03252247488101534,
+      "margine": 0.0005204267499349519
+     },
+     {
+      "q": "Chi ha vinto a scacchi tra Tommaso e Nicola?",
+      "tipo": "mai",
+      "primo": "G08-D-cena",
+      "max": 0.032266458495966696,
+      "margine": 0.0005124262379021804
+     },
+     {
+      "q": "Come mai è caduta la flebo del letto 23?",
+      "tipo": "mai",
+      "primo": "G13-D-uso2",
+      "max": 0.032266458495966696,
+      "margine": 0.0009476427386875194
+     },
+     {
+      "q": "Cosa ho fatto quando è mancata la corrente in guardiola?",
+      "tipo": "mai",
+      "primo": "G09-C-269",
+      "max": 0.03252247488101534,
+      "margine": 0.000768442622950824
+     },
+     {
+      "q": "Come ho calmato la lite tra due pazienti della stanza 6?",
+      "tipo": "mai",
+      "primo": "G03-D-lavoro",
+      "max": 0.032018442622950824,
+      "margine": 1.639449187043618e-05
+     },
+     {
+      "q": "Perché il primario ha annullato la riunione di venerdì?",
+      "tipo": "mai",
+      "primo": "G11-D-uso3",
+      "max": 0.03028233151183971,
+      "margine": 0.0006397857402616787
+     },
+     {
+      "q": "Che cosa ha rotto Nicola in cucina?",
+      "tipo": "mai",
+      "primo": "G08-D-cena",
+      "max": 0.03036576949620428,
+      "margine": 0.0004550552104899963
+     },
+     {
+      "q": "Come si dice grazie in giapponese?",
+      "tipo": "fuori",
+      "primo": "G16-B-431",
+      "max": 0.027984344422700584,
+      "margine": 0.0005946385403476431
+     },
+     {
+      "q": "Qual è il pianeta più grande del sistema solare?",
+      "tipo": "fuori",
+      "primo": "G11-A-566",
+      "max": 0.030621785881252923,
+      "margine": 0.0033995636590306993
+     },
+     {
+      "q": "Come funziona un motore a scoppio?",
+      "tipo": "fuori",
+      "primo": "G20-C-749",
+      "max": 0.03021353930031804,
+      "margine": 0.001728690815469551
+     },
+     {
+      "q": "Cosa significa PIL?",
+      "tipo": "fuori",
+      "primo": "G02-D-589",
+      "max": 0.031009615384615385,
+      "margine": 0.002988265784920379
+     },
+     {
+      "q": "In che anno è caduto il muro di Berlino?",
+      "tipo": "fuori",
+      "primo": "G19-A-218",
+      "max": 0.029030910609857977,
+      "margine": 0.0013380152699038125
+     }
+    ],
+    "top1": 0.07142857142857142,
+    "top3": 0.14285714285714285
+   }
+  },
+  "T-RRFc": {
+   "g8": {
+    "vere": [
+     {
+      "q": "Cosa è successo quando ho provato a scaldare casa per la prima volta quest'anno?",
+      "rango": 86,
+      "primo": "G20-D-pranzo",
+      "max": 0.030776515151515152,
+      "margine": 0.00044563279857397567
+     },
+     {
+      "q": "Che errore mostrava l'apparecchio dell'acqua calda e chi ho chiamato?",
+      "rango": 5,
+      "primo": "G21-B-818",
+      "max": 0.029910714285714284,
+      "margine": 5.331678125795533e-05
+     },
+     {
+      "q": "Quale locale al piano interrato è il nostro dopo che hanno sostituito i lucchetti?",
+      "rango": 93,
+      "primo": "G10-C-009",
+      "max": 0.031754032258064516,
+      "margine": 0.00043521650078533897
+     },
+     {
+      "q": "Come riconosco la chiave giusta del ripostiglio giù in basso?",
+      "rango": 95,
+      "primo": "G13-D-uso1",
+      "max": 0.03177805800756621,
+      "margine": 0.0010015428560510575
+     },
+     {
+      "q": "Di cosa mi ha parlato la vicina anziana mentre l'aiutavo con la spesa?",
+      "rango": 42,
+      "primo": "G18-C-406",
+      "max": 0.03278688524590164,
+      "margine": 0.0019884962385574093
+     },
+     {
+      "q": "Che consiglio voleva la signora rimasta vedova un anno fa?",
+      "rango": 22,
+      "primo": "G11-D-uso2",
+      "max": 0.029571646010002173,
+      "margine": 0.00010928041860432114
+     },
+     {
+      "q": "Che consegna devo ritirare io al posto del mio coinquilino?",
+      "rango": 70,
+      "primo": "G17-D-uso7",
+      "max": 0.026838432635534086,
+      "margine": 0.000965416762518212
+     },
+     {
+      "q": "Quando arriva il pacco con lo schermo per il computer?",
+      "rango": 5,
+      "primo": "G20-C-749",
+      "max": 0.03149801587301587,
+      "margine": 0.001020066207811532
+     },
+     {
+      "q": "Come ci siamo divisi le faccende domestiche?",
+      "rango": 5,
+      "primo": "G01-D-cena",
+      "max": 0.028790389395194696,
+      "margine": 0.0004809795068374395
+     },
+     {
+      "q": "Chi pulisce cosa in casa secondo il nuovo accordo?",
+      "rango": 17,
+      "primo": "G16-C-590",
+      "max": 0.032266458495966696,
+      "margine": 0.0005124262379021804
+     },
+     {
+      "q": "Chi era l'assassino del film poliziesco secondo il mio ragionamento?",
+      "rango": 3,
+      "primo": "G11-E-146",
+      "max": 0.032266458495966696,
+      "margine": 0.004769264332105866
+     },
+     {
+      "q": "Su cosa discutevo con la mia amica a proposito del film visto?",
+      "rango": 3,
+      "primo": "G03-D-abitudine0",
+      "max": 0.02878726010616578,
+      "margine": 0.0029380471815593154
+     }
+    ],
+    "altre": [
+     {
+      "q": "Cosa ha detto l'idraulico sulla lavatrice rotta?",
+      "tipo": "mai",
+      "primo": "G17-D-uso1",
+      "max": 0.03252247488101534,
+      "margine": 0.0
+     },
+     {
+      "q": "Chi ha suonato al citofono in piena notte?",
+      "tipo": "mai",
+      "primo": "G22-D-uso9",
+      "max": 0.030886196246139225,
+      "margine": 0.0021682475281905034
+     },
+     {
+      "q": "Che regalo mi ha portato Tommaso da Milano?",
+      "tipo": "mai",
+      "primo": "G08-C-561",
+      "max": 0.03278688524590164,
+      "margine": 0.003144339474323611
+     },
+     {
+      "q": "Cosa abbiamo cucinato insieme alla signora Ines?",
+      "tipo": "mai",
+      "primo": "G10-D-uso2",
+      "max": 0.029906956136464335,
+      "margine": 0.0012134274429356426
+     },
+     {
+      "q": "Chi ha vinto la partita a carte con Sara?",
+      "tipo": "mai",
+      "primo": "G21-D-uso3",
+      "max": 0.029857397504456328,
+      "margine": 0.0016380016380016377
+     },
+     {
+      "q": "Dove ho perso le chiavi della macchina?",
+      "tipo": "mai",
+      "primo": "G11-D-uso2",
+      "max": 0.03252247488101534,
+      "margine": 0.0005204267499349519
+     },
+     {
+      "q": "Cosa c'era nel pacco arrivato per errore al vicino?",
+      "tipo": "mai",
+      "primo": "G19-B-357",
+      "max": 0.029273504273504274,
+      "margine": 0.0008279914529914535
+     },
+     {
+      "q": "Quanto costava la caldaia nuova che ha comprato Bertola?",
+      "tipo": "mai",
+      "primo": "G12-D-uso1",
+      "max": 0.032018442622950824,
+      "margine": 0.0007608113653195664
+     },
+     {
+      "q": "Come è finito il litigio con Bertola sull'affitto?",
+      "tipo": "mai",
+      "primo": "G12-D-uso1",
+      "max": 0.03177805800756621,
+      "margine": 2.4025749501693783e-05
+     },
+     {
+      "q": "Che film abbiamo visto al cinema con Chiara?",
+      "tipo": "mai",
+      "primo": "G14-D-uso1",
+      "max": 0.03177805800756621,
+      "margine": 2.4025749501693783e-05
+     },
+     {
+      "q": "Qual è la capitale dell'Australia?",
+      "tipo": "fuori",
+      "primo": "G23-D-uso9",
+      "max": 0.032266458495966696,
+      "margine": 0.0004884004884004867
+     },
+     {
+      "q": "Come si calcola l'area di un cerchio?",
+      "tipo": "fuori",
+      "primo": "G11-D-uso2",
+      "max": 0.028021349599695006,
+      "margine": 0.000618947197292604
+     },
+     {
+      "q": "Chi ha scritto I promessi sposi?",
+      "tipo": "fuori",
+      "primo": "G03-D-abitudine0",
+      "max": 0.028531243721117136,
+      "margine": 0.0035966585279510604
+     },
+     {
+      "q": "Cos'è la fotosintesi?",
+      "tipo": "fuori",
+      "primo": "G03-D-abitudine0",
+      "max": 0.027598020555767037,
+      "margine": 0.0016807684090066922
+     },
+     {
+      "q": "Quanti giocatori ha una squadra di calcio?",
+      "tipo": "fuori",
+      "primo": "G09-B-199",
+      "max": 0.03021353930031804,
+      "margine": 0.003718974082926735
+     }
+    ],
+    "top1": 0.0,
+    "top3": 0.16666666666666666
+   },
+   "g9": {
+    "vere": [
+     {
+      "q": "Dove tengo adesso il materiale per misurare lo zucchero nel sangue?",
+      "rango": 45,
+      "primo": "G10-D-989",
+      "max": 0.0315136476426799,
+      "margine": 0.0013958940194914934
+     },
+     {
+      "q": "Cos'era cambiato per preparare il controllo delle glicemie?",
+      "rango": 38,
+      "primo": "G11-D-uso1",
+      "max": 0.031544957774465976,
+      "margine": 0.0002873265168347183
+     },
+     {
+      "q": "Ti ricordi l'infiltrazione che bagnava un paziente in reparto?",
+      "rango": 20,
+      "primo": "G11-B-065",
+      "max": 0.027272727272727275,
+      "margine": 0.00024076380240763834
+     },
+     {
+      "q": "Come avevo risolto il trasloco d'urgenza di due ricoverati per il guasto idraulico?",
+      "rango": 28,
+      "primo": "G20-D-uso1",
+      "max": 0.029211087420042643,
+      "margine": 0.0012048202833407212
+     },
+     {
+      "q": "Cosa ho trovato sul pavimento sistemando un posto appena liberato?",
+      "rango": 25,
+      "primo": "G15-D-uso0",
+      "max": 0.031754032258064516,
+      "margine": 0.002540076814600875
+     },
+     {
+      "q": "Dove ho messo il gioiello smarrito da un paziente dimesso?",
+      "rango": 10,
+      "primo": "G15-A-706",
+      "max": 0.02862400327131466,
+      "margine": 0.0001391547864661724
+     },
+     {
+      "q": "Chi era venuta a ringraziarmi portandomi qualcosa di dolce?",
+      "rango": 10,
+      "primo": "G03-D-pranzo",
+      "max": 0.029051670471052088,
+      "margine": 0.002284340340647145
+     },
+     {
+      "q": "Come ho gestito il dono della familiare di un ex ricoverato?",
+      "rango": 8,
+      "primo": "G03-D-pranzo",
+      "max": 0.027222222222222224,
+      "margine": 0.00045489209181728135
+     },
+     {
+      "q": "Quando si fa l'incontro del reparto che hanno rimandato?",
+      "rango": 9,
+      "primo": "G01-D-cena",
+      "max": 0.02632034632034632,
+      "margine": 0.00028386207490685086
+     },
+     {
+      "q": "Cosa mi ha comunicato la collega sull'appuntamento con tutto il turno?",
+      "rango": 2,
+      "primo": "G11-D-uso3",
+      "max": 0.031544957774465976,
+      "margine": 0.0002873265168347183
+     },
+     {
+      "q": "Cosa diceva la convocazione per l'operazione all'occhio di mio padre?",
+      "rango": 35,
+      "primo": "G18-C-983",
+      "max": 0.03252247488101534,
+      "margine": 0.0019435766550582913
+     },
+     {
+      "q": "Chi accompagna papà alla visita prima dell'intervento, visto che non potrà mettersi al volante?",
+      "rango": 1,
+      "primo": "G09-A-661",
+      "max": 0.03252247488101534,
+      "margine": 0.0014979438564843156
+     },
+     {
+      "q": "Com'era il rompicapo con i numeri proposto dal mio coinquilino?",
+      "rango": 65,
+      "primo": "G17-D-895",
+      "max": 0.031099324975891997,
+      "margine": 0.000981571352703589
+     },
+     {
+      "q": "Qual era la sequenza giusta nel gioco di logica di quella sera?",
+      "rango": 7,
+      "primo": "G18-D-uso2",
+      "max": 0.03278688524590164,
+      "margine": 0.005294216624200761
+     }
+    ],
+    "altre": [
+     {
+      "q": "Cosa è successo quando è scattato l'allarme antincendio in reparto?",
+      "tipo": "mai",
+      "primo": "G02-D-lavoro",
+      "max": 0.028283227848101264,
+      "margine": 0.0015291527240757496
+     },
+     {
+      "q": "Chi mi ha regalato un mazzo di fiori al bancone?",
+      "tipo": "mai",
+      "primo": "G02-D-589",
+      "max": 0.03252247488101534,
+      "margine": 0.0019863443448848023
+     },
+     {
+      "q": "Dove ho trovato il portafoglio del paziente del letto 12?",
+      "tipo": "mai",
+      "primo": "G21-D-uso0",
+      "max": 0.029411764705882353,
+      "margine": 0.00017574251211367742
+     },
+     {
+      "q": "Cosa ha detto mamma sull'intervento al ginocchio di papà?",
+      "tipo": "mai",
+      "primo": "G07-D-abitudine3",
+      "max": 0.03252247488101534,
+      "margine": 0.000768442622950824
+     },
+     {
+      "q": "Chi ha vinto a scacchi tra Tommaso e Nicola?",
+      "tipo": "mai",
+      "primo": "G11-D-cena",
+      "max": 0.03177805800756621,
+      "margine": 3.2026261534465195e-05
+     },
+     {
+      "q": "Come mai è caduta la flebo del letto 23?",
+      "tipo": "mai",
+      "primo": "G13-D-uso2",
+      "max": 0.03200204813108039,
+      "margine": 0.0014516749967520282
+     },
+     {
+      "q": "Cosa ho fatto quando è mancata la corrente in guardiola?",
+      "tipo": "mai",
+      "primo": "G09-C-269",
+      "max": 0.03252247488101534,
+      "margine": 0.002219444577985036
+     },
+     {
+      "q": "Come ho calmato la lite tra due pazienti della stanza 6?",
+      "tipo": "mai",
+      "primo": "G09-A-493",
+      "max": 0.03177805800756621,
+      "margine": 0.0
+     },
+     {
+      "q": "Perché il primario ha annullato la riunione di venerdì?",
+      "tipo": "mai",
+      "primo": "G11-D-uso3",
+      "max": 0.03047794966520434,
+      "margine": 0.0023007246360554866
+     },
+     {
+      "q": "Che cosa ha rotto Nicola in cucina?",
+      "tipo": "mai",
+      "primo": "G08-D-cena",
+      "max": 0.029957522915269395,
+      "margine": 0.000819009401755881
+     },
+     {
+      "q": "Come si dice grazie in giapponese?",
+      "tipo": "fuori",
+      "primo": "G16-B-431",
+      "max": 0.027984344422700584,
+      "margine": 0.0011233893665208092
+     },
+     {
+      "q": "Qual è il pianeta più grande del sistema solare?",
+      "tipo": "fuori",
+      "primo": "G11-A-566",
+      "max": 0.030621785881252923,
+      "margine": 0.0011594202898550718
+     },
+     {
+      "q": "Come funziona un motore a scoppio?",
+      "tipo": "fuori",
+      "primo": "G20-C-749",
+      "max": 0.030017921146953404,
+      "margine": 0.0017592146792917117
+     },
+     {
+      "q": "Cosa significa PIL?",
+      "tipo": "fuori",
+      "primo": "G02-D-589",
+      "max": 0.030090497737556562,
+      "margine": 0.00013297482228716642
+     },
+     {
+      "q": "In che anno è caduto il muro di Berlino?",
+      "tipo": "fuori",
+      "primo": "G02-D-lavoro",
+      "max": 0.02886002886002886,
+      "margine": 0.0010822510822510838
+     }
+    ],
+    "top1": 0.07142857142857142,
+    "top3": 0.14285714285714285
+   }
+  }
+ }
+}

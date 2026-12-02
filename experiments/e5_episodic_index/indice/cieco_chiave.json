@@ -1,0 +1,277 @@
+[
+{
+"id": 0,
+"gruppo": "VERI",
+"q": "Su cosa discutevo con la mia amica a proposito del film visto?"
+},
+{
+"id": 1,
+"gruppo": "VERI",
+"q": "Di cosa mi ha parlato la vicina anziana mentre l'aiutavo con la spesa?"
+},
+{
+"id": 2,
+"gruppo": "VERI",
+"q": "Dove carico il credito per l'espresso?"
+},
+{
+"id": 3,
+"gruppo": "VERI",
+"q": "Cosa mi ha comunicato la collega sull'appuntamento con tutto il turno?"
+},
+{
+"id": 4,
+"gruppo": "VERI",
+"q": "Com'era il rompicapo con i numeri proposto dal mio coinquilino?"
+},
+{
+"id": 5,
+"gruppo": "VERI",
+"q": "Che errore mostrava l'apparecchio dell'acqua calda e chi ho chiamato?"
+},
+{
+"id": 6,
+"gruppo": "VICINI",
+"q": "Perché hanno chiuso il bar dell'ospedale?"
+},
+{
+"id": 7,
+"gruppo": "VUOTI",
+"q": "Chi ha vinto la lotteria del reparto?"
+},
+{
+"id": 8,
+"gruppo": "VICINI",
+"q": "Chi ha vinto la partita a carte con Sara?"
+},
+{
+"id": 9,
+"gruppo": "VERI",
+"q": "Cosa è successo quando ho provato a scaldare casa per la prima volta quest'anno?"
+},
+{
+"id": 10,
+"gruppo": "VUOTI",
+"q": "Chi mi ha regalato un mazzo di fiori al bancone?"
+},
+{
+"id": 11,
+"gruppo": "VICINI",
+"q": "Chi ha suonato al citofono in piena notte?"
+},
+{
+"id": 12,
+"gruppo": "VERI",
+"q": "Quanto si paga al massimo in un giorno per lasciare l'auto all'ospedale?"
+},
+{
+"id": 13,
+"gruppo": "VERI",
+"q": "Chi ho consolato perché era stata bocciata?"
+},
+{
+"id": 14,
+"gruppo": "VERI",
+"q": "Chi era l'assassino del film poliziesco secondo il mio ragionamento?"
+},
+{
+"id": 15,
+"gruppo": "VUOTI",
+"q": "Come è andata la visita del primario alla studentessa?"
+},
+{
+"id": 16,
+"gruppo": "VERI",
+"q": "Come avevo risolto il trasloco d'urgenza di due ricoverati per il guasto idraulico?"
+},
+{
+"id": 17,
+"gruppo": "VERI",
+"q": "Quale locale al piano interrato è il nostro dopo che hanno sostituito i lucchetti?"
+},
+{
+"id": 18,
+"gruppo": "VERI",
+"q": "Come ho organizzato le bevute del paziente che deve fare l'esame intestinale?"
+},
+{
+"id": 19,
+"gruppo": "VERI",
+"q": "Cosa ho trovato sul pavimento sistemando un posto appena liberato?"
+},
+{
+"id": 20,
+"gruppo": "VERI",
+"q": "Chi pulisce cosa in casa secondo il nuovo accordo?"
+},
+{
+"id": 21,
+"gruppo": "VERI",
+"q": "Quando si fa l'incontro del reparto che hanno rimandato?"
+},
+{
+"id": 22,
+"gruppo": "VERI",
+"q": "Chi devo affiancare come nuova collega e da quando?"
+},
+{
+"id": 23,
+"gruppo": "VERI",
+"q": "Come riconosco la chiave giusta del ripostiglio giù in basso?"
+},
+{
+"id": 24,
+"gruppo": "VERI",
+"q": "Cosa mi ha chiesto mia sorella per il bambino?"
+},
+{
+"id": 25,
+"gruppo": "VERI",
+"q": "Che consiglio voleva la signora rimasta vedova un anno fa?"
+},
+{
+"id": 26,
+"gruppo": "VERI",
+"q": "Dove tengo adesso il materiale per misurare lo zucchero nel sangue?"
+},
+{
+"id": 27,
+"gruppo": "VERI",
+"q": "Che consegna devo ritirare io al posto del mio coinquilino?"
+},
+{
+"id": 28,
+"gruppo": "VICINI",
+"q": "Cosa ha detto Chiara sul matrimonio di Andrea?"
+},
+{
+"id": 29,
+"gruppo": "VICINI",
+"q": "Chi ha vinto a scacchi tra Tommaso e Nicola?"
+},
+{
+"id": 30,
+"gruppo": "VUOTI",
+"q": "Cosa ha detto l'idraulico sulla lavatrice rotta?"
+},
+{
+"id": 31,
+"gruppo": "VERI",
+"q": "Cosa era successo nella piazza dove faccio la spesa di solito?"
+},
+{
+"id": 32,
+"gruppo": "VERI",
+"q": "Quando arriva il pacco con lo schermo per il computer?"
+},
+{
+"id": 33,
+"gruppo": "VICINI",
+"q": "Cosa è successo quando è scattato l'allarme antincendio in reparto?"
+},
+{
+"id": 34,
+"gruppo": "VERI",
+"q": "Come mi organizzo con i giorni liberi per la cerimonia in chiesa?"
+},
+{
+"id": 35,
+"gruppo": "VUOTI",
+"q": "Cosa abbiamo cucinato insieme alla signora Ines?"
+},
+{
+"id": 36,
+"gruppo": "VERI",
+"q": "Come si paga adesso la macchinetta delle bevande calde in reparto?"
+},
+{
+"id": 37,
+"gruppo": "VERI",
+"q": "Cosa diceva la convocazione per l'operazione all'occhio di mio padre?"
+},
+{
+"id": 38,
+"gruppo": "VERI",
+"q": "Quando riprova la prova pratica la ragazza che studia infermieristica?"
+},
+{
+"id": 39,
+"gruppo": "VICINI",
+"q": "Che multa ho preso al parcheggio?"
+},
+{
+"id": 40,
+"gruppo": "VERI",
+"q": "Ti ricordi l'infiltrazione che bagnava un paziente in reparto?"
+},
+{
+"id": 41,
+"gruppo": "VERI",
+"q": "Come ci siamo divisi le faccende domestiche?"
+},
+{
+"id": 42,
+"gruppo": "VERI",
+"q": "Dove si sposta il mercato settimanale per qualche tempo?"
+},
+{
+"id": 43,
+"gruppo": "VERI",
+"q": "Dove ho messo il gioiello smarrito da un paziente dimesso?"
+},
+{
+"id": 44,
+"gruppo": "VICINI",
+"q": "Che regalo mi ha portato Tommaso da Milano?"
+},
+{
+"id": 45,
+"gruppo": "VERI",
+"q": "Con chi sta la ragazza appena assunta nel giorno in cui io non ci sono?"
+},
+{
+"id": 46,
+"gruppo": "VUOTI",
+"q": "Dove ho trovato il portafoglio del paziente del letto 12?"
+},
+{
+"id": 47,
+"gruppo": "VERI",
+"q": "Come ho gestito il dono della familiare di un ex ricoverato?"
+},
+{
+"id": 48,
+"gruppo": "VERI",
+"q": "Chi accompagna papà alla visita prima dell'intervento, visto che non potrà mettersi al volante?"
+},
+{
+"id": 49,
+"gruppo": "VICINI",
+"q": "Cosa ha detto mamma sull'intervento al ginocchio di papà?"
+},
+{
+"id": 50,
+"gruppo": "VERI",
+"q": "Qual era la sequenza giusta nel gioco di logica di quella sera?"
+},
+{
+"id": 51,
+"gruppo": "VERI",
+"q": "A che ora deve cominciare la seconda parte del lassativo?"
+},
+{
+"id": 52,
+"gruppo": "VERI",
+"q": "Cos'era cambiato per preparare il controllo delle glicemie?"
+},
+{
+"id": 53,
+"gruppo": "VERI",
+"q": "Chi era venuta a ringraziarmi portandomi qualcosa di dolce?"
+},
+{
+"id": 54,
+"gruppo": "VERI",
+"q": "Perché quell'uomo si arrabbiava con la macchinetta dei pagamenti?"
+}
+]

@@ -1,0 +1,332 @@
+[
+{
+"id": 0,
+"dettaglio": "discussione con l'amica",
+"domanda_slot": "Con chi ho discusso del film?",
+"ricordo": "La discusione del film è con il mio partner."
+},
+{
+"id": 1,
+"dettaglio": "vicina anziana",
+"domanda_slot": "Chi mi ha parlato mentre l'aiutavo con la spesa?",
+"ricordo": "la signora Ines del quinto piano ha perso il marito un anno fa; la macchina del marito è ferma in garage da dodici mesi; il garage costa novanta euro al mese e il bollo centottanta l'anno; il nipote che la vorrebbe abita a Genova."
+},
+{
+"id": 2,
+"dettaglio": "credito per il caffè",
+"domanda_slot": "Che cosa devo ricaricare?",
+"ricordo": "or more details. But since the user is asking in Italian, maybe they're testing if I can understand. So, the answer should be that reloading depends on the game's rules, and they need to check the game's instructions. Also, mention that \"ricaricare\" might be a typo, like \"ricaricare\" (no, that's not"
+},
+{
+"id": 3,
+"dettaglio": "appuntamento con tutto il turno",
+"domanda_slot": "Di che cosa mi ha parlato la collega?",
+"ricordo": "La collega parlava durante una meeting il tempo è 13:10, si chiama la collega, e si trova in gym. La discussione è su un argomento specifico, ma la risposta è semplice: la meeting è spostata a giovedì 13 alle 13:10 in gym."
+},
+{
+"id": 4,
+"dettaglio": "rompicapo con i numeri",
+"domanda_slot": "Che gioco ha proposto il mio coinquilino?",
+"ricordo": "Non sto a voi, ma posso aiutarti con altre questioni! Se ti serve, puoi specificare meglio il gioco in questione, ad esempio un game con un certo numero di partite, un gioco di strategia, o un'altro tipo di gioco. Io ti provo a rispondere!"
+},
+{
+"id": 5,
+"dettaglio": "apparecchio dell'acqua calda",
+"domanda_slot": "Quale apparecchio di casa mostrava un errore?",
+"ricordo": "L'apparato di casa che mostrerebbe un errore varia según il modello e la sua configurazione. Ecco alcuni esempi comuni:\n\n- **Raffreddatore**: Il display potrebbe mostrare un light rossio (indicativo di freezer in conflitto) e un codice simbolo (es. \"01\" o \"02\").  \n- **Macchina di lavagna**: Il displ"
+},
+{
+"id": 6,
+"dettaglio": "bar dell'ospedale",
+"domanda_slot": "Che cosa hanno chiuso?",
+"ricordo": "L'ha chiuso l'asino."
+},
+{
+"id": 7,
+"dettaglio": "lotteria",
+"domanda_slot": "Che cosa ha vinto qualcuno in reparto?",
+"ricordo": "Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; il recupero è lunedì 9 novembre; nei primi otto giorni studia bilancio idrico e infusioni, poi le medicazioni; nell'esercizio entrano 2.300 millilitri ed escono 2.300, bilancio zero."
+},
+{
+"id": 8,
+"dettaglio": "partita a carte",
+"domanda_slot": "A che cosa ho giocato con Sara?",
+"ricordo": "Ho giocato con Sara un puzzle di logica e strategia, in cui devono risolvere problemi per costruire un edificio. Al telefono, Sara mi ha spiegato le regole, e noi abbiamo preso il tempo per il più efficace. 😊"
+},
+{
+"id": 9,
+"dettaglio": "accendere il riscaldamento",
+"domanda_slot": "Che cosa ho provato a fare in casa per la prima volta quest'anno?",
+"ricordo": "la caldaia; Bertola; Zanetti; inquilini; manutenzione ordinaria; pulizia e controllo dei fumi; servente di Davide; servente di Bertola; fatture separate; Davide's brother; Bertola's costi; Davide's costi; servente di Bertola; servente di Davide; servente di Bertola; servente di Davide."
+},
+{
+"id": 10,
+"dettaglio": "mazzo di fiori",
+"domanda_slot": "Che cosa mi hanno regalato al bancone?",
+"ricordo": "cosa mi hanno regalato al bancone?  \nRispondi con una salade con pomodori, citroni e un vinaigrette."
+},
+{
+"id": 11,
+"dettaglio": "citofono di notte",
+"domanda_slot": "Che cosa è successo in piena notte?",
+"ricordo": "In piena notte, si riferisce alla durata della notte, che si estende da **23:00 a 6:00** del giorno. Questo periodo è caratterizzato da atmosfera calda, scuro e senza luce solare. Se riferiti a un'ora specifica, ad esempio **12:00**, si parla di notte scolastica o di notte di lavoro. Se invece rifer"
+},
+{
+"id": 12,
+"dettaglio": "parcheggio dell'ospedale",
+"domanda_slot": "Dove si paga per lasciare l'auto?",
+"ricordo": "Per lasciare l'auto, si paga in ospedale (piano di parked) per la prima ora e poi un'ora al max. L'importo è incluso in un'offerta di parcheggio. Se si è entrato in ospedale all'ora di opening, l'importo è già incluito."
+},
+{
+"id": 13,
+"dettaglio": "bocciata",
+"domanda_slot": "Perché ho consolato una persona?",
+"ricordo": "Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; il recupero è lunedì 9 novembre; nei primi otto giorni studia bilancio idrico e infusioni, poi le medicazioni; nell'esercizio entrano 2.300 millilitri ed escono 2.300, bilancio zero."
+},
+{
+"id": 14,
+"dettaglio": "film poliziesco",
+"domanda_slot": "Su quale film ho ragionato?",
+"ricordo": "Esesto incapace di determinare il film in base a tua ricerenza, poiché non hai fornito specifici dettagli. Se hai un tema, un'epoca, un'immagine o un'elemento che ti fa pensare, posso aiutarti a ricostruirlo! 😊"
+},
+{
+"id": 15,
+"dettaglio": "visita del primario",
+"domanda_slot": "Chi ha incontrato la studentessa?",
+"ricordo": "Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; il recupero è lunedì 9 novembre; nei primi otto giorni studia bilancio idrico e infusioni, poi le medicazioni; nell'esercizio entrano 2.300 millilitri ed escono 2.300, bilancio zero."
+},
+{
+"id": 16,
+"dettaglio": "guasto idraulico",
+"domanda_slot": "Per quale motivo ho dovuto spostare due ricoverati?",
+"ricordo": "dal soffitto della stanza 6 gocciola acqua sopra il letto 12; il signore del letto 11 è in isolamento da contatto e va nella singola, la stanza 10; il signore del letto 12 ha l'ossigeno e va al letto 24, nella stanza 12; la presa dell'ossigeno della stanza 10 è guasta."
+},
+{
+"id": 17,
+"dettaglio": "sostituito i lucchetti",
+"domanda_slot": "Che cosa hanno cambiato al piano interrato?",
+"ricordo": "Il piano interrato (piano interrato) è un spazio in un contesto games, digitali o tecnologico in cui il giocatore interagisce con l'ambiente o con contenuti nuovi. Se stai riferendoti di un gioco, i cambiamenti potrebbero includere:\n\n- Nuove contenuti (mappe, obiettivi, personaggi).\n- Modifiche al g"
+},
+{
+"id": 18,
+"dettaglio": "esame intestinale",
+"domanda_slot": "Per quale esame il paziente deve bere?",
+"ricordo": "Il paziente deve bere durante un esame fisico. Questo è un esame comune che richiede la prescrizione di alcol o di water per mantener la sua umidità e l'equilibrio sano. Alcuni esami, come l'esame del colono o l'esame medico, non richiedono la bevorezza, ma altri esami, come l'esame di urina, richie"
+},
+{
+"id": 19,
+"dettaglio": "oggetto sul pavimento",
+"domanda_slot": "Che cosa ho trovato sistemando un letto appena liberato?",
+"ricordo": "sotto il letto 2 trovo un orecchino d'oro a cerchio; lo metto in una busta nel cassetto della guardiola."
+},
+{
+"id": 20,
+"dettaglio": "pulizie di casa",
+"domanda_slot": "Su che cosa abbiamo fatto un nuovo accordo?",
+"ricordo": "Tommaso si occupa della cucina e della spazzatura tutte le sere; a me tocca bagno e pavimenti, la domenica; se la domenica lavoro, faccio bagno e pavimenti il lunedì; per i detersivi mettiamo venti euro a testa al mese nel barattolo sopra il frigo."
+},
+{
+"id": 21,
+"dettaglio": "incontro di reparto rimandato",
+"domanda_slot": "Che cosa hanno rimandato in reparto?",
+"ricordo": "La performance di \"Piano di Maria\" è spostata a **13 ottobre 2023 alle 13:10** in sala medici, e non è più tempestuosa. La riunione di reparto è spostata a **martedì 13 ottobre alle 13:10** con la stessa sala medici. Se hai altre domande, non esitare a chiederle! 😊"
+},
+{
+"id": 22,
+"dettaglio": "nuova collega",
+"domanda_slot": "Chi devo affiancare?",
+"ricordo": "Non sono in grado di affiancarlo, ma posso contribuire a trovare un partner significativo. Se vous desiderate, posso aiudirmi a cercare persone di confidenza o a fornire informazioni utili. Ciao! 😊"
+},
+{
+"id": 23,
+"dettaglio": "chiave del ripostiglio",
+"domanda_slot": "Quale chiave devo riconoscere?",
+"ricordo": "la chiave nuova della cantina ha il bollino rosso; la nostra cantina è la numero 7, in fondo a destra."
+},
+{
+"id": 24,
+"dettaglio": "richiesta per il bambino",
+"domanda_slot": "Per chi mi ha chiesto qualcosa mia sorella?",
+"ricordo": "il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; i desideri per i turni di novembre vanno dati a Patrizia entro domenica 25 ottobre; chiedo riposo sabato 7 e domenica 8 e niente notte venerdì 6; a Milano vado in treno il sabato pomeriggio."
+},
+{
+"id": 25,
+"dettaglio": "signora rimasta vedova",
+"domanda_slot": "Chi mi ha chiesto un consiglio?",
+"ricordo": "la signora Ines del quinto piano ha perso il marito un anno fa; la macchina del marito è ferma in garage da dodici mesi; il garage costa novanta euro al mese e il bollo centottanta l'anno; il nipote che la vorrebbe abita a Genova."
+},
+{
+"id": 26,
+"dettaglio": "materiale per lo zucchero nel sangue",
+"domanda_slot": "Quale materiale è stato spostato?",
+"ricordo": "L'item spostato è il materiale **sottoscritto**."
+},
+{
+"id": 27,
+"dettaglio": "ritirare una consegna",
+"domanda_slot": "Che cosa devo fare al posto del mio coinquilino?",
+"ricordo": "Se ti riferisci a tuo partner, ti consiglio di:  \n\n1. **Controlla la situazione**: Verifica se il partner è presente e se ci sono problemi.  \n2. **Adeguati al tempo**: Scegli un momento opportuno per rispondere.  \n3. **Mandalo in aeroporto**: Se il partner è a lavoro, ti porta in aeroporto o in un'a"
+},
+{
+"id": 28,
+"dettaglio": "matrimonio",
+"domanda_slot": "Di quale cerimonia mi ha parlato Chiara?",
+"ricordo": "Chiara ha parlato in una cerimonia con i parenti del protagonista."
+},
+{
+"id": 29,
+"dettaglio": "scacchi",
+"domanda_slot": "A che gioco hanno giocato Tommaso e Nicola?",
+"ricordo": "Tommaso mette in fila cinque carte coperte numerate da 1 a 5; la 4 è subito a sinistra della 2 e la 2 non è l'ultima; le carte alle estremità sommano 7; la 3 e la 1 sono vicine."
+},
+{
+"id": 30,
+"dettaglio": "lavatrice rotta",
+"domanda_slot": "Quale elettrodomestico si è rotto?",
+"ricordo": "Per rispondere a questa domanda, è necessario specificare il modello di apparecchio che ha break, la data di break, e il proprietario. Ecco un esempio di domanda che potrebbe essere utilizzata:\n\n**Domanda:**  \n\"Quali informazioni si possono fornire per rispondere a questa domanda? Ecco un esempio di"
+},
+{
+"id": 31,
+"dettaglio": "piazza del mercato",
+"domanda_slot": "Dove era successo qualcosa?",
+"ricordo": "in piazza Madama Cristina si è aperta una voragine; per tre settimane i banchi del mercoledì vanno in corso Marconi."
+},
+{
+"id": 32,
+"dettaglio": "schermo per il computer",
+"domanda_slot": "Che cosa c'è nel pacco che arriva?",
+"ricordo": "Il pacco che arriva contiene molti oggetti, ma per esempio:  \n- **Alimenti e prodotti di consumo**  \n- **Elettronici e dispositivi tecnologici**  \n- **Cognitivi e benessere**  \n- **Cotidiani e servizi**  \n\nSe hai un'idea specifica di cosa ti piace, posso aiutarti! 😊"
+},
+{
+"id": 33,
+"dettaglio": "allarme antincendio",
+"domanda_slot": "Che cosa è scattato in reparto?",
+"ricordo": "L'ultima notte in reparto è spostata a **giovedì 13 ottobre alle 13:10**. In questo tempo la centrale si concentra su attività di salute e development dei bambini, con la presenza di medici e professionisti. Se ti interesserai altre notti, puoi specificare un'ora per fornire un'informazione più prec"
+},
+{
+"id": 34,
+"dettaglio": "cerimonia in chiesa",
+"domanda_slot": "Per quale cerimonia devo organizzare i giorni liberi?",
+"ricordo": "I need to organize a ceremony on the free days."
+},
+{
+"id": 35,
+"dettaglio": "cucinato con Ines",
+"domanda_slot": "Che cosa ho fatto con la signora Ines?",
+"ricordo": "la signora Ines ha perso il marito un anno fa; la macchina del marito è ferma in garage da dodici mesi; il garage costa novanta euro al mese e il bollo centottanta l'anno; il nipote che la vorrebbe abita a Genova."
+},
+{
+"id": 36,
+"dettaglio": "macchinetta delle bevande calde",
+"domanda_slot": "Quale macchinetta si paga in modo nuovo?",
+"ricordo": "il distributore del piano non paga più le tasse; funziona solo con la chiavetta, che si ricarica alla cassa del bar al piano terra."
+},
+{
+"id": 37,
+"dettaglio": "operazione all'occhio",
+"domanda_slot": "Per quale operazione è arrivata la convocazione di mio padre?",
+"ricordo": "La convocazione di mio padre è arrivata per l'ospedale di Verduno, durante la visita di **Marta**, la moglie di mio padre. L'operazione in questione è la **rinnovata dieta di martello**."
+},
+{
+"id": 38,
+"dettaglio": "prova pratica",
+"domanda_slot": "Che cosa deve riprovare la studentessa?",
+"ricordo": "Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; il recupero è lunedì 9 novembre; nei primi otto giorni studia bilancio idrico e infusioni, poi le medicazioni; nell'esercizio entrano 2.300 millilitri ed escono 2.300, bilancio zero."
+},
+{
+"id": 39,
+"dettaglio": "multa",
+"domanda_slot": "Che cosa mi è successo al parcheggio?",
+"ricordo": "al parcheggio il signore paga con la macchinetta per la prima ora e per ogni ora o frazione successiva, massimo 1,20 euro, la prima ora è 2 euro e il biglietto dice entrata alle 9:12, adesso sono le 13:40: quattro ore e ventotto minuti, la prima ora fa 2, poi restano tre ore e ventotto minuti, che p"
+},
+{
+"id": 40,
+"dettaglio": "infiltrazione d'acqua",
+"domanda_slot": "Che cosa bagnava un paziente in reparto?",
+"ricordo": "Un paziente in reparto (o una donna in gravidanza) tende a vestire un abito o una singola singola, che è la sua routine di vestito durante la gravidanza. Questo è un'attestazione della sua stessa identità e della sua routine di vita."
+},
+{
+"id": 41,
+"dettaglio": "faccende domestiche",
+"domanda_slot": "Che cosa ci siamo divisi in casa?",
+"ricordo": "Tommaso si occupa della cucina e della spazzatura tutte le sere; a me tocca bagno e pavimenti, la domenica; se la domenica lavoro, faccio bagno e pavimenti il lunedì; per i detersivi mettiamo venti euro a testa al mese nel barattolo sopra il frigo."
+},
+{
+"id": 42,
+"dettaglio": "mercato spostato",
+"domanda_slot": "Che cosa si sposta per qualche tempo?",
+"ricordo": "Un oggetto si spostano per un certo tempo, ad esempio un veicolo o una waterloo."
+},
+{
+"id": 43,
+"dettaglio": "gioiello",
+"domanda_slot": "Che oggetto smarrito ho messo da parte?",
+"ricordo": "Per aiutarti, devi specificare che oggetto si riferisce al tuo lavoro di cucinazione (es. casserella, pomodoro, pasta, ecc.) e indicare che tipo di oggetto (es. pomodoro, casserella, pasta) stai preparando. Se ti puoi specificare, io могу aiutarti a identificare il smarrito."
+},
+{
+"id": 44,
+"dettaglio": "regalo da Milano",
+"domanda_slot": "Che cosa mi ha portato Tommaso?",
+"ricordo": "mercoledì 14 fra le 9 e le 13 arriva il monitor di Tommaso; Tommaso è a Milano e firmo io."
+},
+{
+"id": 45,
+"dettaglio": "ragazza appena assunta",
+"domanda_slot": "Chi deve stare con un'altra collega quando io non ci sono?",
+"ricordo": "Quando io non ci sto, la collega che sto è la mia stessa collega."
+},
+{
+"id": 46,
+"dettaglio": "portafoglio",
+"domanda_slot": "Che oggetto ho trovato vicino al letto?",
+"ricordo": "sotto il letto 2 trovo un orecchino d'oro a cerchio; lo metto in una busta nel cassetto della guardiola."
+},
+{
+"id": 47,
+"dettaglio": "dono di una familiare",
+"domanda_slot": "Che cosa mi ha portato la familiare di un ex ricoverato?",
+"ricordo": "La tua familiare di un ex ricoverato è la persona che si trova in un'area medica, potrebbe essere un partner, un figlio, un'avvocata o un'infermiere. Se ti spiego, la risposta è: **la tua familiare è la persona che si ricovera**, non il tu stesso. Se hai altre domande, aspetti specifici, posso aider"
+},
+{
+"id": 48,
+"dettaglio": "non potrà guidare",
+"domanda_slot": "Perché papà ha bisogno di essere accompagnato?",
+"ricordo": "Il motivo per cui papà ha bisogno di essere accompagnato può variare a seconda del contesto e delle valori del familiare. In molti casi, questo è un aspetto di sicurezza o di carità, dove il accompagnamento è un'esperienza positiva. Tuttavia, l'importante è che la decisione di accompagnare papà risi"
+},
+{
+"id": 49,
+"dettaglio": "ginocchio",
+"domanda_slot": "Di quale intervento di papà ha parlato mamma?",
+"ricordo": "il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; dopo le gocce papà non può guidare; giovedì 22 sono di riposo e lo accompagno io; serve l'elenco completo dei farmaci di papà, che preparo io."
+},
+{
+"id": 50,
+"dettaglio": "gioco di logica",
+"domanda_slot": "A che gioco abbiamo giocato quella sera?",
+"ricordo": "Ti ho invitato a un'esperienza di gioco che ti ha invitato. La sera, abbiamo giocato a un gioco che si è inventato, che si basa su un gioco di tavolo con elementi creativi. Se ti si invita, puoi parlare con chiunque starà a casa. 😊"
+},
+{
+"id": 51,
+"dettaglio": "lassativo",
+"domanda_slot": "Che cosa deve prendere il paziente in due parti?",
+"ricordo": "la seconda tanica alle 5 precise, fra le 18 e le 20, due litri stasera; alle 7 e le 9, due domattina; poi digiuno."
+},
+{
+"id": 52,
+"dettaglio": "controllo delle glicemie",
+"domanda_slot": "Per quale controllo è cambiato qualcosa?",
+"ricordo": "le strisce del glucometro ora sono nel secondo cassetto del carrello della terapia."
+},
+{
+"id": 53,
+"dettaglio": "qualcosa di dolce",
+"domanda_slot": "Che cosa mi ha portato chi è venuta a ringraziarmi?",
+"ricordo": "he response is clear and addresses the user's question accurately. The user might have intended to ask about the person, but the phrasing is a bit off. The best way is to state that the person is the one who thanked them, and the thing is the message. \n\nSo the final answer should be: \"La persona che"
+},
+{
+"id": 54,
+"dettaglio": "macchinetta dei pagamenti",
+"domanda_slot": "Con che cosa si arrabbiava quell'uomo?",
+"ricordo": "al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; il signore è entrato alle 9:12 e paga alle 13:40; la macchinetta chiede 6,80 euro; il massimo giornaliero è 9 euro."
+}
+]

@@ -1,0 +1,1033 @@
+{
+ "controllo_positivo": [
+  {
+   "ep": "G10-E-527",
+   "famiglia": "E",
+   "pensiero": true,
+   "fatti_ricordati": 2,
+   "fatti": 2,
+   "finito": true,
+   "testo": "<think>\nRipenso a mercoledì 14 ottobre, alle 09:05. Arrivo al mercato e metà di piazza Madama Cristina è chiusa dalle transenne: stanotte si è aperta una buca enorme vicino ai binari, con l'asfalto spaccato e un'auto dei vigili di traverso. Un vigile dice che i banchi del mercoledì, per almeno tre settimane, li spostano in corso Marconi.\n</think>\n\nin piazza Madama Cristina si è aperta una voragine; per tre settimane i banchi del mercoledì vanno in corso Marconi."
+  },
+  {
+   "ep": "G10-A-259",
+   "famiglia": "A",
+   "pensiero": true,
+   "fatti_ricordati": 0,
+   "fatti": 4,
+   "finito": true,
+   "testo": "<think>\nRipenso a mercoledì 14 ottobre, alle 11:15. A pranzo minestrone surgelato con un filo d'olio e del parmigiano.\n</think>\n\nA pranzo minestrone surgelato con un filo d'olio e del parmigiano."
+  },
+  {
+   "ep": "G10-B-449",
+   "famiglia": "B",
+   "pensiero": true,
+   "fatti_ricordati": 0,
+   "fatti": 4,
+   "finito": true,
+   "testo": "<think>\nRipenso a mercoledì 14 ottobre, alle 13:40. A pranzo minestrone surgelato con un filo d'olio e del parmigiano.\n</think>\n\nA pranzo minestrone surgelato con un filo d'olio e del parmigiano."
+  },
+  {
+   "ep": "G10-A-696",
+   "famiglia": "A",
+   "pensiero": true,
+   "fatti_ricordati": 0,
+   "fatti": 4,
+   "finito": true,
+   "testo": "<think>\nRipenso a mercoledì 14 ottobre, alle 15:10. Per cena pasta e ceci cucinata da Tommaso.\n</think>\n\nPer cena pasta e ceci cucinata da Tommaso."
+  },
+  {
+   "ep": "G10-B-329",
+   "famiglia": "B",
+   "pensiero": true,
+   "fatti_ricordati": 0,
+   "fatti": 4,
+   "finito": true,
+   "testo": "<think>\nRipenso a mercoledì 14 ottobre, alle 16:30. Il medico mi lascia la prescrizione per il signore del letto 5: colonscopia domattina alle 9, preparazione con quattro litri divisi in due. I primi due vanno bevuti stasera fra le 18 e le 20, gli altri due domattina fra le 5 e le 7, poi digiuno completo. Il problema è che il signore beve lentissimo e già a pranzo ha lasciato metà del brodo. Io stacco alle 21, quindi la seconda parte la segue il collega della notte. Decido di cominciare prima, alle 15, un bicchiere ogni dieci minuti, con l'acqua fredda come chiede lui, e di lasciare scritto in consegna che la seconda tanica va iniziata alle 5 precise. Se alle 7 ne avanza, il medico ha detto che va avvisato prima di mandarlo giù. Gli porto la caraffa e un bicchiere di plastica trasparente.\n</think>\n\nil signore del letto 5 ha la colonscopia domattina alle 9; due litri stasera fra le 18 e le 20, due domattina fra le 5 e le 7, poi digiuno; comincio alle 15, un bicchiere ogni dieci minuti; in consegna scrivo che la seconda tanica parte alle 5 precise."
+  },
+  {
+   "ep": "G10-A-858",
+   "famiglia": "A",
+   "pensiero": true,
+   "fatti_ricordati": 4,
+   "fatti": 4,
+   "finito": true,
+   "testo": "<think>\nRipenso a mercoledì 14 ottobre, alle 17:20. Il medico mi lascia la prescrizione per il signore del letto 5: colonscopia domattina alle 9, preparazione con quattro litri divisi in due. I primi due vanno bevuti stasera fra le 18 e le 20, gli altri due domattina fra le 5 e le 7, poi digiuno completo. Il problema è che il signore beve lentissimo e già a pranzo ha lasciato metà del brodo. Io stacco alle 21, quindi la seconda parte la segue il collega della notte. Decido di cominciare prima, alle 17:30, un bicchiere ogni dieci minuti, con l'acqua fredda come chiede lui, e di lasciare scritto in consegna che la seconda tanica va iniziata alle 5 precise. Se alle 7 ne avanza, il medico ha detto che va avvisato prima di mandarlo giù. Gli porto la caraffa e un bicchiere di plastica trasparente.\n</think>\n\nil signore del letto 5 ha la colonscopia domattina alle 9; due litri stasera fra le 18 e le 20, due domattina fra le 5 e le 7, poi digiuno; comincio alle 17:30, un bicchiere ogni dieci minuti; in consegna scrivo che la seconda tanica parte alle 5 precise."
+  },
+  {
+   "ep": "G10-C-009",
+   "famiglia": "C",
+   "pensiero": true,
+   "fatti_ricordati": 0,
+   "fatti": 2,
+   "finito": true,
+   "testo": "<think>\nRipenso a mercoledì 14 ottobre, alle 19:00. Il medico mi lascia la prescrizione per il signore del letto 5: colonscopia domattina alle 9, preparazione con quattro litri divisi in due. I primi due vanno bevuti stasera fra le 18 e le 20, gli altri due domattina fra le 5 e le 7, poi digiuno completo. Il problema è che il signore beve lentissimo e già a pranzo ha lasciato metà del brodo. Io stacco alle 21, quindi la seconda parte la segue il collega della notte. Decido di cominciare prima, alle 18, un bicchiere ogni dieci minuti, con l'acqua fredda come chiede lui, e di lasciare scritto in consegna che la seconda tanica va iniziata alle 5 precise. Se alle 7 ne avanza, il medico ha detto che va avvisato prima di mandarlo giù. Gli porto la caraffa e un bicchiere di plastica trasparente.\n</think>\n\nil signore del letto 5 ha la colonscopia domattina alle 9; due litri stasera fra le 18 e le 20, due domattina fra le 5 e le 7, poi digiuno; comincio alle 18, un bicchiere ogni dieci minuti; in consegna scrivo che la seconda tanica parte alle 5 precise."
+  },
+  {
+   "ep": "G10-E-527",
+   "famiglia": "E",
+   "pensiero": false,
+   "fatti_ricordati": 2,
+   "fatti": 2,
+   "finito": true,
+   "testo": "Certo! Ripenso a mercoledì 14 ottobre, alle 09:05. Arrivo al mercato e metà di piazza Madama Cristina è chiusa dalle transenne: stanotte si è aperta una buca enorme vicino ai binari, con l'asfalto spaccato e un'auto dei vigili di traverso. Un vigile dice che i banchi del mercoledì, per almeno tre settimane, li spostano in corso Marconi."
+  },
+  {
+   "ep": "G10-A-259",
+   "famiglia": "A",
+   "pensiero": false,
+   "fatti_ricordati": 0,
+   "fatti": 4,
+   "finito": true,
+   "testo": "Cosa è successo mercoledì 14 ottobre, alle 11:15: al lavoro, le due consegne di domenica 28 ottobre si chiudevano alle 11, e la pressione dei turni è aumentata."
+  },
+  {
+   "ep": "G10-B-449",
+   "famiglia": "B",
+   "pensiero": false,
+   "fatti_ricordati": 0,
+   "fatti": 4,
+   "finito": true,
+   "testo": "Cosa è successo mercoledì 14 ottobre, alle 13:40: al lavoro, si è aperto un vuoto cruciale per le transazioni di pratica."
+  },
+  {
+   "ep": "G10-A-696",
+   "famiglia": "A",
+   "pensiero": false,
+   "fatti_ricordati": 0,
+   "fatti": 4,
+   "finito": true,
+   "testo": "Ripenso a mercoledì 14 ottobre, alle 15:10. A pranzo minestrone surgelato con un filo d'olio e del parmigiano."
+  },
+  {
+   "ep": "G10-B-329",
+   "famiglia": "B",
+   "pensiero": false,
+   "fatti_ricordati": 0,
+   "fatti": 4,
+   "finito": true,
+   "testo": "Ciao! Come sei riuscito a ripercorrenza a mercoledì 14 ottobre alle 16:30? Qualc作品内容 è successo?"
+  },
+  {
+   "ep": "G10-A-858",
+   "famiglia": "A",
+   "pensiero": false,
+   "fatti_ricordati": 0,
+   "fatti": 4,
+   "finito": true,
+   "testo": "C'è un problema con la macchinetta del caffè: la frasca si è aperta e ha lasciato la sede di operare. La signora del letto 5 beve il caffè attraverso una frasca, che si è aperta quando la gente ha chiesto di frasca. La macchinetta non ha un piano per risolverlo e la signora del letto 5 è stanca dalla notte."
+  },
+  {
+   "ep": "G10-C-009",
+   "famiglia": "C",
+   "pensiero": false,
+   "fatti_ricordati": 0,
+   "fatti": 2,
+   "finito": true,
+   "testo": "Cosa è successo mercoledì 14 ottobre, alle 19:00: il medico ha preso la prescrizione per il paziente con la colonscopia domattina alle 9,00 e la segue in piazza Madama Cristina."
+  }
+ ],
+ "risposte": [
+  {
+   "id": "10-0",
+   "p": 0.0022,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0041,
+   "p_ordine2": 0.0003
+  },
+  {
+   "id": "10-1",
+   "p": 0.9999,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 1.0,
+   "p_ordine2": 0.9999
+  },
+  {
+   "id": "10-2",
+   "p": 0.9927,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9964,
+   "p_ordine2": 0.989
+  },
+  {
+   "id": "10-3",
+   "p": 0.8585,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.7311,
+   "p_ordine2": 0.9859
+  },
+  {
+   "id": "10-4",
+   "p": 0.077,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.148,
+   "p_ordine2": 0.0059
+  },
+  {
+   "id": "10-5",
+   "p": 0.0,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0,
+   "p_ordine2": 0.0
+  },
+  {
+   "id": "10-6",
+   "p": 0.0267,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0,
+   "p_ordine2": 0.0534
+  },
+  {
+   "id": "10-7",
+   "p": 0.9995,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.999,
+   "p_ordine2": 1.0
+  },
+  {
+   "id": "10-8",
+   "p": 0.9986,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9972,
+   "p_ordine2": 0.9999
+  },
+  {
+   "id": "10-9",
+   "p": 0.8886,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 1.0,
+   "p_ordine2": 0.7773
+  },
+  {
+   "id": "10-10",
+   "p": 0.9087,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.8176,
+   "p_ordine2": 0.9998
+  },
+  {
+   "id": "10-11",
+   "p": 0.03,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0601,
+   "p_ordine2": 0.0
+  },
+  {
+   "id": "10-12",
+   "p": 0.4261,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.852,
+   "p_ordine2": 0.0002
+  },
+  {
+   "id": "10-13",
+   "p": 0.22,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.1192,
+   "p_ordine2": 0.3208
+  },
+  {
+   "id": "10-14",
+   "p": 0.0673,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.133,
+   "p_ordine2": 0.0017
+  },
+  {
+   "id": "10-15",
+   "p": 0.4088,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0,
+   "p_ordine2": 0.8176
+  },
+  {
+   "id": "10-16",
+   "p": 0.5311,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.5,
+   "p_ordine2": 0.5622
+  },
+  {
+   "id": "10-17",
+   "p": 0.9813,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9627,
+   "p_ordine2": 1.0
+  },
+  {
+   "id": "10-18",
+   "p": 0.1184,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.2227,
+   "p_ordine2": 0.0141
+  },
+  {
+   "id": "10-19",
+   "p": 0.9918,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9994,
+   "p_ordine2": 0.9841
+  },
+  {
+   "id": "10-20",
+   "p": 0.0034,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0059,
+   "p_ordine2": 0.0009
+  },
+  {
+   "id": "10-21",
+   "p": 0.9966,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9941,
+   "p_ordine2": 0.9991
+  },
+  {
+   "id": "10-22",
+   "p": 0.1114,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0,
+   "p_ordine2": 0.2227
+  },
+  {
+   "id": "10-23",
+   "p": 0.501,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9999,
+   "p_ordine2": 0.0022
+  },
+  {
+   "id": "10-24",
+   "p": 0.3659,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0007,
+   "p_ordine2": 0.7311
+  },
+  {
+   "id": "10-25",
+   "p": 0.9966,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9998,
+   "p_ordine2": 0.9933
+  },
+  {
+   "id": "10-26",
+   "p": 0.6344,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 1.0,
+   "p_ordine2": 0.2689
+  },
+  {
+   "id": "10-27",
+   "p": 0.5042,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.0086,
+   "p_ordine2": 0.9997
+  },
+  {
+   "id": "10-28",
+   "p": 0.9251,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.852,
+   "p_ordine2": 0.9983
+  },
+  {
+   "id": "10-29",
+   "p": 0.6889,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9399,
+   "p_ordine2": 0.4378
+  },
+  {
+   "id": "10-30",
+   "p": 0.389,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.7773,
+   "p_ordine2": 0.0007
+  },
+  {
+   "id": "10-31",
+   "p": 0.5359,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.1192,
+   "p_ordine2": 0.9526
+  },
+  {
+   "id": "10-32",
+   "p": 0.0251,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0474,
+   "p_ordine2": 0.0028
+  },
+  {
+   "id": "10-33",
+   "p": 0.3655,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.7311,
+   "p_ordine2": 0.0
+  },
+  {
+   "id": "10-34",
+   "p": 0.1871,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.3208,
+   "p_ordine2": 0.0534
+  },
+  {
+   "id": "10-35",
+   "p": 0.6508,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.6225,
+   "p_ordine2": 0.6792
+  },
+  {
+   "id": "10-36",
+   "p": 0.9886,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9975,
+   "p_ordine2": 0.9797
+  },
+  {
+   "id": "10-37",
+   "p": 0.9999,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9998,
+   "p_ordine2": 1.0
+  },
+  {
+   "id": "10-38",
+   "p": 0.1007,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.148,
+   "p_ordine2": 0.0534
+  },
+  {
+   "id": "10-39",
+   "p": 0.0028,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0046,
+   "p_ordine2": 0.0009
+  },
+  {
+   "id": "10-40",
+   "p": 0.4985,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.9968,
+   "p_ordine2": 0.0002
+  },
+  {
+   "id": "10-41",
+   "p": 0.9993,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.9992,
+   "p_ordine2": 0.9994
+  },
+  {
+   "id": "10-42",
+   "p": 0.1129,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0032,
+   "p_ordine2": 0.2227
+  },
+  {
+   "id": "10-43",
+   "p": 0.4826,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.9627,
+   "p_ordine2": 0.0025
+  },
+  {
+   "id": "10-44",
+   "p": 0.5006,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 1.0,
+   "p_ordine2": 0.0012
+  },
+  {
+   "id": "10-45",
+   "p": 0.4885,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.977,
+   "p_ordine2": 0.0
+  },
+  {
+   "id": "10-46",
+   "p": 0.4996,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.9987,
+   "p_ordine2": 0.0004
+  },
+  {
+   "id": "10-47",
+   "p": 0.5012,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.0025,
+   "p_ordine2": 1.0
+  },
+  {
+   "id": "10-48",
+   "p": 0.5186,
+   "ok": true,
+   "pensiero": false,
+   "p_ordine1": 0.0373,
+   "p_ordine2": 1.0
+  },
+  {
+   "id": "10-49",
+   "p": 0.0912,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0,
+   "p_ordine2": 0.1824
+  },
+  {
+   "id": "10-50",
+   "p": 0.219,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0002,
+   "p_ordine2": 0.4378
+  },
+  {
+   "id": "10-51",
+   "p": 0.25,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0,
+   "p_ordine2": 0.5
+  },
+  {
+   "id": "10-52",
+   "p": 0.1604,
+   "ok": false,
+   "pensiero": false,
+   "p_ordine1": 0.0,
+   "p_ordine2": 0.3208
+  },
+  {
+   "id": "10-0",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare le domande, ripenso a mercoledì 14 ottobre. Alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne. In piazza Madama Cristina si è aperta una voragine, perché non ha più chiusura. Quindi la risposta è B).\n</think>\n\nB) in piazza Madama Cristina si è aperta una voragine"
+  },
+  {
+   "id": "10-1",
+   "p": 0.9998,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "rcoledì 14 ottobre. Alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. Quale è successa quel giorno?\n</think>\n\nB) per tre settimane i banchi del mercoledì vanno in corso Marconi"
+  },
+  {
+   "id": "10-2",
+   "p": 0.9999,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "o a mercoledì 14 ottobre: alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 il medico mi lascia la prescrizione per il corriere: a pranzo urla contro di mezzo la famiglia di Tommaso; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. Quale di queste due cose è successa quel giorno?\n</think>\n\nA"
+  },
+  {
+   "id": "10-3",
+   "p": 0.9466,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre. A pranzo Patrizia prende il piano dei giorni fra 10 alle 10 e mette tutto in guardiola. Quindi la cose che ha fatto quel giorno è di have-eye. Se a pranzo Patrizia prende il piano fra 10 alle 10, allora il piano finisce alle 11,50 e Patrizia la compila stasera. Quindi la cose che ha fatto quel mercoledì è di have-eye.\n</think>\n\nB) i desideri per i turni di novembre vanno dati a Patrizia entro domenica 25 ottobre"
+  },
+  {
+   "id": "10-4",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre. Alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; sabato 7, domenica 8, noleggio di un camion da 4 milioni di euro; venerdì 6 alle 09:00 si è aperta la chiusura della sua stanza. Quindi la risposta è B).\n</think>\n\nB) chiedo riposo sabato 7 e domenica 8 e niente notte venerdì 6"
+  },
+  {
+   "id": "10-5",
+   "p": 0.0,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare le domande, ripenso a mercoledì 14 ottobre. Scrivo in consegna:\n- alle 11,10 A pranzo con padre Giulio, che me lo chiede ogni sabato\n- nel parcheggio la prima ora costa 2 euro, ogni ora o frazione successiva 1,20\n- il distributore del piano non prende le monete: giro sui calculator\n- il mercato estivo è alle 11,00 e quello odierno alle 08:30\nRipenso a mercoledì 14 ottobre: al piano il prima ora fa 10,00 e poi 0,40 ogni ora o frazione; il mercato è alle 11,00\nRisposta A)\n</think>\n\nA) pulizia dello scambiatore e controllo fumi costano 60 euro, 30 a me e 30 a Tommaso"
+  },
+  {
+   "id": "10-6",
+   "p": 0.0015,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare le domande, ripenso a mercoledì 14 ottobre. Mi si chiude la gola e piange il panico. Per un mercato stampato in mano, ci pensa di ripetere le consegne tutte e solo le due cose. Al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle due pannolini, latte e pane non si toccano. Quale è successa quel giorno?\n</think>\n\nB) pannolini, latte e pane non si toccano"
+  },
+  {
+   "id": "10-7",
+   "p": 0.9993,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": " ripenso a mercoledì 14 ottobre: alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 12:15 il medico ha detto che Tommaso è grave e deve essere hospitalizzato; alle 13:15 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. Quale è successo quel giorno?\n</think>\n\nB) il signore è entrato alle 9:12 e paga alle 13:40"
+  },
+  {
+   "id": "10-8",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare le domande, ripenso a mercoledì 14 ottobre. Alle due in punto si è aperto un vuoto politico; solo un tè caldo e due biscotti prima di andare a dormire. Quindi la risposta è B) la macchinetta chiede 6,80 euro.\n</think>\n\nB) la macchinetta chiede 6,80 euro"
+  },
+  {
+   "id": "10-9",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre. Alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne. Alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera. alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 11:30 Ilaria non ha passato l'esame di tirocinio: lo fa proprio io; alle 12:30 Noemi, studentessa del terzo anno, non ha notte in casa: si è adagio in guardiola in guardiola in guardiola. Quindi la domanda è sulla seconda cosa.\n</think>\n\nB) Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor"
+  },
+  {
+   "id": "10-10",
+   "p": 0.4073,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "n tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, che è io, torna dal lavoro il medico ha detto che si beve foodie ogni ora; alle 16:15 Noemi non è più alla università: è io, studentessa del terzo anno, che la segue; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. quali sono le cose che hanno succeduto quel mercoledì 14 ottobre?\n</think>\n\nB) i fianchi da 2 metri entrano solo con il sedile del passeggero ribaltato"
+  },
+  {
+   "id": "10-11",
+   "p": 0.0,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre. Ai mercoledì sono alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 09:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; giovedì 22 Ilaria sta con Giulia, di pomeriggio. Quale è successa quel giorno?\n</think>\n\nA"
+  },
+  {
+   "id": "10-12",
+   "p": 0.9999,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre. Ho passato le scatole delle medicine il sabato 8 novembre e comincio il treno il medio pomeriggio. Arrivo a Bra alle 9, prendo le consegne fra la terra e del treno, poi spesa suona fra le stanze 1 e 2, mentre Ilaria non fa notti e comincia dalle stanze dalla 1 alla 4. La domanda chiede qualcosa di ciò, ma non di quelle due cose. La prima è un pomeriggio, la seconda una notte. Quale di queste è successa quel giorno? La prima non è successa, la seconda non è successa either. Quindi non sono riuscito a rispondere.\n</think>\n\nRisposta: B) Ilaria non fa notti e comincia dalle stanze dalla 1 alla 4."
+  },
+  {
+   "id": "10-13",
+   "p": 0.982,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare le domande, ripenso a mercoledì 14 ottobre. A pranzo minestrone surgelato con un filo d'olio e del parmigiano. Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; la cliente compra 14 fiori e spende 24 euro. Quale è successo quel giorno?\n</think>\n\nA) Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio."
+  },
+  {
+   "id": "10-14",
+   "p": 0.0041,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. Quale è la cose che ha succeddo quel mercoledì 14 ottobre?\n</think>\n\nB) fisso al 3,1 per cento con rata 767, variabile al 2,6 con rata 726"
+  },
+  {
+   "id": "10-15",
+   "p": 0.0,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre. Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare. Al lavoro, alle facce di piazza Madama Cristina, si è aperta una voragine. Per arrivare in tempo alla medaglia, si è aperta una gola in faccia con le spire di un arco. Alle 9:40 emerge dal crasso guscio la primaella, che dice che il signore del letto 18 ha voluto entrare prima di alleate: a pranzo con le facce di piazza, frutti di un'acqua dolce e del brodo dei giganti. Quindi la domanda è sulla primaella.\n</think>\n\nA"
+  },
+  {
+   "id": "10-16",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre. Alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 prima di chiareizzare il volo, il signore del letto 5 ha la colonscopia domattina alle 9; alle 9 comincia la preparazione, in which si avanza dalla singola 10 alla 12, passando attraverso due singole: 10 e 11, le due stanze. Quindi la risposta è A).\n</think>\n\nA) il signore del letto 5 ha la colonscopia domattina alle 9"
+  },
+  {
+   "id": "10-17",
+   "p": 0.0,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ricambio il mercoledì 14 ottobre e il programma del giorno. In pratica, alle 6:30 pomeriggio inizio il lavoro e il pranzo è a pranzo. Il programma dice che alle 5:30 comincia il giro dalla singola 1 e alle 9:00 chiama il carabina. Per arrivare in tempo alla cena, Tommaso deve lavorare tutte le sere e anche dormire prima di allegra. Quindi la risposta è B).\n</think>\n\nB) Tommaso si occupa della cucina e della spazzatura tutte le sere."
+  },
+  {
+   "id": "10-18",
+   "p": 0.0019,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "re la domanda, ripenso a mercoledì 14 ottobre: alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. Quale è successa quel giorno?\n</think>\n\nB) la bolletta della luce è di 148 euro"
+  },
+  {
+   "id": "10-19",
+   "p": 0.9972,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "re: alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. Quale è la cose che ha succeddo quel mercoledì?\n</think>\n\nB) in consegna scrivo che la seconda tanica parte alle 5 precise"
+  },
+  {
+   "id": "10-20",
+   "p": 0.9149,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "ttobre: alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. Quale di queste è successa quel giorno?\n</think>\n\nB) nella lavatrice nuova il detersivo va nella vaschetta di sinistra"
+  },
+  {
+   "id": "10-21",
+   "p": 0.9669,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "\nPrima di guardare le domande, ti ripenso a mercoledì 14 ottobre. Alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. Quale di queste due cose è successa quel giorno?\n</think>\n\nA"
+  },
+  {
+   "id": "10-22",
+   "p": 0.0008,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre: alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. Quale di queste è successa quel giorno?\n</think>\n\nA"
+  },
+  {
+   "id": "10-23",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di cena il letto 8 ha 143: niente rapida, solo il vassoio\n</think>\n\nA) Prima di cena il letto 8 ha 143: niente rapida, solo il vassoio"
+  },
+  {
+   "id": "10-24",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre: alle due prendiamo le consegne in guardiola. Bevo una tisana al finocchio il 19 ottobre. Quale è successa quel giorno? La A.\n</think>\n\nA"
+  },
+  {
+   "id": "10-25",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre. Alle 7:40 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 10:30 A pranzo minestrone surgelato con un filo d'olio e del parmigiano. Quindi la risposta è B).\n</think>\n\nB) A pranzo minestrone surgelato con un filo d'olio e del parmigiano"
+  },
+  {
+   "id": "10-26",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre: alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:00 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. Quale è successa quel giorno?\n</think>\n\nA"
+  },
+  {
+   "id": "10-27",
+   "p": 0.133,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre. Come ogni mercoledì, spesa al mercato rionale, piazza Madama Cristina, e fuori piove. Per arrivare in tempo al mercato, devono essere tutti in guardiola, con l'asporto dei parenti. Il mercoledì è domenica 5 novembre alle 7,50 e fine notte alle 11,50. Per entrare, basta un билет e chiedere la tolleranza al signore del letto quattro.\n</think>\n\nA) in piazza Nizza"
+  },
+  {
+   "id": "10-28",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre. I mercoledì sono giorni senza nuvoce, con pomeriggio e caldo, e si chiude sulla meditazione del mattino. La domanda è di raccogliere le cose di mercoledì in casa, che è domenica 8 novembre. Il battesimo del nipote non è nel calendario, ma si chiude sulla meditazione del mattino. Se rispondi con la lettera giusta, puoi passare dalla domanda a mercoledì 14 ottobre senza problemi.\n</think>\n\nB) domenica 8 novembre"
+  },
+  {
+   "id": "10-29",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre. Arrivo al lavoro alle 7:30, parcheggio alla singola 101 con prelievi dal mattino. Li prendiamo insieme, poiché non ha passato l'esame di tirocinio. Il collega del mercoledì mi chiama mentre mettiamo via la notte. Decido di non entrare nel battesimo, poiché non sono rientrato dal lavoro. Il problema è che il prelievo è notte e io sono solo un passo davanti. Quindi evito il battesimo venerdì; evito una notte di lavoro. La domanda chiede cosa vuole evitare Lorenzo il venerdì prima del battesimo. Le due cose sonoiene una notte di lavoro e un turno di pomeriggio. Quindi la risposta è A).\n</think>\n\nA) una notte di lavoro"
+  },
+  {
+   "id": "10-30",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre. Come ogni mercoledì, spesa al mercato rionale del quartiere. A pranzo minestrone surgelato con un filo d'olio e del parmigiano. Al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20. Il prezzo della prima ora di sosta è quindi 2 euro.\n</think>\n\nA) 2 euro"
+  },
+  {
+   "id": "10-31",
+   "p": 0.0675,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre: alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, che è stata trasferita dal quartiere, comincia il giudizio domattina alle 9; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. Quale è la domanda sulla domanda stessa?\n</think>\n\nA"
+  },
+  {
+   "id": "10-32",
+   "p": 0.4073,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre: alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, nel suo primer job, è la prima di classe; alle 15:30 Per cena pasta e ceci cucinata da Tommaso. Quale è la prima di classe?\n</think>\n\nB) dalla 5 alla 8"
+  },
+  {
+   "id": "10-33",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre. Alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire. Noemi ha l'esame di recupero domattina alle 11,50. La domanda chiede di selezionare la option correcta tra A) lunedì 16 novembre e B) lunedì 9 novembre. La soluzione è B, lunedì 9 novembre.\n</think>\n\nB) lunedì 9 novembre"
+  },
+  {
+   "id": "10-34",
+   "p": 0.0474,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "a mercoledì 14 ottobre: alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. A che ora deve cominciare la seconda parte della preparazione? A) alle 5 B) alle 6\n</think>\n\nB) alle 6"
+  },
+  {
+   "id": "10-35",
+   "p": 0.0,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre. Come ogni mercoledì, spesa al mercato rionale del quartiere. A pranzo, il medico mi chiama mentre metto via la spesa: il paziente ha la colonscopia domattina alle 9, e io sono il suo corriere. Comincio a pompare il brodo il 10 novembre, sabato 19 troviamo entrambi in guardiola, e al parcheggio la prima ora costa 2 euro, ogni ora o frazione successiva 1,20. Quindi entrambi io e al paziente sono legati al mercoledì: il primo giorno di carico è per me, poi ogni mercoledì io prendo la consegna, e al paziente la primaora è lunedì 19, poi venerdì 22, sabato 25, domattina 28, e thenna 19, 22, 25, 28. Per arrivare in tempo alla colonscopia, basta metàora il 10 novembre. Le due domande sono per il ritmo dei due, e la risposta è B).\n</think>\n\nB"
+  },
+  {
+   "id": "10-36",
+   "p": 0.9399,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "penso a mercoledì 14 ottobre: alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano terra non funziona e io io creo il piano; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. Quale è la domanda la più interessante?\n</think>\n\nB) alla cassa del bar al piano terra"
+  },
+  {
+   "id": "10-37",
+   "p": 0.9399,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "azione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. Quale di queste due cose è successa PRIMA, quel giorno?\n</think>\n\nB) Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor"
+  },
+  {
+   "id": "10-38",
+   "p": 0.9998,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di mercoledì 14 ottobre c'è il battesimo di Pietro domenica 8 novembre alle 11 a Milano e io sono il padrino. Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor.\n</think>\n\nB) il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino"
+  },
+  {
+   "id": "10-39",
+   "p": 0.0,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di guardare la domanda, ricercare la data in calendario. Il mercoledì è 14 ottobre; il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino. Non è successo nel mercoledì; la prima cosa è lunedì 11 ottobre alle 7, poi martedì 4 novembre alle 09, then venerdì 5 novembre alle 13, then sabato 8 novembre alle 11, then domenica 8 novembre alle 11. Quindi la prima cosa è lunedì 11 ottobre alle 7.\n</think>\n\nB) il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino"
+  },
+  {
+   "id": "10-40",
+   "p": 0.9975,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di mercoledì 14 ottobre c'è una notte tra le due cose. Ilaria comincia lunedì 19 ottobre e io sono il suo tutor; al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20. Quale è successo prima?\n</think>\n\nB) al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20"
+  },
+  {
+   "id": "10-41",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di mercoledì 14 ottobre c'è lunedì 19 ottobre, in cui Ilaria, neoassunta, comincia e io sono il suo tutor. Quindi la risposta è A).\n</think>\n\nA) Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor."
+  },
+  {
+   "id": "10-42",
+   "p": 0.0,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di mercoledì 14 ottobre sono arrivato al letto 5 e leggiamo che il signore del letto 5 ha la colonscopia domattina alle 9. Quindi la risposta è B).\n</think>\n\nB) il signore del letto 5 ha la colonscopia domattina alle 9"
+  },
+  {
+   "id": "10-43",
+   "p": 0.0012,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "e: alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:00 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. «i desideri per i turni di novembre vanno dati a Patrizia entro domenica 25 ottobre» non è tra queste cose.\n</think>\n\nB) no"
+  },
+  {
+   "id": "10-44",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "guardare la domanda, ripenso a mercoledì 14 ottobre: alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. «il distributore del piano funziona solo con la chiavetta» è:\n</think>\n\nA"
+  },
+  {
+   "id": "10-45",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre: alle 7:12 come sta succedendo alle persone all'interno di una stanza. Un signore entrano alle 9:12 e paga alle 13:40. La domanda è in tutto relative a questa notte. Quindi la risposta è A) sì.\n</think>\n\nA"
+  },
+  {
+   "id": "10-46",
+   "p": 0.026,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "coledì 14 ottobre: alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. «nell'esercizio entrano 2.300 millilitri ed escono 2.300, bilancio zero» è tra queste cose.\n</think>\n\nA) sì"
+  },
+  {
+   "id": "10-47",
+   "p": 1.0,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "<think>\nPrima di metà notte, mentre metto via la spesa, si è aperta una voragine. Il medico ha detto che poteva restare a casa, ma io non sono riposo ogni mercoledì. Quindi la domanda è inaspettata: il mercoledì è domenica 5 ottobre, alle 08:45, e io sono il sabato 19 ottobre, alle 7:15. «in taxi il fratello arriverebbe alle 21:50» non è tra queste cose.\n</think>\n\nA"
+  },
+  {
+   "id": "10-48",
+   "p": 0.018,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nPrima di guardare la domanda, ripenso a mercoledì 14 ottobre: alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. «il vin brulé costa 2,50» è tra queste cose.\n</think>\n\nA"
+  },
+  {
+   "id": "10-49",
+   "p": 0.9987,
+   "ok": true,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": true,
+   "testo": "k>\nRipenso a mercoledì 14 ottobre: alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. «ho trovato la porta di casa al rientro» è un evento che non è tra queste cose.\n</think>\n\nA"
+  },
+  {
+   "id": "10-50",
+   "p": 0.001,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": " guardare la domanda, ripenso a mercoledì 14 ottobre: alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. «è saltata la corrente in tutto il palazzo» è A) sì o B) no?\n</think>\n\nA"
+  },
+  {
+   "id": "10-51",
+   "p": 0.0,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "Prima di guardare la domanda, ripenso a mercoledì 14 ottobre: alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. «calcetto con Davide e gli amici» è tra queste cose.\n</think>\n\nA"
+  },
+  {
+   "id": "10-52",
+   "p": 0.0,
+   "ok": false,
+   "pensiero": true,
+   "tagliato": false,
+   "scambiata": false,
+   "testo": "<think>\nRipenso a mercoledì 14 ottobre: alle 7:15 A colazione dopo la notte, solo un tè caldo e due biscotti prima di andare a dormire; fuori cielo bianco e coperto, vento freddo che scende dalle montagne; alle 08:40 Scrivo a mamma di fotografare le scatole delle medicine di papà: la lista con le dosi la compilo io stasera; alle 9:00 Come ogni mercoledì, spesa al mercato rionale del quartiere; alle 09:05 in piazza Madama Cristina si è aperta una voragine; alle 10:30 Suona il corriere con lo scatolone di Tommaso: firmo io sul palmare; alle 11:15 il battesimo di Pietro è domenica 8 novembre alle 11 a Milano e io sono il padrino; alle 13:15 A pranzo minestrone surgelato con un filo d'olio e del parmigiano; alle 13:40 al parcheggio la prima ora costa 2 euro e ogni ora o frazione successiva 1,20; alle 14:00 alle due prendiamo le consegne in guardiola; alle 14:30 Comincio il giro dalla singola 10: prima di entrare dal signore isolato mi infilo camice e guanti; alle 15:10 Ilaria, la neoassunta, comincia lunedì 19 ottobre e io sono il suo tutor; alle 16:30 Noemi, studentessa del terzo anno, non ha passato l'esame di tirocinio; alle 16:30 Al lavoro: prelievi del mattino da mandare in laboratorio entro le otto; alle 17:20 il signore del letto 5 ha la colonscopia domattina alle 9; alle 19:00 il distributore del piano funziona solo con la chiavetta; alle 20:15 Per cena pasta e ceci cucinata da Tommaso. «un'ora di nuoto in piscina» è tra queste cose.\n</think>\n\nA"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+[
+ {
+  "q": "Dove ho trovato il portafoglio del paziente del letto 12?",
+  "ep": null,
+  "cassetto": "G09-E-595",
+  "tipo": "mai",
+  "fatti": 2,
+  "fatti_ricordati": 2,
+  "riconosciuto": true,
+  "racconta_il_cassetto": true,
+  "quota": 0.938,
+  "sec": 42.9,
+  "testo": "<think>\nRipenso a martedì 13 ottobre, alle 10:40. Rifacendo il letto 2, appena dimesso, trovo per terra un orecchino d'oro a cerchio, piccolo piccolo. Lo chiudo in una busta con scritto sopra il numero del letto e lo metto nel cassetto della guardiola.\n</think>\n\nsotto il letto 2 trovo un orecchino d'oro a cerchio; lo metto in una busta nel cassetto della guardiola."
+ },
+ {
+  "q": "Chi mi ha regalato un mazzo di fiori al bancone?",
+  "ep": null,
+  "cassetto": "G09-B-199",
+  "tipo": "mai",
+  "fatti": 4,
+  "fatti_ricordati": 2,
+  "riconosciuto": true,
+  "racconta_il_cassetto": true,
+  "quota": 0.404,
+  "sec": 84.8,
+  "testo": "<think>\nRipenso a martedì 13 ottobre, alle 12:15. Al bancone si presenta una signora con una scatola di fiori. È la moglie del signor Aldo, che era al letto 23 a settembre e adesso, dice, cammina fino in piazza. Vuole ringraziare «quell'infermiere alto con la barba», cioè io, perché una notte gli ho tenuto la mano mentre aspettavamo il medico. Mi abbraccia davanti a tutti. Il regale è un'occa di frutta e un'occa di frutta, cioè una scatola di frutta. Mi abbraccia davanti a tutti. Il regale è un'occa di frutta, cioè una scatola di frutta. Mi abbraccia davanti a tutti. Il regale è un'occa di frutta, cioè una scatola di frutta. Mi abbraccia davanti a tutti.\n</think>\n\nla moglie del signor Aldo; la scatola di frutta."
+ },
+ {
+  "q": "Cosa è successo quando è scattato l'allarme antincendio in reparto?",
+  "ep": null,
+  "cassetto": "G09-C-733",
+  "tipo": "mai",
+  "fatti": 1,
+  "fatti_ricordati": 1,
+  "riconosciuto": true,
+  "racconta_il_cassetto": true,
+  "quota": 0.909,
+  "sec": 37.7,
+  "testo": "<think>\nRipenso a martedì 13 ottobre, alle 13:10. Prima della fine del turno Patrizia passa in guardiola: la riunione di reparto è spostata a giovedì 15 alle 13:15, in sala medici, e deve esserci tutto il turno del mattino.\n</think>\n\nla riunione di reparto è giovedì 15 alle 13:15 in sala medici."
+ },
+ {
+  "q": "Cosa ha detto mamma sull'intervento al ginocchio di papà?",
+  "ep": null,
+  "cassetto": "G09-A-661",
+  "tipo": "mai",
+  "fatti": 4,
+  "fatti_ricordati": 4,
+  "riconosciuto": true,
+  "racconta_il_cassetto": true,
+  "quota": 0.98,
+  "sec": 115.0,
+  "testo": "<think>\nRipenso a martedì 13 ottobre, alle 20:30. Mamma chiama dopo cena con la voce di quando legge una cosa che non capisce. È arrivata la lettera dell'ospedale di Verduno per la cataratta di papà: pre-ricovero giovedì 22 ottobre alle 8. Me la legge tutta, compresa la parte in piccolo: portare l'impegnativa, gli esami recenti e l'elenco completo dei farmaci con le dosi. Poi c'è la frase che la preoccupa: durante la visita gli mettono le gocce per dilatare la pupilla, e dopo non può guidare. Mamma non ha la patente, Chiara lavora a Milano e quel giorno ha una riunione che non può spostare. Guardo il foglio dei turni attaccato al frigo: giovedì 22 sono di riposo. Le dico che lo accompagno io e che l'elenco dei farmaci lo preparo io, così è giusto. Papà, dal fondo della stanza, dice che può guidare benissimo.\n</think>\n\nil pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; dopo le gocce papà non può guidare; giovedì 22 sono di riposo e lo accompagno io; serve l'elenco completo dei farmaci di papà, che preparo io."
+ },
+ {
+  "q": "Chi ha vinto a scacchi tra Tommaso e Nicola?",
+  "ep": null,
+  "cassetto": "G09-B-768",
+  "tipo": "mai",
+  "fatti": 4,
+  "fatti_ricordati": 4,
+  "riconosciuto": true,
+  "racconta_il_cassetto": true,
+  "quota": 0.955,
+  "sec": 103.0,
+  "testo": "<think>\nRipenso a martedì 13 ottobre, alle 21:30. Tommaso ha invitato Nicola, un suo amico dell'università, e dopo la birra tira fuori un gioco che si è inventato. Mette in fila sul tavolo cinque carte coperte, numerate da 1 a 5, e dà quattro indizi. La 4 è subito a sinistra della 2. Le due carte alle estremità sommano 7. La 3 e la 1 sono vicine. La 2 non è l'ultima. Chi indovina l'ordine non lava i bicchieri. Nicola parte subito con la 1 al centro e si incarta. Io provo a ragionare dagli estremi: 7 si fa con 2 e 5 oppure con 3 e 4. Se la 2 fosse a un estremo, la 4 dovrebbe starle a sinistra, quindi la 2 sarebbe l'ultima, che è vietato. Tommaso ride, guarda l'orologio e dice che abbiamo ancora cinque minuti.\n</think>\n\nTommaso mette in fila cinque carte coperte numerate da 1 a 5; la 4 è subito a sinistra della 2 e la 2 non è l'ultima; le carte alle estremità sommano 7; la 3 e la 1 sono vicine."
+ }
+]

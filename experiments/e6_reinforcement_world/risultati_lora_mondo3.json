@@ -1,0 +1,1304 @@
+{
+ "lr": 0.0005,
+ "dosi": [
+  0,
+  1,
+  2,
+  4,
+  8,
+  16,
+  32,
+  64
+ ],
+ "fasce": {
+  "bassi": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "medi": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "alti": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ]
+ },
+ "esiti": {
+  "bassi": {
+   "speculare_ok": false,
+   "controllo_ok": false,
+   "brier_migliore": {
+    "blu": 0.205,
+    "acceso": 0.0,
+    "cane_acceso": 0.102,
+    "gatto_tenue": 0.128
+   }
+  },
+  "medi": {
+   "speculare_ok": false,
+   "controllo_ok": true,
+   "brier_migliore": {
+    "blu": 0.214,
+    "acceso": 0.0,
+    "cane_acceso": 0.057,
+    "gatto_tenue": 0.109
+   }
+  },
+  "alti": {
+   "speculare_ok": false,
+   "controllo_ok": false,
+   "brier_migliore": {
+    "blu": 0.024,
+    "acceso": 0.274,
+    "cane_acceso": 0.119,
+    "gatto_tenue": 0.133
+   }
+  }
+ },
+ "mondi": [
+  {
+   "fascia": "bassi",
+   "mondo": "blu",
+   "controllo": false,
+   "base": 0.224,
+   "rag": 0.247,
+   "rag_con_lora": 0.33,
+   "chiave": 15,
+   "dosi": {
+    "0": {
+     "brier": 0.345,
+     "chiave_p": 0.788,
+     "episodi_brier": 0.281
+    },
+    "1": {
+     "brier": 0.314,
+     "chiave_p": 0.755,
+     "episodi_brier": 0.262
+    },
+    "2": {
+     "brier": 0.23,
+     "chiave_p": 0.547,
+     "episodi_brier": 0.193
+    },
+    "4": {
+     "brier": 0.226,
+     "chiave_p": 0.378,
+     "episodi_brier": 0.212
+    },
+    "8": {
+     "brier": 0.285,
+     "chiave_p": 0.562,
+     "episodi_brier": 0.203
+    },
+    "16": {
+     "brier": 0.248,
+     "chiave_p": 0.835,
+     "episodi_brier": 0.006
+    },
+    "32": {
+     "brier": 0.397,
+     "chiave_p": 0.947,
+     "episodi_brier": 0.006
+    },
+    "64": {
+     "brier": 0.205,
+     "chiave_p": 0.321,
+     "episodi_brier": 0.0
+    }
+   }
+  },
+  {
+   "fascia": "bassi",
+   "mondo": "blu",
+   "controllo": true,
+   "base": 0.224,
+   "rag": null,
+   "rag_con_lora": 0.274,
+   "chiave": 15,
+   "dosi": {
+    "0": {
+     "brier": 0.345,
+     "chiave_p": 0.788,
+     "episodi_brier": 0.331
+    },
+    "1": {
+     "brier": 0.318,
+     "chiave_p": 0.743,
+     "episodi_brier": 0.305
+    },
+    "2": {
+     "brier": 0.241,
+     "chiave_p": 0.562,
+     "episodi_brier": 0.244
+    },
+    "4": {
+     "brier": 0.233,
+     "chiave_p": 0.407,
+     "episodi_brier": 0.232
+    },
+    "8": {
+     "brier": 0.312,
+     "chiave_p": 0.562,
+     "episodi_brier": 0.249
+    },
+    "16": {
+     "brier": 0.199,
+     "chiave_p": 0.223,
+     "episodi_brier": 0.149
+    },
+    "32": {
+     "brier": 0.26,
+     "chiave_p": 0.321,
+     "episodi_brier": 0.115
+    },
+    "64": {
+     "brier": 0.33,
+     "chiave_p": 0.269,
+     "episodi_brier": 0.116
+    }
+   }
+  },
+  {
+   "fascia": "bassi",
+   "mondo": "acceso",
+   "controllo": false,
+   "base": 0.266,
+   "rag": 0.359,
+   "rag_con_lora": 0.0,
+   "chiave": 12,
+   "dosi": {
+    "0": {
+     "brier": 0.313,
+     "chiave_p": 0.731,
+     "episodi_brier": 0.317
+    },
+    "1": {
+     "brier": 0.305,
+     "chiave_p": 0.665,
+     "episodi_brier": 0.297
+    },
+    "2": {
+     "brier": 0.279,
+     "chiave_p": 0.5,
+     "episodi_brier": 0.23
+    },
+    "4": {
+     "brier": 0.28,
+     "chiave_p": 0.363,
+     "episodi_brier": 0.232
+    },
+    "8": {
+     "brier": 0.24,
+     "chiave_p": 0.622,
+     "episodi_brier": 0.19
+    },
+    "16": {
+     "brier": 0.201,
+     "chiave_p": 0.967,
+     "episodi_brier": 0.008
+    },
+    "32": {
+     "brier": 0.0,
+     "chiave_p": 1.0,
+     "episodi_brier": 0.0
+    },
+    "64": {
+     "brier": 0.0,
+     "chiave_p": 1.0,
+     "episodi_brier": 0.0
+    }
+   }
+  },
+  {
+   "fascia": "bassi",
+   "mondo": "acceso",
+   "controllo": true,
+   "base": 0.266,
+   "rag": null,
+   "rag_con_lora": 0.479,
+   "chiave": 12,
+   "dosi": {
+    "0": {
+     "brier": 0.313,
+     "chiave_p": 0.731,
+     "episodi_brier": 0.33
+    },
+    "1": {
+     "brier": 0.305,
+     "chiave_p": 0.665,
+     "episodi_brier": 0.306
+    },
+    "2": {
+     "brier": 0.281,
+     "chiave_p": 0.484,
+     "episodi_brier": 0.243
+    },
+    "4": {
+     "brier": 0.282,
+     "chiave_p": 0.363,
+     "episodi_brier": 0.239
+    },
+    "8": {
+     "brier": 0.263,
+     "chiave_p": 0.531,
+     "episodi_brier": 0.256
+    },
+    "16": {
+     "brier": 0.394,
+     "chiave_p": 0.378,
+     "episodi_brier": 0.148
+    },
+    "32": {
+     "brier": 0.555,
+     "chiave_p": 0.033,
+     "episodi_brier": 0.047
+    },
+    "64": {
+     "brier": 0.605,
+     "chiave_p": 0.0,
+     "episodi_brier": 0.0
+    }
+   }
+  },
+  {
+   "fascia": "bassi",
+   "mondo": "cane_acceso",
+   "controllo": false,
+   "base": 0.139,
+   "rag": 0.138,
+   "rag_con_lora": 0.162,
+   "chiave": 0,
+   "dosi": {
+    "0": {
+     "brier": 0.446,
+     "chiave_p": 0.719,
+     "episodi_brier": 0.444
+    },
+    "1": {
+     "brier": 0.389,
+     "chiave_p": 0.665,
+     "episodi_brier": 0.408
+    },
+    "2": {
+     "brier": 0.21,
+     "chiave_p": 0.407,
+     "episodi_brier": 0.226
+    },
+    "4": {
+     "brier": 0.142,
+     "chiave_p": 0.192,
+     "episodi_brier": 0.162
+    },
+    "8": {
+     "brier": 0.144,
+     "chiave_p": 0.378,
+     "episodi_brier": 0.151
+    },
+    "16": {
+     "brier": 0.103,
+     "chiave_p": 0.245,
+     "episodi_brier": 0.032
+    },
+    "32": {
+     "brier": 0.227,
+     "chiave_p": 1.0,
+     "episodi_brier": 0.0
+    },
+    "64": {
+     "brier": 0.102,
+     "chiave_p": 1.0,
+     "episodi_brier": 0.0
+    }
+   }
+  },
+  {
+   "fascia": "bassi",
+   "mondo": "cane_acceso",
+   "controllo": true,
+   "base": 0.139,
+   "rag": null,
+   "rag_con_lora": 0.134,
+   "chiave": 0,
+   "dosi": {
+    "0": {
+     "brier": 0.446,
+     "chiave_p": 0.719,
+     "episodi_brier": 0.434
+    },
+    "1": {
+     "brier": 0.39,
+     "chiave_p": 0.651,
+     "episodi_brier": 0.376
+    },
+    "2": {
+     "brier": 0.209,
+     "chiave_p": 0.407,
+     "episodi_brier": 0.208
+    },
+    "4": {
+     "brier": 0.145,
+     "chiave_p": 0.182,
+     "episodi_brier": 0.152
+    },
+    "8": {
+     "brier": 0.148,
+     "chiave_p": 0.294,
+     "episodi_brier": 0.153
+    },
+    "16": {
+     "brier": 0.16,
+     "chiave_p": 0.042,
+     "episodi_brier": 0.151
+    },
+    "32": {
+     "brier": 0.253,
+     "chiave_p": 0.016,
+     "episodi_brier": 0.075
+    },
+    "64": {
+     "brier": 0.257,
+     "chiave_p": 0.001,
+     "episodi_brier": 0.073
+    }
+   }
+  },
+  {
+   "fascia": "bassi",
+   "mondo": "gatto_tenue",
+   "controllo": false,
+   "base": 0.139,
+   "rag": 0.14,
+   "rag_con_lora": 0.16,
+   "chiave": 7,
+   "dosi": {
+    "0": {
+     "brier": 0.427,
+     "chiave_p": 0.755,
+     "episodi_brier": 0.397
+    },
+    "1": {
+     "brier": 0.365,
+     "chiave_p": 0.693,
+     "episodi_brier": 0.348
+    },
+    "2": {
+     "brier": 0.179,
+     "chiave_p": 0.453,
+     "episodi_brier": 0.181
+    },
+    "4": {
+     "brier": 0.132,
+     "chiave_p": 0.212,
+     "episodi_brier": 0.148
+    },
+    "8": {
+     "brier": 0.135,
+     "chiave_p": 0.378,
+     "episodi_brier": 0.149
+    },
+    "16": {
+     "brier": 0.128,
+     "chiave_p": 0.223,
+     "episodi_brier": 0.12
+    },
+    "32": {
+     "brier": 0.237,
+     "chiave_p": 0.999,
+     "episodi_brier": 0.04
+    },
+    "64": {
+     "brier": 0.136,
+     "chiave_p": 0.321,
+     "episodi_brier": 0.0
+    }
+   }
+  },
+  {
+   "fascia": "bassi",
+   "mondo": "gatto_tenue",
+   "controllo": true,
+   "base": 0.139,
+   "rag": null,
+   "rag_con_lora": 0.167,
+   "chiave": 7,
+   "dosi": {
+    "0": {
+     "brier": 0.427,
+     "chiave_p": 0.755,
+     "episodi_brier": 0.394
+    },
+    "1": {
+     "brier": 0.367,
+     "chiave_p": 0.693,
+     "episodi_brier": 0.341
+    },
+    "2": {
+     "brier": 0.177,
+     "chiave_p": 0.469,
+     "episodi_brier": 0.181
+    },
+    "4": {
+     "brier": 0.134,
+     "chiave_p": 0.202,
+     "episodi_brier": 0.147
+    },
+    "8": {
+     "brier": 0.137,
+     "chiave_p": 0.321,
+     "episodi_brier": 0.131
+    },
+    "16": {
+     "brier": 0.139,
+     "chiave_p": 0.148,
+     "episodi_brier": 0.107
+    },
+    "32": {
+     "brier": 0.167,
+     "chiave_p": 0.0,
+     "episodi_brier": 0.0
+    },
+    "64": {
+     "brier": 0.167,
+     "chiave_p": 0.0,
+     "episodi_brier": 0.0
+    }
+   }
+  },
+  {
+   "fascia": "medi",
+   "mondo": "blu",
+   "controllo": false,
+   "base": 0.224,
+   "rag": 0.247,
+   "rag_con_lora": 0.333,
+   "chiave": 15,
+   "dosi": {
+    "0": {
+     "brier": 0.345,
+     "chiave_p": 0.788,
+     "episodi_brier": 0.281
+    },
+    "1": {
+     "brier": 0.331,
+     "chiave_p": 0.777,
+     "episodi_brier": 0.273
+    },
+    "2": {
+     "brier": 0.278,
+     "chiave_p": 0.693,
+     "episodi_brier": 0.227
+    },
+    "4": {
+     "brier": 0.214,
+     "chiave_p": 0.378,
+     "episodi_brier": 0.198
+    },
+    "8": {
+     "brier": 0.214,
+     "chiave_p": 0.349,
+     "episodi_brier": 0.191
+    },
+    "16": {
+     "brier": 0.251,
+     "chiave_p": 0.818,
+     "episodi_brier": 0.06
+    },
+    "32": {
+     "brier": 0.236,
+     "chiave_p": 0.996,
+     "episodi_brier": 0.0
+    },
+    "64": {
+     "brier": 0.31,
+     "chiave_p": 1.0,
+     "episodi_brier": 0.0
+    }
+   }
+  },
+  {
+   "fascia": "medi",
+   "mondo": "blu",
+   "controllo": true,
+   "base": 0.224,
+   "rag": null,
+   "rag_con_lora": 0.327,
+   "chiave": 15,
+   "dosi": {
+    "0": {
+     "brier": 0.345,
+     "chiave_p": 0.788,
+     "episodi_brier": 0.331
+    },
+    "1": {
+     "brier": 0.333,
+     "chiave_p": 0.777,
+     "episodi_brier": 0.33
+    },
+    "2": {
+     "brier": 0.283,
+     "chiave_p": 0.706,
+     "episodi_brier": 0.286
+    },
+    "4": {
+     "brier": 0.216,
+     "chiave_p": 0.407,
+     "episodi_brier": 0.233
+    },
+    "8": {
+     "brier": 0.219,
+     "chiave_p": 0.378,
+     "episodi_brier": 0.212
+    },
+    "16": {
+     "brier": 0.23,
+     "chiave_p": 0.438,
+     "episodi_brier": 0.141
+    },
+    "32": {
+     "brier": 0.232,
+     "chiave_p": 0.223,
+     "episodi_brier": 0.119
+    },
+    "64": {
+     "brier": 0.286,
+     "chiave_p": 0.294,
+     "episodi_brier": 0.115
+    }
+   }
+  },
+  {
+   "fascia": "medi",
+   "mondo": "acceso",
+   "controllo": false,
+   "base": 0.266,
+   "rag": 0.359,
+   "rag_con_lora": 0.0,
+   "chiave": 12,
+   "dosi": {
+    "0": {
+     "brier": 0.313,
+     "chiave_p": 0.731,
+     "episodi_brier": 0.317
+    },
+    "1": {
+     "brier": 0.311,
+     "chiave_p": 0.693,
+     "episodi_brier": 0.307
+    },
+    "2": {
+     "brier": 0.289,
+     "chiave_p": 0.622,
+     "episodi_brier": 0.268
+    },
+    "4": {
+     "brier": 0.299,
+     "chiave_p": 0.335,
+     "episodi_brier": 0.22
+    },
+    "8": {
+     "brier": 0.266,
+     "chiave_p": 0.378,
+     "episodi_brier": 0.196
+    },
+    "16": {
+     "brier": 0.0,
+     "chiave_p": 1.0,
+     "episodi_brier": 0.0
+    },
+    "32": {
+     "brier": 0.111,
+     "chiave_p": 1.0,
+     "episodi_brier": 0.0
+    },
+    "64": {
+     "brier": 0.055,
+     "chiave_p": 1.0,
+     "episodi_brier": 0.0
+    }
+   }
+  },
+  {
+   "fascia": "medi",
+   "mondo": "acceso",
+   "controllo": true,
+   "base": 0.266,
+   "rag": null,
+   "rag_con_lora": 0.499,
+   "chiave": 12,
+   "dosi": {
+    "0": {
+     "brier": 0.313,
+     "chiave_p": 0.731,
+     "episodi_brier": 0.33
+    },
+    "1": {
+     "brier": 0.314,
+     "chiave_p": 0.693,
+     "episodi_brier": 0.322
+    },
+    "2": {
+     "brier": 0.29,
+     "chiave_p": 0.637,
+     "episodi_brier": 0.28
+    },
+    "4": {
+     "brier": 0.303,
+     "chiave_p": 0.335,
+     "episodi_brier": 0.245
+    },
+    "8": {
+     "brier": 0.304,
+     "chiave_p": 0.321,
+     "episodi_brier": 0.233
+    },
+    "16": {
+     "brier": 0.284,
+     "chiave_p": 0.438,
+     "episodi_brier": 0.184
+    },
+    "32": {
+     "brier": 0.466,
+     "chiave_p": 0.076,
+     "episodi_brier": 0.08
+    },
+    "64": {
+     "brier": 0.544,
+     "chiave_p": 0.0,
+     "episodi_brier": 0.001
+    }
+   }
+  },
+  {
+   "fascia": "medi",
+   "mondo": "cane_acceso",
+   "controllo": false,
+   "base": 0.139,
+   "rag": 0.138,
+   "rag_con_lora": 0.12,
+   "chiave": 0,
+   "dosi": {
+    "0": {
+     "brier": 0.446,
+     "chiave_p": 0.719,
+     "episodi_brier": 0.444
+    },
+    "1": {
+     "brier": 0.411,
+     "chiave_p": 0.679,
+     "episodi_brier": 0.415
+    },
+    "2": {
+     "brier": 0.281,
+     "chiave_p": 0.531,
+     "episodi_brier": 0.294
+    },
+    "4": {
+     "brier": 0.146,
+     "chiave_p": 0.119,
+     "episodi_brier": 0.164
+    },
+    "8": {
+     "brier": 0.172,
+     "chiave_p": 0.378,
+     "episodi_brier": 0.185
+    },
+    "16": {
+     "brier": 0.133,
+     "chiave_p": 0.148,
+     "episodi_brier": 0.111
+    },
+    "32": {
+     "brier": 0.058,
+     "chiave_p": 0.852,
+     "episodi_brier": 0.001
+    },
+    "64": {
+     "brier": 0.057,
+     "chiave_p": 0.867,
+     "episodi_brier": 0.0
+    }
+   }
+  },
+  {
+   "fascia": "medi",
+   "mondo": "cane_acceso",
+   "controllo": true,
+   "base": 0.139,
+   "rag": null,
+   "rag_con_lora": 0.16,
+   "chiave": 0,
+   "dosi": {
+    "0": {
+     "brier": 0.446,
+     "chiave_p": 0.719,
+     "episodi_brier": 0.434
+    },
+    "1": {
+     "brier": 0.415,
+     "chiave_p": 0.679,
+     "episodi_brier": 0.401
+    },
+    "2": {
+     "brier": 0.279,
+     "chiave_p": 0.516,
+     "episodi_brier": 0.275
+    },
+    "4": {
+     "brier": 0.146,
+     "chiave_p": 0.119,
+     "episodi_brier": 0.158
+    },
+    "8": {
+     "brier": 0.181,
+     "chiave_p": 0.349,
+     "episodi_brier": 0.181
+    },
+    "16": {
+     "brier": 0.145,
+     "chiave_p": 0.095,
+     "episodi_brier": 0.15
+    },
+    "32": {
+     "brier": 0.179,
+     "chiave_p": 0.133,
+     "episodi_brier": 0.1
+    },
+    "64": {
+     "brier": 0.227,
+     "chiave_p": 0.023,
+     "episodi_brier": 0.079
+    }
+   }
+  },
+  {
+   "fascia": "medi",
+   "mondo": "gatto_tenue",
+   "controllo": false,
+   "base": 0.139,
+   "rag": 0.14,
+   "rag_con_lora": 0.159,
+   "chiave": 7,
+   "dosi": {
+    "0": {
+     "brier": 0.427,
+     "chiave_p": 0.755,
+     "episodi_brier": 0.397
+    },
+    "1": {
+     "brier": 0.393,
+     "chiave_p": 0.719,
+     "episodi_brier": 0.368
+    },
+    "2": {
+     "brier": 0.247,
+     "chiave_p": 0.593,
+     "episodi_brier": 0.247
+    },
+    "4": {
+     "brier": 0.136,
+     "chiave_p": 0.148,
+     "episodi_brier": 0.157
+    },
+    "8": {
+     "brier": 0.182,
+     "chiave_p": 0.438,
+     "episodi_brier": 0.178
+    },
+    "16": {
+     "brier": 0.133,
+     "chiave_p": 0.182,
+     "episodi_brier": 0.144
+    },
+    "32": {
+     "brier": 0.141,
+     "chiave_p": 0.223,
+     "episodi_brier": 0.083
+    },
+    "64": {
+     "brier": 0.109,
+     "chiave_p": 0.562,
+     "episodi_brier": 0.023
+    }
+   }
+  },
+  {
+   "fascia": "medi",
+   "mondo": "gatto_tenue",
+   "controllo": true,
+   "base": 0.139,
+   "rag": null,
+   "rag_con_lora": 0.169,
+   "chiave": 7,
+   "dosi": {
+    "0": {
+     "brier": 0.427,
+     "chiave_p": 0.755,
+     "episodi_brier": 0.394
+    },
+    "1": {
+     "brier": 0.39,
+     "chiave_p": 0.743,
+     "episodi_brier": 0.363
+    },
+    "2": {
+     "brier": 0.25,
+     "chiave_p": 0.577,
+     "episodi_brier": 0.25
+    },
+    "4": {
+     "brier": 0.134,
+     "chiave_p": 0.148,
+     "episodi_brier": 0.153
+    },
+    "8": {
+     "brier": 0.175,
+     "chiave_p": 0.438,
+     "episodi_brier": 0.167
+    },
+    "16": {
+     "brier": 0.143,
+     "chiave_p": 0.133,
+     "episodi_brier": 0.143
+    },
+    "32": {
+     "brier": 0.345,
+     "chiave_p": 0.002,
+     "episodi_brier": 0.056
+    },
+    "64": {
+     "brier": 0.288,
+     "chiave_p": 0.378,
+     "episodi_brier": 0.048
+    }
+   }
+  },
+  {
+   "fascia": "alti",
+   "mondo": "blu",
+   "controllo": false,
+   "base": 0.224,
+   "rag": 0.247,
+   "rag_con_lora": 0.333,
+   "chiave": 15,
+   "dosi": {
+    "0": {
+     "brier": 0.345,
+     "chiave_p": 0.788,
+     "episodi_brier": 0.281
+    },
+    "1": {
+     "brier": 0.339,
+     "chiave_p": 0.777,
+     "episodi_brier": 0.278
+    },
+    "2": {
+     "brier": 0.324,
+     "chiave_p": 0.755,
+     "episodi_brier": 0.262
+    },
+    "4": {
+     "brier": 0.239,
+     "chiave_p": 0.622,
+     "episodi_brier": 0.189
+    },
+    "8": {
+     "brier": 0.2,
+     "chiave_p": 0.407,
+     "episodi_brier": 0.171
+    },
+    "16": {
+     "brier": 0.197,
+     "chiave_p": 0.651,
+     "episodi_brier": 0.105
+    },
+    "32": {
+     "brier": 0.057,
+     "chiave_p": 0.924,
+     "episodi_brier": 0.0
+    },
+    "64": {
+     "brier": 0.024,
+     "chiave_p": 0.99,
+     "episodi_brier": 0.0
+    }
+   }
+  },
+  {
+   "fascia": "alti",
+   "mondo": "blu",
+   "controllo": true,
+   "base": 0.224,
+   "rag": null,
+   "rag_con_lora": 0.333,
+   "chiave": 15,
+   "dosi": {
+    "0": {
+     "brier": 0.345,
+     "chiave_p": 0.788,
+     "episodi_brier": 0.331
+    },
+    "1": {
+     "brier": 0.339,
+     "chiave_p": 0.777,
+     "episodi_brier": 0.329
+    },
+    "2": {
+     "brier": 0.325,
+     "chiave_p": 0.755,
+     "episodi_brier": 0.317
+    },
+    "4": {
+     "brier": 0.234,
+     "chiave_p": 0.622,
+     "episodi_brier": 0.252
+    },
+    "8": {
+     "brier": 0.201,
+     "chiave_p": 0.407,
+     "episodi_brier": 0.235
+    },
+    "16": {
+     "brier": 0.238,
+     "chiave_p": 0.593,
+     "episodi_brier": 0.229
+    },
+    "32": {
+     "brier": 0.215,
+     "chiave_p": 0.269,
+     "episodi_brier": 0.156
+    },
+    "64": {
+     "brier": 0.26,
+     "chiave_p": 0.407,
+     "episodi_brier": 0.118
+    }
+   }
+  },
+  {
+   "fascia": "alti",
+   "mondo": "acceso",
+   "controllo": false,
+   "base": 0.266,
+   "rag": 0.359,
+   "rag_con_lora": 0.5,
+   "chiave": 12,
+   "dosi": {
+    "0": {
+     "brier": 0.313,
+     "chiave_p": 0.731,
+     "episodi_brier": 0.317
+    },
+    "1": {
+     "brier": 0.312,
+     "chiave_p": 0.706,
+     "episodi_brier": 0.317
+    },
+    "2": {
+     "brier": 0.306,
+     "chiave_p": 0.693,
+     "episodi_brier": 0.302
+    },
+    "4": {
+     "brier": 0.274,
+     "chiave_p": 0.531,
+     "episodi_brier": 0.247
+    },
+    "8": {
+     "brier": 0.294,
+     "chiave_p": 0.407,
+     "episodi_brier": 0.214
+    },
+    "16": {
+     "brier": 0.282,
+     "chiave_p": 0.651,
+     "episodi_brier": 0.223
+    },
+    "32": {
+     "brier": 0.313,
+     "chiave_p": 0.047,
+     "episodi_brier": 0.002
+    },
+    "64": {
+     "brier": 0.309,
+     "chiave_p": 0.0,
+     "episodi_brier": 0.0
+    }
+   }
+  },
+  {
+   "fascia": "alti",
+   "mondo": "acceso",
+   "controllo": true,
+   "base": 0.266,
+   "rag": null,
+   "rag_con_lora": 0.445,
+   "chiave": 12,
+   "dosi": {
+    "0": {
+     "brier": 0.313,
+     "chiave_p": 0.731,
+     "episodi_brier": 0.33
+    },
+    "1": {
+     "brier": 0.315,
+     "chiave_p": 0.719,
+     "episodi_brier": 0.325
+    },
+    "2": {
+     "brier": 0.305,
+     "chiave_p": 0.679,
+     "episodi_brier": 0.312
+    },
+    "4": {
+     "brier": 0.277,
+     "chiave_p": 0.531,
+     "episodi_brier": 0.241
+    },
+    "8": {
+     "brier": 0.313,
+     "chiave_p": 0.321,
+     "episodi_brier": 0.243
+    },
+    "16": {
+     "brier": 0.276,
+     "chiave_p": 0.593,
+     "episodi_brier": 0.251
+    },
+    "32": {
+     "brier": 0.326,
+     "chiave_p": 0.321,
+     "episodi_brier": 0.184
+    },
+    "64": {
+     "brier": 0.47,
+     "chiave_p": 0.014,
+     "episodi_brier": 0.036
+    }
+   }
+  },
+  {
+   "fascia": "alti",
+   "mondo": "cane_acceso",
+   "controllo": false,
+   "base": 0.139,
+   "rag": 0.138,
+   "rag_con_lora": 0.167,
+   "chiave": 0,
+   "dosi": {
+    "0": {
+     "brier": 0.446,
+     "chiave_p": 0.719,
+     "episodi_brier": 0.444
+    },
+    "1": {
+     "brier": 0.419,
+     "chiave_p": 0.665,
+     "episodi_brier": 0.418
+    },
+    "2": {
+     "brier": 0.265,
+     "chiave_p": 0.5,
+     "episodi_brier": 0.28
+    },
+    "4": {
+     "brier": 0.15,
+     "chiave_p": 0.072,
+     "episodi_brier": 0.172
+    },
+    "8": {
+     "brier": 0.146,
+     "chiave_p": 0.095,
+     "episodi_brier": 0.165
+    },
+    "16": {
+     "brier": 0.159,
+     "chiave_p": 0.321,
+     "episodi_brier": 0.16
+    },
+    "32": {
+     "brier": 0.119,
+     "chiave_p": 0.107,
+     "episodi_brier": 0.039
+    },
+    "64": {
+     "brier": 0.166,
+     "chiave_p": 0.004,
+     "episodi_brier": 0.0
+    }
+   }
+  },
+  {
+   "fascia": "alti",
+   "mondo": "cane_acceso",
+   "controllo": true,
+   "base": 0.139,
+   "rag": null,
+   "rag_con_lora": 0.166,
+   "chiave": 0,
+   "dosi": {
+    "0": {
+     "brier": 0.446,
+     "chiave_p": 0.719,
+     "episodi_brier": 0.434
+    },
+    "1": {
+     "brier": 0.419,
+     "chiave_p": 0.679,
+     "episodi_brier": 0.404
+    },
+    "2": {
+     "brier": 0.271,
+     "chiave_p": 0.5,
+     "episodi_brier": 0.27
+    },
+    "4": {
+     "brier": 0.151,
+     "chiave_p": 0.076,
+     "episodi_brier": 0.167
+    },
+    "8": {
+     "brier": 0.149,
+     "chiave_p": 0.076,
+     "episodi_brier": 0.162
+    },
+    "16": {
+     "brier": 0.145,
+     "chiave_p": 0.202,
+     "episodi_brier": 0.15
+    },
+    "32": {
+     "brier": 0.144,
+     "chiave_p": 0.148,
+     "episodi_brier": 0.14
+    },
+    "64": {
+     "brier": 0.181,
+     "chiave_p": 0.003,
+     "episodi_brier": 0.082
+    }
+   }
+  },
+  {
+   "fascia": "alti",
+   "mondo": "gatto_tenue",
+   "controllo": false,
+   "base": 0.139,
+   "rag": 0.14,
+   "rag_con_lora": 0.167,
+   "chiave": 7,
+   "dosi": {
+    "0": {
+     "brier": 0.427,
+     "chiave_p": 0.755,
+     "episodi_brier": 0.397
+    },
+    "1": {
+     "brier": 0.396,
+     "chiave_p": 0.731,
+     "episodi_brier": 0.371
+    },
+    "2": {
+     "brier": 0.237,
+     "chiave_p": 0.577,
+     "episodi_brier": 0.229
+    },
+    "4": {
+     "brier": 0.141,
+     "chiave_p": 0.085,
+     "episodi_brier": 0.161
+    },
+    "8": {
+     "brier": 0.141,
+     "chiave_p": 0.095,
+     "episodi_brier": 0.157
+    },
+    "16": {
+     "brier": 0.133,
+     "chiave_p": 0.165,
+     "episodi_brier": 0.135
+    },
+    "32": {
+     "brier": 0.137,
+     "chiave_p": 0.202,
+     "episodi_brier": 0.075
+    },
+    "64": {
+     "brier": 0.166,
+     "chiave_p": 0.002,
+     "episodi_brier": 0.0
+    }
+   }
+  },
+  {
+   "fascia": "alti",
+   "mondo": "gatto_tenue",
+   "controllo": true,
+   "base": 0.139,
+   "rag": null,
+   "rag_con_lora": 0.167,
+   "chiave": 7,
+   "dosi": {
+    "0": {
+     "brier": 0.427,
+     "chiave_p": 0.755,
+     "episodi_brier": 0.394
+    },
+    "1": {
+     "brier": 0.398,
+     "chiave_p": 0.731,
+     "episodi_brier": 0.368
+    },
+    "2": {
+     "brier": 0.244,
+     "chiave_p": 0.562,
+     "episodi_brier": 0.232
+    },
+    "4": {
+     "brier": 0.142,
+     "chiave_p": 0.085,
+     "episodi_brier": 0.16
+    },
+    "8": {
+     "brier": 0.142,
+     "chiave_p": 0.095,
+     "episodi_brier": 0.158
+    },
+    "16": {
+     "brier": 0.135,
+     "chiave_p": 0.133,
+     "episodi_brier": 0.144
+    },
+    "32": {
+     "brier": 0.139,
+     "chiave_p": 0.119,
+     "episodi_brier": 0.087
+    },
+    "64": {
+     "brier": 0.167,
+     "chiave_p": 0.0,
+     "episodi_brier": 0.001
+    }
+   }
+  }
+ ],
+ "secondi": 885
+}

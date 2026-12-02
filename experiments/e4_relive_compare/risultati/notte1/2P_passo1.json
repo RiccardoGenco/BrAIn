@@ -1,0 +1,66 @@
+[
+ {
+  "diario": 0,
+  "racconto": "Il 14 luglio prima ho cambiato la gomma della bici, poi ho tradotto una ricetta dal francese, dopo ho pagato la bolletta della luce e alla fine ho dipinto un vaso.",
+  "usato": "risposta",
+  "eventi": 1.0,
+  "intrusioni": 0,
+  "esatto": 1
+ },
+ {
+  "diario": 1,
+  "racconto": "Il 9 gennaio prima ho portato il cane dal veterinario, poi ho comprato i francobolli, dopo ho preparato una torta e alla fine ho sistemato l'armadio.",
+  "usato": "risposta",
+  "eventi": 1.0,
+  "intrusioni": 0,
+  "esatto": 1
+ },
+ {
+  "diario": 2,
+  "racconto": "Il 25 settembre prima ho aggiornato il computer, poi ho montato una mensola, dopo ho riordinato i cassetti della scrivania e alla fine ho incontrato un vecchio compagno di scuola.",
+  "usato": "risposta",
+  "eventi": 1.0,
+  "intrusioni": 0,
+  "esatto": 1
+ },
+ {
+  "diario": 3,
+  "racconto": "Il 19 aprile prima ho letto il giornale, poi ho rinnovato la carta d'identità, dopo ho fatto benzina e alla fine ho innaffiato le piante.",
+  "usato": "risposta",
+  "eventi": 1.0,
+  "intrusioni": 0,
+  "esatto": 1
+ },
+ {
+  "diario": 4,
+  "racconto": "Il 12 agosto prima ho misurato la pressione, poi ho preso in prestito un libro in biblioteca, dopo ho tagliato l'erba del giardino e alla fine ho visitato una mostra di quadri.",
+  "usato": "risposta",
+  "eventi": 1.0,
+  "intrusioni": 0,
+  "esatto": 1
+ },
+ {
+  "diario": 5,
+  "racconto": "Il 3 ottobre prima ho lucidato le scarpe, poi ho restituito il trapano al vicino, dopo ho fatto la spesa al mercato e alla fine ho pulito il frigorifero.",
+  "usato": "risposta",
+  "eventi": 1.0,
+  "intrusioni": 0,
+  "esatto": 1
+ },
+ {
+  "diario": 6,
+  "racconto": "Il 23 maggio prima ho ritirato gli occhiali nuovi, poi ho cercato le chiavi perse, dopo ho spedito un pacco e alla fine ho fatto un puzzle.",
+  "usato": "risposta",
+  "eventi": 1.0,
+  "intrusioni": 0,
+  "esatto": 1
+ },
+ {
+  "diario": 7,
+  "racconto": "Ripenso al 21 febbraio: prima ho letto il giornale, poi ho rinnovato la carta d'identità, dopo ho fatto benzina e alla fine ho innaffiato le piante.",
+  "usato": "pensiero",
+  "eventi": 0.0,
+  "intrusioni": 4,
+  "esatto": 0
+ }
+]

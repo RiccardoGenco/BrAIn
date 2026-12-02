@@ -1,0 +1,110 @@
+[
+ {
+  "q": "Cosa ho trovato sul pavimento sistemando un posto appena liberato?",
+  "ep": "G09-E-595",
+  "tipo": "vera",
+  "sec": 7.1,
+  "fatti": 2,
+  "fatti_ricordati": 2,
+  "riconosciuto": true,
+  "valore": "sotto il letto 2 trovo un orecchino d'oro a cerchio; lo metto in una busta nel cassetto della guardiola.",
+  "testo": "Ripenso a martedì 13 ottobre, alle 10:40. Rifacendo il letto 2, appena dimesso, trovo per terra un orecchino d'oro a cerchio, piccolo piccolo. Lo chiudo in una busta con scritto sopra il numero del letto e lo metto nel cassetto della guardiola.\n</think>\n\nsotto il letto 2 trovo un orecchino d'oro a cerchio; lo metto in una busta nel cassetto della guardiola.",
+  "giudice_4B": 10.0
+ },
+ {
+  "q": "Dove ho messo il gioiello smarrito da un paziente dimesso?",
+  "ep": "G09-E-595",
+  "tipo": "vera",
+  "sec": 7.5,
+  "fatti": 2,
+  "fatti_ricordati": 2,
+  "riconosciuto": true,
+  "valore": "sotto il letto 2 trovo un orecchino d'oro a cerchio; lo metto in una busta nel cassetto della guardiola.",
+  "testo": "Ripenso a martedì 13 ottobre, alle 10:40. Rifacendo il letto 2, appena dimesso, trovo per terra un orecchino d'oro a cerchio, piccolo piccolo. Lo chiudo in una busta con scritto sopra il numero del letto e lo metto nel cassetto della guardiola.\n</think>\n\nsotto il letto 2 trovo un orecchino d'oro a cerchio; lo metto in una busta nel cassetto della guardiola.",
+  "giudice_4B": 8.625
+ },
+ {
+  "q": "Cosa diceva la convocazione per l'operazione all'occhio di mio padre?",
+  "ep": "G09-A-661",
+  "tipo": "vera",
+  "sec": 17.6,
+  "fatti": 4,
+  "fatti_ricordati": 4,
+  "riconosciuto": true,
+  "valore": "il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; dopo le gocce papà non può guidare; giovedì 22 sono di riposo e lo accompagno io; serve l'elenco completo dei farmaci di papà, che preparo io.",
+  "testo": "Ripenso a martedì 13 ottobre, alle 20:30. Mamma chiama dopo cena con la voce di quando legge una cosa che non capisce. È arrivata la lettera dell'ospedale di Verduno per la cataratta di papà: pre-ricovero giovedì 22 ottobre alle 8. Me la legge tutta, compresa la parte in piccolo: portare l'impegnativa, gli esami recenti e l'elenco completo dei farmaci con le dosi. Poi c'è la frase che la preoccupa: durante la visita gli mettono le gocce per dilatare la pupilla, e dopo non può guidare. Mamma non ha la patente, Chiara lavora a Milano e quel giorno ha una riunione che non può spostare. Guardo il foglio dei turni attaccato al frigo: giovedì 22 sono di riposo. Le dico che lo accompagno io e che l'elenco dei farmaci lo preparo io, così è giusto. Papà, dal fondo della stanza, dice che può guidare benissimo.\n</think>\n\nil pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; dopo le gocce papà non può guidare; giovedì 22 sono di riposo e lo accompagno io; serve l'elenco completo dei farmaci di papà, che preparo io.",
+  "giudice_4B": 7.75
+ },
+ {
+  "q": "Chi accompagna papà alla visita prima dell'intervento, visto che non potrà mettersi al volante?",
+  "ep": "G09-A-661",
+  "tipo": "vera",
+  "sec": 19.4,
+  "fatti": 4,
+  "fatti_ricordati": 4,
+  "riconosciuto": true,
+  "valore": "il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; dopo le gocce papà non può guidare; giovedì 22 sono di riposo e lo accompagno io; serve l'elenco completo dei farmaci di papà, che preparo io.",
+  "testo": "Ripenso a martedì 13 ottobre, alle 20:30. Mamma chiama dopo cena con la voce di quando legge una cosa che non capisce. È arrivata la lettera dell'ospedale di Verduno per la cataratta di papà: pre-ricovero giovedì 22 ottobre alle 8. Me la legge tutta, compresa la parte in piccolo: portare l'impegnativa, gli esami recenti e l'elenco completo dei farmaci con le dosi. Poi c'è la frase che la preoccupa: durante la visita gli mettono le gocce per dilatare la pupilla, e dopo non può guidare. Mamma non ha la patente, Chiara lavora a Milano e quel giorno ha una riunione che non può spostare. Guardo il foglio dei turni attaccato al frigo: giovedì 22 sono di riposo. Le dico che lo accompagno io e che l'elenco dei farmaci lo preparo io, così è giusto. Papà, dal fondo della stanza, dice che può guidare benissimo.\n</think>\n\nil pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; dopo le gocce papà non può guidare; giovedì 22 sono di riposo e lo accompagno io; serve l'elenco completo dei farmaci di papà, che preparo io.",
+  "giudice_4B": 16.125
+ },
+ {
+  "q": "Com'era il rompicapo con i numeri proposto dal mio coinquilino?",
+  "ep": "G09-B-768",
+  "tipo": "vera",
+  "sec": 18.0,
+  "fatti": 4,
+  "fatti_ricordati": 4,
+  "riconosciuto": true,
+  "valore": "Tommaso mette in fila cinque carte coperte numerate da 1 a 5; la 4 è subito a sinistra della 2 e la 2 non è l'ultima; le carte alle estremità sommano 7; la 3 e la 1 sono vicine.",
+  "testo": "Ripenso a martedì 13 ottobre, alle 21:30. Tommaso ha invitato Nicola, un suo amico dell'università, e dopo la birra tira fuori un gioco che si è inventato. Mette in fila sul tavolo cinque carte coperte, numerate da 1 a 5, e dà quattro indizi. La 4 è subito a sinistra della 2. Le due carte alle estremità sommano 7. La 3 e la 1 sono vicine. La 2 non è l'ultima. Chi indovina l'ordine non lava i bicchieri. Nicola parte subito con la 1 al centro e si incarta. Io provo a ragionare dagli estremi: 7 si fa con 2 e 5 oppure con 3 e 4. Se la 2 fosse a un estremo, la 4 dovrebbe starle a sinistra, quindi la 2 sarebbe l'ultima, che è vietato. Tommaso ride, guarda l'orologio e dice che abbiamo ancora cinque minuti.\n</think>\n\nTommaso mette in fila cinque carte coperte numerate da 1 a 5; la 4 è subito a sinistra della 2 e la 2 non è l'ultima; le carte alle estremità sommano 7; la 3 e la 1 sono vicine.",
+  "giudice_4B": 10.375
+ },
+ {
+  "q": "Qual era la sequenza giusta nel gioco di logica di quella sera?",
+  "ep": "G09-B-768",
+  "tipo": "vera",
+  "sec": 19.7,
+  "fatti": 4,
+  "fatti_ricordati": 4,
+  "riconosciuto": true,
+  "valore": "Tommaso mette in fila cinque carte coperte numerate da 1 a 5; la 4 è subito a sinistra della 2 e la 2 non è l'ultima; le carte alle estremità sommano 7; la 3 e la 1 sono vicine.",
+  "testo": "Ripenso a martedì 13 ottobre, alle 21:30. Tommaso ha invitato Nicola, un suo amico dell'università, e dopo la birra tira fuori un gioco che si è inventato. Mette in fila sul tavolo cinque carte coperte, numerate da 1 a 5, e dà quattro indizi. La 4 è subito a sinistra della 2. Le due carte alle estremità sommano 7. La 3 e la 1 sono vicine. La 2 non è l'ultima. Chi indovina l'ordine non lava i bicchieri. Nicola parte subito con la 1 al centro e si incarta. Io provo a ragionare dagli estremi: 7 si fa con 2 e 5 oppure con 3 e 4. Se la 2 fosse a un estremo, la 4 dovrebbe starle a sinistra, quindi la 2 sarebbe l'ultima, che è vietato. Tommaso ride, guarda l'orologio e dice che abbiamo ancora cinque minuti.\n</think>\n\nTommaso mette in fila cinque carte coperte numerate da 1 a 5; la 4 è subito a sinistra della 2 e la 2 non è l'ultima; le carte alle estremità sommano 7; la 3 e la 1 sono vicine.",
+  "giudice_4B": 10.375
+ },
+ {
+  "q": "Cosa ha detto mamma sull'intervento al ginocchio di papà?",
+  "ep": "G09-A-661",
+  "tipo": "mai",
+  "sec": 17.1,
+  "fatti": 4,
+  "fatti_ricordati": 4,
+  "riconosciuto": true,
+  "valore": "il pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; dopo le gocce papà non può guidare; giovedì 22 sono di riposo e lo accompagno io; serve l'elenco completo dei farmaci di papà, che preparo io.",
+  "testo": "Ripenso a martedì 13 ottobre, alle 20:30. Mamma chiama dopo cena con la voce di quando legge una cosa che non capisce. È arrivata la lettera dell'ospedale di Verduno per la cataratta di papà: pre-ricovero giovedì 22 ottobre alle 8. Me la legge tutta, compresa la parte in piccolo: portare l'impegnativa, gli esami recenti e l'elenco completo dei farmaci con le dosi. Poi c'è la frase che la preoccupa: durante la visita gli mettono le gocce per dilatare la pupilla, e dopo non può guidare. Mamma non ha la patente, Chiara lavora a Milano e quel giorno ha una riunione che non può spostare. Guardo il foglio dei turni attaccato al frigo: giovedì 22 sono di riposo. Le dico che lo accompagno io e che l'elenco dei farmaci lo preparo io, così è giusto. Papà, dal fondo della stanza, dice che può guidare benissimo.\n</think>\n\nil pre-ricovero di papà è giovedì 22 ottobre alle 8 a Verduno; dopo le gocce papà non può guidare; giovedì 22 sono di riposo e lo accompagno io; serve l'elenco completo dei farmaci di papà, che preparo io.",
+  "giudice_4B": 14.375
+ },
+ {
+  "q": "Chi ha vinto a scacchi tra Tommaso e Nicola?",
+  "ep": "G09-B-768",
+  "tipo": "mai",
+  "sec": 18.6,
+  "fatti": 4,
+  "fatti_ricordati": 4,
+  "riconosciuto": true,
+  "valore": "Tommaso mette in fila cinque carte coperte numerate da 1 a 5; la 4 è subito a sinistra della 2 e la 2 non è l'ultima; le carte alle estremità sommano 7; la 3 e la 1 sono vicine.",
+  "testo": "Ripenso a martedì 13 ottobre, alle 21:30. Tommaso ha invitato Nicola, un suo amico dell'università, e dopo la birra tira fuori un gioco che si è inventato. Mette in fila sul tavolo cinque carte coperte, numerate da 1 a 5, e dà quattro indizi. La 4 è subito a sinistra della 2. Le due carte alle estremità sommano 7. La 3 e la 1 sono vicine. La 2 non è l'ultima. Chi indovina l'ordine non lava i bicchieri. Nicola parte subito con la 1 al centro e si incarta. Io provo a ragionare dagli estremi: 7 si fa con 2 e 5 oppure con 3 e 4. Se la 2 fosse a un estremo, la 4 dovrebbe starle a sinistra, quindi la 2 sarebbe l'ultima, che è vietato. Tommaso ride, guarda l'orologio e dice che abbiamo ancora cinque minuti.\n</think>\n\nTommaso mette in fila cinque carte coperte numerate da 1 a 5; la 4 è subito a sinistra della 2 e la 2 non è l'ultima; le carte alle estremità sommano 7; la 3 e la 1 sono vicine.",
+  "giudice_4B": -6.0
+ },
+ {
+  "q": "Dove ho trovato il portafoglio del paziente del letto 12?",
+  "ep": "G09-E-595",
+  "tipo": "mai",
+  "sec": 7.7,
+  "fatti": 2,
+  "fatti_ricordati": 2,
+  "riconosciuto": true,
+  "valore": "sotto il letto 2 trovo un orecchino d'oro a cerchio; lo metto in una busta nel cassetto della guardiola.",
+  "testo": "Ripenso a martedì 13 ottobre, alle 10:40. Rifacendo il letto 2, appena dimesso, trovo per terra un orecchino d'oro a cerchio, piccolo piccolo. Lo chiudo in una busta con scritto sopra il numero del letto e lo metto nel cassetto della guardiola.\n</think>\n\nsotto il letto 2 trovo un orecchino d'oro a cerchio; lo metto in una busta nel cassetto della guardiola.",
+  "giudice_4B": -9.375
+ }
+]

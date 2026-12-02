@@ -1,0 +1,151 @@
+{
+ "notte": 3,
+ "seme_dati": 3,
+ "T_con_radici_di_altri_eventi": {
+  "e09": [
+   "#mett"
+  ],
+  "e41": [
+   "#mett"
+  ],
+  "e34": [
+   "carta"
+  ],
+  "e21": [
+   "#mett"
+  ],
+  "e30": [
+   "porta"
+  ],
+  "e10": [
+   "#compr"
+  ],
+  "e26": [
+   "#ping",
+   "#ved"
+  ],
+  "e27": [
+   "tavol"
+  ]
+ },
+ "domande_T_sovrapposte": 41,
+ "diari": [
+  "19 gennaio: ho fotografato una chiesa | ho svuotato la cantina | ho stampato delle foto | ho cambiato la gomma della bici",
+  "7 maggio: ho tagliato l'erba del giardino | ho portato i vestiti in lavanderia | ho sistemato l'armadio | ho piantato dei tulipani",
+  "14 agosto (R): ho costruito un aquilone | ho pagato la bolletta della luce | ho innaffiato le piante | ho misurato la pressione",
+  "5 luglio (R): ho dipinto un vaso | ho prenotato il dentista | ho ascoltato un disco di jazz | ho tradotto una ricetta dal francese",
+  "3 settembre (R): ho ritirato gli occhiali nuovi | ho disegnato una mappa del quartiere | ho fatto un puzzle | ho fatto benzina",
+  "21 aprile (R): ho incontrato un vecchio compagno di scuola | ho portato il cane dal veterinario | ho cercato le chiavi perse | ho preparato una torta",
+  "9 giugno: ho aggiustato il rubinetto | ho comprato i francobolli | ho rinnovato la carta d'identità | ho riparato la lampada",
+  "16 novembre: ho stirato le camicie | ho restituito il trapano al vicino | ho letto il giornale | ho venduto il vecchio divano"
+ ],
+ "T_non_prima_alternativa": {
+  "e16": 2,
+  "e38": 2,
+  "e09": 2,
+  "e24": 2,
+  "e39": 2,
+  "e31": 2,
+  "e47": 2,
+  "e05": 2,
+  "e42": 2,
+  "e15": 2,
+  "e13": 2,
+  "e34": 2,
+  "e21": 2,
+  "e28": 2,
+  "e43": 2,
+  "e30": 2,
+  "e29": 2,
+  "e36": 2,
+  "e40": 2,
+  "e03": 2,
+  "e06": 2,
+  "e19": 2,
+  "e02": 2,
+  "e23": 2,
+  "e20": 2,
+  "e27": 2,
+  "e12": 2,
+  "e46": 2
+ },
+ "E": {
+  "esempi": 88,
+  "con_pensiero": 88,
+  "con_forme_S": 0,
+  "token_bersaglio_medi": 77.8,
+  "token_totali_max": 135,
+  "oltre_max_len": 0
+ },
+ "EC": {
+  "esempi": 88,
+  "con_pensiero": 88,
+  "con_forme_S": 0,
+  "token_bersaglio_medi": 109.4,
+  "token_totali_max": 188,
+  "oltre_max_len": 0
+ },
+ "ECR": {
+  "esempi": 88,
+  "con_pensiero": 88,
+  "con_forme_S": 18,
+  "token_bersaglio_medi": 112.7,
+  "token_totali_max": 211,
+  "oltre_max_len": 0
+ },
+ "MCT": {
+  "esempi": 88,
+  "con_pensiero": 88,
+  "con_forme_S": 0,
+  "token_bersaglio_medi": 78.4,
+  "token_totali_max": 183,
+  "oltre_max_len": 0
+ },
+ "PAM": {
+  "esempi": 88,
+  "con_pensiero": 0,
+  "con_forme_S": 0,
+  "token_bersaglio_medi": 49.0,
+  "token_totali_max": 100,
+  "oltre_max_len": 0
+ },
+ "MIX": {
+  "esempi": 88,
+  "con_pensiero": 64,
+  "con_forme_S": 18,
+  "token_bersaglio_medi": 90.0,
+  "token_totali_max": 211,
+  "oltre_max_len": 0
+ },
+ "test": {
+  "domande": 176,
+  "per_tipo": {
+   "ordine_T": 96,
+   "ordine_C": 32,
+   "sino_T": 32,
+   "racconto_-": 16
+  },
+  "lettere_giuste": {
+   "A": 80,
+   "B": 80
+  },
+  "ordine_T_coppie_viste": 48,
+  "ordine_T_coppie_mai_viste": 48,
+  "ordine_T_per_distanza": {
+   "1": 48,
+   "2": 32,
+   "3": 16
+  },
+  "ordine_T_diari_R": 48,
+  "sino": {
+   "vero": 16,
+   "altro_giorno": 8,
+   "mai": 8
+  }
+ },
+ "avvisi_radici4": [
+  "e34: T «ho abbozzato su carta le vie del rione» e C/S hanno in comune ['cart']",
+  "e30: T «ho frugato in casa per ritrovare quelle della porta» e C/S hanno in comune ['port']",
+  "e12: T «ho speso soldi per un paracqua» e C/S hanno in comune ['para']"
+ ]
+}

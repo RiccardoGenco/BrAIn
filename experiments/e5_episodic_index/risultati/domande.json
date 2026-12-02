@@ -1,0 +1,4464 @@
+{
+ "8": [
+  {
+   "id": "8-0",
+   "giorno": 8,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G08-C-675",
+   "testo": "Pensa a lunedì 9 marzo. Quale di queste due cose è successa quel giorno?\nA) la bolletta del gas è di 212 euro e scade il 28\nB) l'appuntamento dal dentista è spostato a giovedì 19 marzo alle 15",
+   "giusta": "B"
+  },
+  {
+   "id": "8-1",
+   "giorno": 8,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G08-C-675",
+   "testo": "Pensa a lunedì 9 marzo. Quale di queste due cose è successa quel giorno?\nA) l'appuntamento dal dentista è spostato a giovedì 19 marzo alle 15\nB) il pacco è dal tabaccaio in via Saragozza con codice 4471",
+   "giusta": "A"
+  },
+  {
+   "id": "8-2",
+   "giorno": 8,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G08-C-675",
+   "testo": "Pensa a lunedì 9 marzo. Quale di queste due cose è successa quel giorno?\nA) l'appuntamento dal dentista è spostato a giovedì 19 marzo alle 15\nB) il compleanno della nonna è martedì 24 e le piacciono i gigli bianchi",
+   "giusta": "A"
+  },
+  {
+   "id": "8-3",
+   "giorno": 8,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G08-B-042",
+   "testo": "Pensa a lunedì 9 marzo. Quale di queste due cose è successa quel giorno?\nA) Nicola risponde giovedì e Bea martedì\nB) Davide passa a Giulia il cruciverba della settimana enigmistica",
+   "giusta": "B"
+  },
+  {
+   "id": "8-4",
+   "giorno": 8,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G08-B-042",
+   "testo": "Pensa a lunedì 9 marzo. Quale di queste due cose è successa quel giorno?\nA) mancano quattro parole al cruciverba\nB) al negozio di telefonia un signore anziano chiede aiuto per l'offerta del nipote",
+   "giusta": "A"
+  },
+  {
+   "id": "8-5",
+   "giorno": 8,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G08-B-042",
+   "testo": "Pensa a lunedì 9 marzo. Quale di queste due cose è successa quel giorno?\nA) il premio del quiz è una bottiglia di amaro\nB) Davide pensa che una delle risposte sia Pisa",
+   "giusta": "B"
+  },
+  {
+   "id": "8-6",
+   "giorno": 8,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G08-A-972",
+   "testo": "Pensa a lunedì 9 marzo. Quale di queste due cose è successa quel giorno?\nA) la macchina è stata venduta a gennaio a un signore di Imola\nB) Elena dice di aver pulito il bagno tre volte in una settimana",
+   "giusta": "B"
+  },
+  {
+   "id": "8-7",
+   "giorno": 8,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G08-A-972",
+   "testo": "Pensa a lunedì 9 marzo. Quale di queste due cose è successa quel giorno?\nA) Elena minaccia di cercare un'altra casa entro fine mese\nB) Giulia si occupa degli inviti e decide il posto con la mamma entro sabato",
+   "giusta": "A"
+  },
+  {
+   "id": "8-8",
+   "giorno": 8,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G08-A-972",
+   "testo": "Pensa a lunedì 9 marzo. Quale di queste due cose è successa quel giorno?\nA) Bianca può entrare a maggio e paga la caparra\nB) Giulia lascia le tele ad asciugare in corridoio da dieci giorni",
+   "giusta": "B"
+  },
+  {
+   "id": "8-9",
+   "giorno": 8,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G08-A-972",
+   "testo": "Pensa a lunedì 9 marzo. Quale di queste due cose è successa quel giorno?\nA) Marco dice di lavorare fino alle otto\nB) il Forno Bellini ha cambiato idea sul logo per la terza volta",
+   "giusta": "A"
+  },
+  {
+   "id": "8-10",
+   "giorno": 8,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G08-D-cena",
+   "testo": "Pensa a lunedì 9 marzo. Quale di queste due cose è successa quel giorno?\nA) Per cena minestra di verdure\nB) Per cena riso con le zucchine",
+   "giusta": "A",
+   "vicino_forte": true
+  },
+  {
+   "id": "8-11",
+   "giorno": 8,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G08-D-pranzo",
+   "testo": "Pensa a lunedì 9 marzo. Quale di queste due cose è successa quel giorno?\nA) A pranzo mangio un panino con la mortadella in piazza\nB) A pranzo mangio un'insalata di farro dal bar vicino allo studio",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "8-12",
+   "giorno": 8,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G08-D-lavoro",
+   "testo": "Pensa a lunedì 9 marzo. Quale di queste due cose è successa quel giorno?\nA) In studio scelgo le foto per il sito di una cantina\nB) In studio preparo i biglietti da visita per un dentista",
+   "giusta": "B",
+   "vicino_forte": false
+  },
+  {
+   "id": "8-13",
+   "giorno": 8,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G08-D-tragitto",
+   "testo": "Pensa a lunedì 9 marzo. Quale di queste due cose è successa quel giorno?\nA) Vado allo studio con la mia bici rossa, strade bagnate\nB) Vado allo studio con la mia bici rossa, arrivo in dieci minuti",
+   "giusta": "B",
+   "vicino_forte": false
+  },
+  {
+   "id": "8-14",
+   "giorno": 8,
+   "tipo": "parafrasi",
+   "famiglia": "C",
+   "ep": "G08-C-675",
+   "testo": "Pensa a lunedì 9 marzo. Quando devi andare a farti controllare i denti?\nA) il lunedì successivo di mattina\nB) il giovedì successivo nel primo pomeriggio",
+   "giusta": "B"
+  },
+  {
+   "id": "8-15",
+   "giorno": 8,
+   "tipo": "parafrasi",
+   "famiglia": "B",
+   "ep": "G08-B-042",
+   "testo": "Pensa a lunedì 9 marzo. Chi ti ha coinvolto nel gioco di parole?\nA) il collega di studio\nB) il barista",
+   "giusta": "A"
+  },
+  {
+   "id": "8-16",
+   "giorno": 8,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G08-A-972",
+   "testo": "Pensa a lunedì 9 marzo. Chi ha minacciato di lasciare l'appartamento?\nA) il coinquilino che lavora fino a tardi\nB) la coinquilina che fa la specializzazione",
+   "giusta": "B"
+  },
+  {
+   "id": "8-17",
+   "giorno": 8,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G08-A-972",
+   "testo": "Pensa a lunedì 9 marzo. Cosa ti veniva rimproverato a te?\nA) dei quadri lasciati a seccare nel passaggio\nB) dei piatti sporchi lasciati nel lavandino",
+   "giusta": "A"
+  },
+  {
+   "id": "8-18",
+   "giorno": 8,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G08-C-675",
+   "testo": "Pensa a lunedì 9 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) l'appuntamento dal dentista è spostato a giovedì 19 marzo alle 15\nB) Elena dice di aver pulito il bagno tre volte in una settimana",
+   "giusta": "A",
+   "altro": "G08-A-972"
+  },
+  {
+   "id": "8-19",
+   "giorno": 8,
+   "tipo": "ordine",
+   "famiglia": "B",
+   "ep": "G08-B-042",
+   "testo": "Pensa a lunedì 9 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Elena dice di aver pulito il bagno tre volte in una settimana\nB) Davide passa a Giulia il cruciverba della settimana enigmistica",
+   "giusta": "B",
+   "altro": "G08-A-972"
+  },
+  {
+   "id": "8-20",
+   "giorno": 8,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G08-C-675",
+   "testo": "Pensa a lunedì 9 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) l'appuntamento dal dentista è spostato a giovedì 19 marzo alle 15\nB) Davide passa a Giulia il cruciverba della settimana enigmistica",
+   "giusta": "A",
+   "altro": "G08-B-042"
+  },
+  {
+   "id": "8-21",
+   "giorno": 8,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G08-A-972",
+   "testo": "Il lunedì 9 marzo, ti è successo questo: «Elena dice di aver pulito il bagno tre volte in una settimana»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "8-22",
+   "giorno": 8,
+   "tipo": "vero",
+   "famiglia": "C",
+   "ep": "G08-C-675",
+   "testo": "Il lunedì 9 marzo, ti è successo questo: «l'appuntamento dal dentista è spostato a giovedì 19 marzo alle 15»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "8-23",
+   "giorno": 8,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G08-A-972",
+   "testo": "Il lunedì 9 marzo, ti è successo questo: «Giulia lascia le tele ad asciugare in corridoio da dieci giorni»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "8-24",
+   "giorno": 8,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G08-A-972",
+   "testo": "Il lunedì 9 marzo, ti è successo questo: «Marco dice di lavorare fino alle otto»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "8-25",
+   "giorno": 8,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il lunedì 9 marzo, ti è successo questo: «Giulia ha fatto un corso di portoghese all'università»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G17-B-795"
+  },
+  {
+   "id": "8-26",
+   "giorno": 8,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il lunedì 9 marzo, ti è successo questo: «si decide di provare i turni per due settimane»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G09-A-112"
+  },
+  {
+   "id": "8-27",
+   "giorno": 8,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il lunedì 9 marzo, ti è successo questo: «ho cucinato il sushi per la prima volta»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "8-28",
+   "giorno": 8,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il lunedì 9 marzo, ti è successo questo: «ho dipinto la cucina di giallo»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "8-29",
+   "giorno": 8,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il lunedì 9 marzo, ti è successo questo: «sono andata al mercato del sabato»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "8-30",
+   "giorno": 8,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il lunedì 9 marzo, ti è successo questo: «ho fatto la chiamata del martedì con la mamma»?\nA) sì\nB) no",
+   "giusta": "B"
+  }
+ ],
+ "9": [
+  {
+   "id": "9-0",
+   "giorno": 9,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G09-B-458",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa quel giorno?\nA) Paolo chiede di rinominare 340 foto per il catalogo di un negozio di scarpe\nB) Giulia spedisce un pacco alla cugina",
+   "giusta": "A"
+  },
+  {
+   "id": "9-1",
+   "giorno": 9,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G09-B-458",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa quel giorno?\nA) 27 foto non hanno la data nei metadati\nB) Elena e Giulia non sono d'accordo sul finale di una serie poliziesca svedese",
+   "giusta": "A"
+  },
+  {
+   "id": "9-2",
+   "giorno": 9,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G09-B-458",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa quel giorno?\nA) al negozio di telefonia un signore anziano chiede aiuto per l'offerta del nipote\nB) tre foto sono fuori sequenza",
+   "giusta": "B"
+  },
+  {
+   "id": "9-3",
+   "giorno": 9,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G09-C-417",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa quel giorno?\nA) il tecnico della caldaia viene mercoledì alle 8\nB) la nuova password del wifi di casa è girasole47",
+   "giusta": "B"
+  },
+  {
+   "id": "9-4",
+   "giorno": 9,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G09-C-417",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia presta a Sara il libro Lessico famigliare di Natalia Ginzburg\nB) la nuova password del wifi di casa è girasole47",
+   "giusta": "B"
+  },
+  {
+   "id": "9-5",
+   "giorno": 9,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G09-C-417",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa quel giorno?\nA) la ricetta delle gocce per gli occhi si ritira in farmacia con la tessera sanitaria\nB) la nuova password del wifi di casa è girasole47",
+   "giusta": "B"
+  },
+  {
+   "id": "9-6",
+   "giorno": 9,
+   "tipo": "ricordo",
+   "famiglia": "E",
+   "ep": "G09-E-713",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa quel giorno?\nA) la bici rossa del nonno viene rubata davanti allo studio\nB) salta la luce in tutto il palazzo alle otto",
+   "giusta": "B"
+  },
+  {
+   "id": "9-7",
+   "giorno": 9,
+   "tipo": "ricordo",
+   "famiglia": "E",
+   "ep": "G09-E-713",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa quel giorno?\nA) il 21 marzo nevica e cadono dieci centimetri di neve\nB) il signor Gatti dice che è la terza volta in un anno",
+   "giusta": "B"
+  },
+  {
+   "id": "9-8",
+   "giorno": 9,
+   "tipo": "ricordo",
+   "famiglia": "E",
+   "ep": "G09-E-713",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa quel giorno?\nA) Matteo fa il pompiere a Ravenna e ha due gemelli\nB) la corrente torna dopo quaranta minuti",
+   "giusta": "B"
+  },
+  {
+   "id": "9-9",
+   "giorno": 9,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G09-A-112",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa quel giorno?\nA) il costo totale della festa è 810 euro\nB) Giulia porta un foglio con tre proposte per le pulizie",
+   "giusta": "B"
+  },
+  {
+   "id": "9-10",
+   "giorno": 9,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G09-A-112",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa quel giorno?\nA) il Forno Bellini ha cambiato idea sul logo per la terza volta\nB) Marco preferisce pagare una persona, quaranta euro a testa al mese",
+   "giusta": "B"
+  },
+  {
+   "id": "9-11",
+   "giorno": 9,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G09-A-112",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa quel giorno?\nA) Elena dice che quaranta euro sono troppi perché fa la specializzazione\nB) i turni cominciano lunedì 16 con Giulia al bagno, Marco in cucina, Elena ai pavimenti",
+   "giusta": "A"
+  },
+  {
+   "id": "9-12",
+   "giorno": 9,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G09-A-112",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa quel giorno?\nA) si decide di provare i turni per due settimane\nB) i piatti della sera li lava chi ha cucinato",
+   "giusta": "A"
+  },
+  {
+   "id": "9-13",
+   "giorno": 9,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G09-A-112",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia si occupa degli inviti e decide il posto con la mamma entro sabato\nB) Giulia promette di togliere le tele dal corridoio entro giovedì",
+   "giusta": "B"
+  },
+  {
+   "id": "9-14",
+   "giorno": 9,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G09-D-colazione",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa quel giorno?\nA) A colazione prendo un cappuccino e una brioche al bar sotto casa, fuori c'è vento\nB) A colazione prendo caffè e due fette biscottate con il miele, fuori fa freddo",
+   "giusta": "B",
+   "vicino_forte": false
+  },
+  {
+   "id": "9-15",
+   "giorno": 9,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G09-D-tragitto",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa quel giorno?\nA) Vado allo studio con la mia bici rossa, traffico normale\nB) Vado allo studio con la mia bici rossa, strade bagnate",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "9-16",
+   "giorno": 9,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G09-D-pranzo",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa quel giorno?\nA) A pranzo mangio la pasta avanzata di ieri sera, scaldata nel microonde\nB) A pranzo mangio un'insalata di farro dal bar vicino allo studio",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "9-17",
+   "giorno": 9,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G09-D-cena",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa quel giorno?\nA) Per cena riso con le zucchine\nB) Per cena minestra di verdure",
+   "giusta": "B",
+   "vicino_forte": true
+  },
+  {
+   "id": "9-18",
+   "giorno": 9,
+   "tipo": "parafrasi",
+   "famiglia": "B",
+   "ep": "G09-B-458",
+   "testo": "Pensa a martedì 10 marzo. Perché alla fine non è servito rinominare le immagini?\nA) lo ha già fatto un collega\nB) il cliente ha rinunciato al lavoro",
+   "giusta": "B"
+  },
+  {
+   "id": "9-19",
+   "giorno": 9,
+   "tipo": "parafrasi",
+   "famiglia": "C",
+   "ep": "G09-C-417",
+   "testo": "Pensa a martedì 10 marzo. Che cosa è cambiato per internet di casa?\nA) la parola d'ordine, che ora contiene un fiore\nB) il nome della rete",
+   "giusta": "A"
+  },
+  {
+   "id": "9-20",
+   "giorno": 9,
+   "tipo": "parafrasi",
+   "famiglia": "E",
+   "ep": "G09-E-713",
+   "testo": "Pensa a martedì 10 marzo. Cosa è successo nel palazzo la sera?\nA) è mancata la corrente a tutti\nB) si è rotto l'ascensore",
+   "giusta": "A"
+  },
+  {
+   "id": "9-21",
+   "giorno": 9,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G09-A-112",
+   "testo": "Pensa a martedì 10 marzo. Quale soluzione aveva in mente il coinquilino che ha più soldi?\nA) dividere la casa in zone fisse\nB) far venire qualcuno a pagamento per le faccende",
+   "giusta": "B"
+  },
+  {
+   "id": "9-22",
+   "giorno": 9,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G09-A-112",
+   "testo": "Pensa a martedì 10 marzo. Che impegno ti sei presa per i giorni seguenti?\nA) spostare i tuoi dipinti dal corridoio\nB) lavare i piatti tutte le sere",
+   "giusta": "A"
+  },
+  {
+   "id": "9-23",
+   "giorno": 9,
+   "tipo": "ordine",
+   "famiglia": "B",
+   "ep": "G09-B-458",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Paolo chiede di rinominare 340 foto per il catalogo di un negozio di scarpe\nB) salta la luce in tutto il palazzo alle otto",
+   "giusta": "A",
+   "altro": "G09-E-713"
+  },
+  {
+   "id": "9-24",
+   "giorno": 9,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G09-C-417",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) la nuova password del wifi di casa è girasole47\nB) salta la luce in tutto il palazzo alle otto",
+   "giusta": "A",
+   "altro": "G09-E-713"
+  },
+  {
+   "id": "9-25",
+   "giorno": 9,
+   "tipo": "ordine",
+   "famiglia": "B",
+   "ep": "G09-B-458",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Giulia porta un foglio con tre proposte per le pulizie\nB) Paolo chiede di rinominare 340 foto per il catalogo di un negozio di scarpe",
+   "giusta": "B",
+   "altro": "G09-A-112"
+  },
+  {
+   "id": "9-26",
+   "giorno": 9,
+   "tipo": "ordine",
+   "famiglia": "B",
+   "ep": "G09-B-458",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Paolo chiede di rinominare 340 foto per il catalogo di un negozio di scarpe\nB) la nuova password del wifi di casa è girasole47",
+   "giusta": "A",
+   "altro": "G09-C-417"
+  },
+  {
+   "id": "9-27",
+   "giorno": 9,
+   "tipo": "ordine",
+   "famiglia": "E",
+   "ep": "G09-E-713",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) salta la luce in tutto il palazzo alle otto\nB) Giulia porta un foglio con tre proposte per le pulizie",
+   "giusta": "A",
+   "altro": "G09-A-112"
+  },
+  {
+   "id": "9-28",
+   "giorno": 9,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G09-C-417",
+   "testo": "Pensa a martedì 10 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) la nuova password del wifi di casa è girasole47\nB) Giulia porta un foglio con tre proposte per le pulizie",
+   "giusta": "A",
+   "altro": "G09-A-112"
+  },
+  {
+   "id": "9-29",
+   "giorno": 9,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G09-A-112",
+   "testo": "Il martedì 10 marzo, ti è successo questo: «Marco preferisce pagare una persona, quaranta euro a testa al mese»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "9-30",
+   "giorno": 9,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G09-A-112",
+   "testo": "Il martedì 10 marzo, ti è successo questo: «si decide di provare i turni per due settimane»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "9-31",
+   "giorno": 9,
+   "tipo": "vero",
+   "famiglia": "E",
+   "ep": "G09-E-713",
+   "testo": "Il martedì 10 marzo, ti è successo questo: «salta la luce in tutto il palazzo alle otto»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "9-32",
+   "giorno": 9,
+   "tipo": "vero",
+   "famiglia": "E",
+   "ep": "G09-E-713",
+   "testo": "Il martedì 10 marzo, ti è successo questo: «il signor Gatti dice che è la terza volta in un anno»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "9-33",
+   "giorno": 9,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il martedì 10 marzo, ti è successo questo: «le monete da 2 euro e da 50 centesimi fanno 11 euro»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G13-B-684"
+  },
+  {
+   "id": "9-34",
+   "giorno": 9,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il martedì 10 marzo, ti è successo questo: «se uno è via per lavoro il suo turno si sposta e non si salta»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G11-A-281"
+  },
+  {
+   "id": "9-35",
+   "giorno": 9,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il martedì 10 marzo, ti è successo questo: «ho rotto lo schermo del telefono»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "9-36",
+   "giorno": 9,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il martedì 10 marzo, ti è successo questo: «sono andata a un concerto jazz»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "9-37",
+   "giorno": 9,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il martedì 10 marzo, ti è successo questo: «sono andata in palestra la sera»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "9-38",
+   "giorno": 9,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il martedì 10 marzo, ti è successo questo: «sono andata al mercato del sabato»?\nA) sì\nB) no",
+   "giusta": "B"
+  }
+ ],
+ "10": [
+  {
+   "id": "10-0",
+   "giorno": 10,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G10-C-848",
+   "testo": "Pensa a mercoledì 11 marzo. Quale di queste due cose è successa quel giorno?\nA) il pacco è dal tabaccaio in via Saragozza con codice 4471\nB) l'appuntamento dal dentista è spostato a giovedì 19 marzo alle 15",
+   "giusta": "A"
+  },
+  {
+   "id": "10-1",
+   "giorno": 10,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G10-C-848",
+   "testo": "Pensa a mercoledì 11 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia presta 20 euro a Marco per la spesa\nB) il pacco è dal tabaccaio in via Saragozza con codice 4471",
+   "giusta": "B"
+  },
+  {
+   "id": "10-2",
+   "giorno": 10,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G10-C-848",
+   "testo": "Pensa a mercoledì 11 marzo. Quale di queste due cose è successa quel giorno?\nA) il pacco è dal tabaccaio in via Saragozza con codice 4471\nB) Giulia presta a Sara il libro Lessico famigliare di Natalia Ginzburg",
+   "giusta": "A"
+  },
+  {
+   "id": "10-3",
+   "giorno": 10,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G10-A-091",
+   "testo": "Pensa a mercoledì 11 marzo. Quale di queste due cose è successa quel giorno?\nA) se uno è via per lavoro il suo turno si sposta e non si salta\nB) il Forno Bellini ha cambiato idea sul logo per la terza volta",
+   "giusta": "B"
+  },
+  {
+   "id": "10-4",
+   "giorno": 10,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G10-A-091",
+   "testo": "Pensa a mercoledì 11 marzo. Quale di queste due cose è successa quel giorno?\nA) Paolo chiede una mail con il lavoro dell'anno e i numeri\nB) la prima proposta è una spiga arancione con un carattere tondo",
+   "giusta": "B"
+  },
+  {
+   "id": "10-5",
+   "giorno": 10,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G10-A-091",
+   "testo": "Pensa a mercoledì 11 marzo. Quale di queste due cose è successa quel giorno?\nA) i piatti della sera li lava chi ha cucinato\nB) la seconda proposta è un disegno a mano del forno a legna in corsivo",
+   "giusta": "B"
+  },
+  {
+   "id": "10-6",
+   "giorno": 10,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G10-A-091",
+   "testo": "Pensa a mercoledì 11 marzo. Quale di queste due cose è successa quel giorno?\nA) Elena consiglia di non spendere più di cento euro\nB) la figlia del titolare dice che il disegno a mano è da nonni",
+   "giusta": "B"
+  },
+  {
+   "id": "10-7",
+   "giorno": 10,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G10-A-091",
+   "testo": "Pensa a mercoledì 11 marzo. Quale di queste due cose è successa quel giorno?\nA) Marco dice di lavorare fino alle otto\nB) Paolo chiede di portare una sola tavola alla presentazione di lunedì",
+   "giusta": "B"
+  },
+  {
+   "id": "10-8",
+   "giorno": 10,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G10-B-948",
+   "testo": "Pensa a mercoledì 11 marzo. Quale di queste due cose è successa quel giorno?\nA) al quiz il tavolo è a pari punti con quello dei vigili del fuoco\nB) il turista regala a Giulia un portachiavi a forma di gatto",
+   "giusta": "A"
+  },
+  {
+   "id": "10-9",
+   "giorno": 10,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G10-B-948",
+   "testo": "Pensa a mercoledì 11 marzo. Quale di queste due cose è successa quel giorno?\nA) Nicola risponde giovedì e Bea martedì\nB) alla posta Giulia trova un sudoku diabolico già cominciato a penna",
+   "giusta": "A"
+  },
+  {
+   "id": "10-10",
+   "giorno": 10,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G10-B-948",
+   "testo": "Pensa a mercoledì 11 marzo. Quale di queste due cose è successa quel giorno?\nA) il premio del quiz è una bottiglia di amaro\nB) Elena e Giulia non sono d'accordo sul finale di una serie poliziesca svedese",
+   "giusta": "A"
+  },
+  {
+   "id": "10-11",
+   "giorno": 10,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G10-D-306",
+   "testo": "Pensa a mercoledì 11 marzo. Quale di queste due cose è successa quel giorno?\nA) a pranzo dai genitori ci sono le lasagne della mamma\nB) il portatile si collega al wifi al primo colpo",
+   "giusta": "B",
+   "vicino_forte": false
+  },
+  {
+   "id": "10-12",
+   "giorno": 10,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G10-D-palestra",
+   "testo": "Pensa a mercoledì 11 marzo. Quale di queste due cose è successa quel giorno?\nA) Palestra la sera: tapis roulant e pesi\nB) Palestra la sera: corso di pilates",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "10-13",
+   "giorno": 10,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G10-D-colazione",
+   "testo": "Pensa a mercoledì 11 marzo. Quale di queste due cose è successa quel giorno?\nA) A colazione prendo yogurt bianco con i cereali, fuori c'è vento\nB) A colazione prendo un cappuccino e una brioche al bar sotto casa, fuori c'è vento",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "10-14",
+   "giorno": 10,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G10-D-cena",
+   "testo": "Pensa a mercoledì 11 marzo. Quale di queste due cose è successa quel giorno?\nA) Per cena pasta al pomodoro con Elena\nB) Per cena riso con le zucchine",
+   "giusta": "B",
+   "vicino_forte": false
+  },
+  {
+   "id": "10-15",
+   "giorno": 10,
+   "tipo": "parafrasi",
+   "famiglia": "C",
+   "ep": "G10-C-848",
+   "testo": "Pensa a mercoledì 11 marzo. Dove devi passare a prendere la tua spedizione?\nA) da una tabaccheria\nB) all'ufficio postale",
+   "giusta": "A"
+  },
+  {
+   "id": "10-16",
+   "giorno": 10,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G10-A-091",
+   "testo": "Pensa a mercoledì 11 marzo. Quale idea ti sembrava quella di una catena di supermercati?\nA) quella con il forno disegnato a mano\nB) quella con la spiga e le lettere tonde",
+   "giusta": "B"
+  },
+  {
+   "id": "10-17",
+   "giorno": 10,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G10-A-091",
+   "testo": "Pensa a mercoledì 11 marzo. Cosa pensava la ragazza della famiglia del panificio del bozzetto disegnato?\nA) che fosse troppo moderno\nB) che fosse roba vecchia",
+   "giusta": "B"
+  },
+  {
+   "id": "10-18",
+   "giorno": 10,
+   "tipo": "parafrasi",
+   "famiglia": "B",
+   "ep": "G10-B-948",
+   "testo": "Pensa a mercoledì 11 marzo. Cosa avresti vinto allo spareggio?\nA) un liquore\nB) una cena per due",
+   "giusta": "A"
+  },
+  {
+   "id": "10-19",
+   "giorno": 10,
+   "tipo": "ordine",
+   "famiglia": "A",
+   "ep": "G10-A-091",
+   "testo": "Pensa a mercoledì 11 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) al quiz il tavolo è a pari punti con quello dei vigili del fuoco\nB) il Forno Bellini ha cambiato idea sul logo per la terza volta",
+   "giusta": "B",
+   "altro": "G10-B-948"
+  },
+  {
+   "id": "10-20",
+   "giorno": 10,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G10-C-848",
+   "testo": "Pensa a mercoledì 11 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) il pacco è dal tabaccaio in via Saragozza con codice 4471\nB) al quiz il tavolo è a pari punti con quello dei vigili del fuoco",
+   "giusta": "A",
+   "altro": "G10-B-948"
+  },
+  {
+   "id": "10-21",
+   "giorno": 10,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G10-C-848",
+   "testo": "Pensa a mercoledì 11 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) il Forno Bellini ha cambiato idea sul logo per la terza volta\nB) il pacco è dal tabaccaio in via Saragozza con codice 4471",
+   "giusta": "B",
+   "altro": "G10-A-091"
+  },
+  {
+   "id": "10-22",
+   "giorno": 10,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G10-A-091",
+   "testo": "Il mercoledì 11 marzo, ti è successo questo: «la prima proposta è una spiga arancione con un carattere tondo»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "10-23",
+   "giorno": 10,
+   "tipo": "vero",
+   "famiglia": "B",
+   "ep": "G10-B-948",
+   "testo": "Il mercoledì 11 marzo, ti è successo questo: «il prossimo quiz è giovedì 2 aprile»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "10-24",
+   "giorno": 10,
+   "tipo": "vero",
+   "famiglia": "B",
+   "ep": "G10-B-948",
+   "testo": "Il mercoledì 11 marzo, ti è successo questo: «Nicola risponde giovedì e Bea martedì»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "10-25",
+   "giorno": 10,
+   "tipo": "vero",
+   "famiglia": "C",
+   "ep": "G10-C-848",
+   "testo": "Il mercoledì 11 marzo, ti è successo questo: «il pacco è dal tabaccaio in via Saragozza con codice 4471»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "10-26",
+   "giorno": 10,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il mercoledì 11 marzo, ti è successo questo: «Giulia e Luca mettono 105 euro a testa»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G18-A-570"
+  },
+  {
+   "id": "10-27",
+   "giorno": 10,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il mercoledì 11 marzo, ti è successo questo: «Matteo fa il pompiere a Ravenna e ha due gemelli»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G18-E-372"
+  },
+  {
+   "id": "10-28",
+   "giorno": 10,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il mercoledì 11 marzo, ti è successo questo: «ho vinto una gara di bocce»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "10-29",
+   "giorno": 10,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il mercoledì 11 marzo, ti è successo questo: «ho rotto lo schermo del telefono»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "10-30",
+   "giorno": 10,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il mercoledì 11 marzo, ti è successo questo: «sono andata al mercato del sabato»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "10-31",
+   "giorno": 10,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il mercoledì 11 marzo, ti è successo questo: «ho fatto la chiamata del martedì con la mamma»?\nA) sì\nB) no",
+   "giusta": "B"
+  }
+ ],
+ "11": [
+  {
+   "id": "11-0",
+   "giorno": 11,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G11-B-066",
+   "testo": "Pensa a giovedì 12 marzo. Quale di queste due cose è successa quel giorno?\nA) al quiz il tavolo è a pari punti con quello dei vigili del fuoco\nB) alla posta Giulia trova un sudoku diabolico già cominciato a penna",
+   "giusta": "B"
+  },
+  {
+   "id": "11-1",
+   "giorno": 11,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G11-B-066",
+   "testo": "Pensa a giovedì 12 marzo. Quale di queste due cose è successa quel giorno?\nA) nella riga 4 del sudoku mancano il 5 e l'8\nB) tre foto sono fuori sequenza",
+   "giusta": "A"
+  },
+  {
+   "id": "11-2",
+   "giorno": 11,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G11-B-066",
+   "testo": "Pensa a giovedì 12 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia ha fatto un corso di portoghese all'università\nB) nel quadrato in alto a sinistra ci sono due 7",
+   "giusta": "B"
+  },
+  {
+   "id": "11-3",
+   "giorno": 11,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G11-C-584",
+   "testo": "Pensa a giovedì 12 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia presta 20 euro a Marco per la spesa\nB) la riunione di lunedì è spostata alle 9",
+   "giusta": "A"
+  },
+  {
+   "id": "11-4",
+   "giorno": 11,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G11-C-584",
+   "testo": "Pensa a giovedì 12 marzo. Quale di queste due cose è successa quel giorno?\nA) domenica tocca a Giulia pulire il bagno\nB) Giulia presta 20 euro a Marco per la spesa",
+   "giusta": "B"
+  },
+  {
+   "id": "11-5",
+   "giorno": 11,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G11-C-584",
+   "testo": "Pensa a giovedì 12 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia presta 20 euro a Marco per la spesa\nB) la bolletta del gas è di 212 euro e scade il 28",
+   "giusta": "A"
+  },
+  {
+   "id": "11-6",
+   "giorno": 11,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G11-A-281",
+   "testo": "Pensa a giovedì 12 marzo. Quale di queste due cose è successa quel giorno?\nA) l'accordo delle pulizie è attaccato sul frigo\nB) le prove stampate vanno consegnate entro venerdì 27",
+   "giusta": "A"
+  },
+  {
+   "id": "11-7",
+   "giorno": 11,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G11-A-281",
+   "testo": "Pensa a giovedì 12 marzo. Quale di queste due cose è successa quel giorno?\nA) il forno a legna del Forno Bellini c'è dal 1962\nB) i turni cominciano lunedì 16 con Giulia al bagno, Marco in cucina, Elena ai pavimenti",
+   "giusta": "B"
+  },
+  {
+   "id": "11-8",
+   "giorno": 11,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G11-A-281",
+   "testo": "Pensa a giovedì 12 marzo. Quale di queste due cose è successa quel giorno?\nA) chi salta un turno paga la pizza a tutti il venerdì\nB) la caparra di Marco è di 900 euro e la deve restituire chi subentra",
+   "giusta": "A"
+  },
+  {
+   "id": "11-9",
+   "giorno": 11,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G11-A-281",
+   "testo": "Pensa a giovedì 12 marzo. Quale di queste due cose è successa quel giorno?\nA) i piatti della sera li lava chi ha cucinato\nB) dopo sei mesi Sara potrebbe lavorare due giorni a settimana da Bologna",
+   "giusta": "A"
+  },
+  {
+   "id": "11-10",
+   "giorno": 11,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G11-A-281",
+   "testo": "Pensa a giovedì 12 marzo. Quale di queste due cose è successa quel giorno?\nA) Sara, Elena e Giulia vanno a Lisbona per il ponte del primo maggio\nB) se uno è via per lavoro il suo turno si sposta e non si salta",
+   "giusta": "B"
+  },
+  {
+   "id": "11-11",
+   "giorno": 11,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G11-D-pranzo",
+   "testo": "Pensa a giovedì 12 marzo. Quale di queste due cose è successa quel giorno?\nA) A pranzo mangio la pasta avanzata di ieri sera, scaldata nel microonde\nB) A pranzo mangio un'insalata di farro dal bar vicino allo studio",
+   "giusta": "B",
+   "vicino_forte": false
+  },
+  {
+   "id": "11-12",
+   "giorno": 11,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G11-D-uso0",
+   "testo": "Pensa a giovedì 12 marzo. Quale di queste due cose è successa quel giorno?\nA) Ritiro il pacco dal tabaccaio di via Saragozza dando il codice\nB) Passo in farmacia a prendere le gocce per gli occhi con la tessera sanitaria",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "11-13",
+   "giorno": 11,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G11-D-cena",
+   "testo": "Pensa a giovedì 12 marzo. Quale di queste due cose è successa quel giorno?\nA) Per cena pasta al pomodoro con Elena\nB) Per cena minestra di verdure",
+   "giusta": "B",
+   "vicino_forte": true
+  },
+  {
+   "id": "11-14",
+   "giorno": 11,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G11-D-602",
+   "testo": "Pensa a giovedì 12 marzo. Quale di queste due cose è successa quel giorno?\nA) a colazione Giulia mangia fette biscottate con marmellata di albicocche\nB) Marco lascia i 20 euro sul tavolo con un post-it",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "11-15",
+   "giorno": 11,
+   "tipo": "parafrasi",
+   "famiglia": "B",
+   "ep": "G11-B-066",
+   "testo": "Pensa a giovedì 12 marzo. Dov'eri quando hai trovato il gioco con i numeri?\nA) in treno verso il lavoro\nB) in coda per spedire qualcosa",
+   "giusta": "B"
+  },
+  {
+   "id": "11-16",
+   "giorno": 11,
+   "tipo": "parafrasi",
+   "famiglia": "C",
+   "ep": "G11-C-584",
+   "testo": "Pensa a giovedì 12 marzo. Cosa è successo con il coinquilino quel giorno?\nA) ti ha prestato la sua bici\nB) gli hai anticipato un po' di soldi per mangiare",
+   "giusta": "B"
+  },
+  {
+   "id": "11-17",
+   "giorno": 11,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G11-A-281",
+   "testo": "Pensa a giovedì 12 marzo. Che penalità avete deciso per chi non fa la sua parte?\nA) pagare dieci euro nella cassa comune\nB) offrire la cena a tutti a fine settimana",
+   "giusta": "B"
+  },
+  {
+   "id": "11-18",
+   "giorno": 11,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G11-A-281",
+   "testo": "Pensa a giovedì 12 marzo. Cosa succede se uno di voi è in trasferta?\nA) il suo compito viene rimandato, non saltato\nB) lo fa un altro al posto suo",
+   "giusta": "A"
+  },
+  {
+   "id": "11-19",
+   "giorno": 11,
+   "tipo": "ordine",
+   "famiglia": "B",
+   "ep": "G11-B-066",
+   "testo": "Pensa a giovedì 12 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) l'accordo delle pulizie è attaccato sul frigo\nB) alla posta Giulia trova un sudoku diabolico già cominciato a penna",
+   "giusta": "B",
+   "altro": "G11-A-281"
+  },
+  {
+   "id": "11-20",
+   "giorno": 11,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G11-C-584",
+   "testo": "Pensa a giovedì 12 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Giulia presta 20 euro a Marco per la spesa\nB) l'accordo delle pulizie è attaccato sul frigo",
+   "giusta": "A",
+   "altro": "G11-A-281"
+  },
+  {
+   "id": "11-21",
+   "giorno": 11,
+   "tipo": "ordine",
+   "famiglia": "B",
+   "ep": "G11-B-066",
+   "testo": "Pensa a giovedì 12 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Giulia presta 20 euro a Marco per la spesa\nB) alla posta Giulia trova un sudoku diabolico già cominciato a penna",
+   "giusta": "B",
+   "altro": "G11-C-584"
+  },
+  {
+   "id": "11-22",
+   "giorno": 11,
+   "tipo": "vero",
+   "famiglia": "C",
+   "ep": "G11-C-584",
+   "testo": "Il giovedì 12 marzo, ti è successo questo: «Giulia presta 20 euro a Marco per la spesa»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "11-23",
+   "giorno": 11,
+   "tipo": "vero",
+   "famiglia": "B",
+   "ep": "G11-B-066",
+   "testo": "Il giovedì 12 marzo, ti è successo questo: «alla posta Giulia trova un sudoku diabolico già cominciato a penna»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "11-24",
+   "giorno": 11,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G11-A-281",
+   "testo": "Il giovedì 12 marzo, ti è successo questo: «se uno è via per lavoro il suo turno si sposta e non si salta»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "11-25",
+   "giorno": 11,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G11-A-281",
+   "testo": "Il giovedì 12 marzo, ti è successo questo: «l'accordo delle pulizie è attaccato sul frigo»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "11-26",
+   "giorno": 11,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il giovedì 12 marzo, ti è successo questo: «Paolo dice che anche Davide ha chiesto la stessa cosa»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G12-A-656"
+  },
+  {
+   "id": "11-27",
+   "giorno": 11,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il giovedì 12 marzo, ti è successo questo: «Giulia porta un foglio con tre proposte per le pulizie»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G09-A-112"
+  },
+  {
+   "id": "11-28",
+   "giorno": 11,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il giovedì 12 marzo, ti è successo questo: «ho trovato dieci euro per terra»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "11-29",
+   "giorno": 11,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il giovedì 12 marzo, ti è successo questo: «mi sono tagliata i capelli cortissimi»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "11-30",
+   "giorno": 11,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il giovedì 12 marzo, ti è successo questo: «sono andata in palestra la sera»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "11-31",
+   "giorno": 11,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il giovedì 12 marzo, ti è successo questo: «sono andata al mercato del sabato»?\nA) sì\nB) no",
+   "giusta": "B"
+  }
+ ],
+ "12": [
+  {
+   "id": "12-0",
+   "giorno": 12,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G12-B-198",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia spedisce un pacco alla cugina\nB) la signora Grandi del secondo piano ha una mensola con le istruzioni solo a disegni",
+   "giusta": "B"
+  },
+  {
+   "id": "12-1",
+   "giorno": 12,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G12-B-198",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa quel giorno?\nA) il muro è di cartongesso e i tasselli sono per il mattone\nB) sul giornale c'è un quadrato magico tre per tre",
+   "giusta": "A"
+  },
+  {
+   "id": "12-2",
+   "giorno": 12,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G12-B-198",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa quel giorno?\nA) la mensola viene montata solo per piante leggere\nB) il barista offre la brioche",
+   "giusta": "A"
+  },
+  {
+   "id": "12-3",
+   "giorno": 12,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G12-C-551",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa quel giorno?\nA) il codice della prenotazione del volo per Lisbona è KX7P2M\nB) il compleanno della nonna è martedì 24 e le piacciono i gigli bianchi",
+   "giusta": "B"
+  },
+  {
+   "id": "12-4",
+   "giorno": 12,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G12-C-551",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia presta 20 euro a Marco per la spesa\nB) il compleanno della nonna è martedì 24 e le piacciono i gigli bianchi",
+   "giusta": "B"
+  },
+  {
+   "id": "12-5",
+   "giorno": 12,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G12-C-551",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa quel giorno?\nA) la riunione di lunedì è spostata alle 9\nB) il compleanno della nonna è martedì 24 e le piacciono i gigli bianchi",
+   "giusta": "B"
+  },
+  {
+   "id": "12-6",
+   "giorno": 12,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G12-A-656",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia si occupa degli inviti e decide il posto con la mamma entro sabato\nB) Giulia chiede a Paolo un aumento di 200 euro o un giorno da casa a settimana",
+   "giusta": "B"
+  },
+  {
+   "id": "12-7",
+   "giorno": 12,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G12-A-656",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa quel giorno?\nA) il cliente vuole il nome più grande e il colore più scuro color crosta\nB) Paolo dice che lo studio ha perso il cliente delle cantine",
+   "giusta": "B"
+  },
+  {
+   "id": "12-8",
+   "giorno": 12,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G12-A-656",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa quel giorno?\nA) Paolo chiede una mail con il lavoro dell'anno e i numeri\nB) la bici ricondizionata si ritira mercoledì",
+   "giusta": "A"
+  },
+  {
+   "id": "12-9",
+   "giorno": 12,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G12-A-656",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia porta al Forno Bellini la spiga arancione con un carattere più caldo\nB) Paolo dice che anche Davide ha chiesto la stessa cosa",
+   "giusta": "B"
+  },
+  {
+   "id": "12-10",
+   "giorno": 12,
+   "tipo": "ricordo",
+   "famiglia": "E",
+   "ep": "G12-E-672",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa quel giorno?\nA) la bici rossa del nonno viene rubata davanti allo studio\nB) in libreria Giulia incontra Matteo Righi, compagno di banco delle medie",
+   "giusta": "A"
+  },
+  {
+   "id": "12-11",
+   "giorno": 12,
+   "tipo": "ricordo",
+   "famiglia": "E",
+   "ep": "G12-E-672",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa quel giorno?\nA) il lucchetto è tagliato e lasciato vicino alla rastrelliera\nB) salta la luce in tutto il palazzo alle otto",
+   "giusta": "A"
+  },
+  {
+   "id": "12-12",
+   "giorno": 12,
+   "tipo": "ricordo",
+   "famiglia": "E",
+   "ep": "G12-E-672",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia torna a casa a piedi in quaranta minuti\nB) salta la luce in tutto il palazzo alle otto",
+   "giusta": "A"
+  },
+  {
+   "id": "12-13",
+   "giorno": 12,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G12-D-palestra",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa quel giorno?\nA) Palestra la sera: tapis roulant e pesi\nB) Palestra la sera: lezione di funzionale, stanchissima",
+   "giusta": "A",
+   "vicino_forte": true
+  },
+  {
+   "id": "12-14",
+   "giorno": 12,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G12-D-tragitto",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa quel giorno?\nA) Vado allo studio con la mia bici rossa, strade bagnate\nB) Vado allo studio con la mia bici rossa, arrivo in dieci minuti",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "12-15",
+   "giorno": 12,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G12-D-cena",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa quel giorno?\nA) Per cena riso con le zucchine\nB) Per cena minestra di verdure",
+   "giusta": "B",
+   "vicino_forte": false
+  },
+  {
+   "id": "12-16",
+   "giorno": 12,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G12-D-lavoro",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa quel giorno?\nA) In studio impagino il menù di un ristorante\nB) In studio rispondo alle mail dei clienti",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "12-17",
+   "giorno": 12,
+   "tipo": "parafrasi",
+   "famiglia": "B",
+   "ep": "G12-B-198",
+   "testo": "Pensa a venerdì 13 marzo. Dove deve andare la vicina del secondo piano?\nA) al sud, fino a maggio\nB) in montagna per una settimana",
+   "giusta": "A"
+  },
+  {
+   "id": "12-18",
+   "giorno": 12,
+   "tipo": "parafrasi",
+   "famiglia": "C",
+   "ep": "G12-C-551",
+   "testo": "Pensa a venerdì 13 marzo. Che fiori porterai alla nonna?\nA) rose rosse\nB) gigli chiari",
+   "giusta": "B"
+  },
+  {
+   "id": "12-19",
+   "giorno": 12,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G12-A-656",
+   "testo": "Pensa a venerdì 13 marzo. Cosa hai proposto in alternativa ai soldi in più?\nA) lavorare da casa un giorno ogni settimana\nB) avere più giorni di ferie",
+   "giusta": "A"
+  },
+  {
+   "id": "12-20",
+   "giorno": 12,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G12-A-656",
+   "testo": "Pensa a venerdì 13 marzo. Perché il tuo capo ha detto di non poter decidere subito?\nA) il commercialista era in vacanza\nB) lo studio ha perso un cliente importante",
+   "giusta": "B"
+  },
+  {
+   "id": "12-21",
+   "giorno": 12,
+   "tipo": "parafrasi",
+   "famiglia": "E",
+   "ep": "G12-E-672",
+   "testo": "Pensa a venerdì 13 marzo. Cosa è successo alla bici del nonno?\nA) è stata investita da un'auto\nB) qualcuno l'ha portata via",
+   "giusta": "B"
+  },
+  {
+   "id": "12-22",
+   "giorno": 12,
+   "tipo": "ordine",
+   "famiglia": "B",
+   "ep": "G12-B-198",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Giulia chiede a Paolo un aumento di 200 euro o un giorno da casa a settimana\nB) la signora Grandi del secondo piano ha una mensola con le istruzioni solo a disegni",
+   "giusta": "B",
+   "altro": "G12-A-656"
+  },
+  {
+   "id": "12-23",
+   "giorno": 12,
+   "tipo": "ordine",
+   "famiglia": "A",
+   "ep": "G12-A-656",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Giulia chiede a Paolo un aumento di 200 euro o un giorno da casa a settimana\nB) la bici rossa del nonno viene rubata davanti allo studio",
+   "giusta": "A",
+   "altro": "G12-E-672"
+  },
+  {
+   "id": "12-24",
+   "giorno": 12,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G12-C-551",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) il compleanno della nonna è martedì 24 e le piacciono i gigli bianchi\nB) la bici rossa del nonno viene rubata davanti allo studio",
+   "giusta": "A",
+   "altro": "G12-E-672"
+  },
+  {
+   "id": "12-25",
+   "giorno": 12,
+   "tipo": "ordine",
+   "famiglia": "B",
+   "ep": "G12-B-198",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) la signora Grandi del secondo piano ha una mensola con le istruzioni solo a disegni\nB) il compleanno della nonna è martedì 24 e le piacciono i gigli bianchi",
+   "giusta": "A",
+   "altro": "G12-C-551"
+  },
+  {
+   "id": "12-26",
+   "giorno": 12,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G12-C-551",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Giulia chiede a Paolo un aumento di 200 euro o un giorno da casa a settimana\nB) il compleanno della nonna è martedì 24 e le piacciono i gigli bianchi",
+   "giusta": "B",
+   "altro": "G12-A-656"
+  },
+  {
+   "id": "12-27",
+   "giorno": 12,
+   "tipo": "ordine",
+   "famiglia": "B",
+   "ep": "G12-B-198",
+   "testo": "Pensa a venerdì 13 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) la signora Grandi del secondo piano ha una mensola con le istruzioni solo a disegni\nB) la bici rossa del nonno viene rubata davanti allo studio",
+   "giusta": "A",
+   "altro": "G12-E-672"
+  },
+  {
+   "id": "12-28",
+   "giorno": 12,
+   "tipo": "vero",
+   "famiglia": "E",
+   "ep": "G12-E-672",
+   "testo": "Il venerdì 13 marzo, ti è successo questo: «Giulia torna a casa a piedi in quaranta minuti»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "12-29",
+   "giorno": 12,
+   "tipo": "vero",
+   "famiglia": "E",
+   "ep": "G12-E-672",
+   "testo": "Il venerdì 13 marzo, ti è successo questo: «la bici rossa del nonno viene rubata davanti allo studio»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "12-30",
+   "giorno": 12,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G12-A-656",
+   "testo": "Il venerdì 13 marzo, ti è successo questo: «Paolo dice che anche Davide ha chiesto la stessa cosa»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "12-31",
+   "giorno": 12,
+   "tipo": "vero",
+   "famiglia": "C",
+   "ep": "G12-C-551",
+   "testo": "Il venerdì 13 marzo, ti è successo questo: «il compleanno della nonna è martedì 24 e le piacciono i gigli bianchi»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "12-32",
+   "giorno": 12,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il venerdì 13 marzo, ti è successo questo: «i turni cominciano lunedì 16 con Giulia al bagno, Marco in cucina, Elena ai pavimenti»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G11-A-281"
+  },
+  {
+   "id": "12-33",
+   "giorno": 12,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il venerdì 13 marzo, ti è successo questo: «in stazione Giulia aiuta un turista giapponese con il biglietto per Firenze»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G21-B-499"
+  },
+  {
+   "id": "12-34",
+   "giorno": 12,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il venerdì 13 marzo, ti è successo questo: «ho fatto volontariato al canile»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "12-35",
+   "giorno": 12,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il venerdì 13 marzo, ti è successo questo: «ho perso il portafoglio in autobus»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "12-36",
+   "giorno": 12,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il venerdì 13 marzo, ti è successo questo: «sono andata al mercato del sabato»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "12-37",
+   "giorno": 12,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il venerdì 13 marzo, ti è successo questo: «ho fatto la chiamata del martedì con la mamma»?\nA) sì\nB) no",
+   "giusta": "B"
+  }
+ ],
+ "13": [
+  {
+   "id": "13-0",
+   "giorno": 13,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G13-C-555",
+   "testo": "Pensa a sabato 14 marzo. Quale di queste due cose è successa quel giorno?\nA) il codice della prenotazione del volo per Lisbona è KX7P2M\nB) Giulia lascia una copia delle chiavi alla signora Rosa per l'idraulico",
+   "giusta": "B"
+  },
+  {
+   "id": "13-1",
+   "giorno": 13,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G13-C-555",
+   "testo": "Pensa a sabato 14 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia lascia una copia delle chiavi alla signora Rosa per l'idraulico\nB) Giulia presta 20 euro a Marco per la spesa",
+   "giusta": "A"
+  },
+  {
+   "id": "13-2",
+   "giorno": 13,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G13-C-555",
+   "testo": "Pensa a sabato 14 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia lascia una copia delle chiavi alla signora Rosa per l'idraulico\nB) il codice della prenotazione del volo per Lisbona è KX7P2M",
+   "giusta": "A"
+  },
+  {
+   "id": "13-3",
+   "giorno": 13,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G13-A-401",
+   "testo": "Pensa a sabato 14 marzo. Quale di queste due cose è successa quel giorno?\nA) Elena dice di aver pulito il bagno tre volte in una settimana\nB) Giulia fa la denuncia per la bici rubata",
+   "giusta": "B"
+  },
+  {
+   "id": "13-4",
+   "giorno": 13,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G13-A-401",
+   "testo": "Pensa a sabato 14 marzo. Quale di queste due cose è successa quel giorno?\nA) la ciclofficina di via Zamboni vende bici ricondizionate a 150 euro con tre mesi di garanzia\nB) Giulia porta un foglio con tre proposte per le pulizie",
+   "giusta": "A"
+  },
+  {
+   "id": "13-5",
+   "giorno": 13,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G13-A-401",
+   "testo": "Pensa a sabato 14 marzo. Quale di queste due cose è successa quel giorno?\nA) il forno a legna del Forno Bellini c'è dal 1962\nB) la bici del cugino di Sara costa 90 euro ma è troppo alta",
+   "giusta": "B"
+  },
+  {
+   "id": "13-6",
+   "giorno": 13,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G13-A-401",
+   "testo": "Pensa a sabato 14 marzo. Quale di queste due cose è successa quel giorno?\nA) la bici ricondizionata si ritira mercoledì\nB) la figlia del titolare dice che il disegno a mano è da nonni",
+   "giusta": "A"
+  },
+  {
+   "id": "13-7",
+   "giorno": 13,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G13-A-401",
+   "testo": "Pensa a sabato 14 marzo. Quale di queste due cose è successa quel giorno?\nA) il volo da Bergamo costa 112 euro ma serve il treno\nB) Elena consiglia di non spendere più di cento euro",
+   "giusta": "B"
+  },
+  {
+   "id": "13-8",
+   "giorno": 13,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G13-B-684",
+   "testo": "Pensa a sabato 14 marzo. Quale di queste due cose è successa quel giorno?\nA) al mercato Tommaso propone l'indovinello delle dieci monete\nB) Davide pensa che una delle risposte sia Pisa",
+   "giusta": "A"
+  },
+  {
+   "id": "13-9",
+   "giorno": 13,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G13-B-684",
+   "testo": "Pensa a sabato 14 marzo. Quale di queste due cose è successa quel giorno?\nA) una linguetta di plastica piegata non faceva contatto\nB) le monete da 2 euro e da 50 centesimi fanno 11 euro",
+   "giusta": "B"
+  },
+  {
+   "id": "13-10",
+   "giorno": 13,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G13-B-684",
+   "testo": "Pensa a sabato 14 marzo. Quale di queste due cose è successa quel giorno?\nA) secondo Giulia l'assassino è la commissaria\nB) il capo di Tommaso ha sbagliato tutte e due le parti",
+   "giusta": "B"
+  },
+  {
+   "id": "13-11",
+   "giorno": 13,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G13-D-colazione",
+   "testo": "Pensa a sabato 14 marzo. Quale di queste due cose è successa quel giorno?\nA) A colazione prendo tè verde e una mela, fuori c'è vento\nB) A colazione prendo caffè e due fette biscottate con il miele, fuori fa freddo",
+   "giusta": "B",
+   "vicino_forte": false
+  },
+  {
+   "id": "13-12",
+   "giorno": 13,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G13-D-mercato",
+   "testo": "Pensa a sabato 14 marzo. Quale di queste due cose è successa quel giorno?\nA) Mercato del sabato: solo frutta, c'è troppa gente\nB) Mercato del sabato: prendo il pane e le uova",
+   "giusta": "B",
+   "vicino_forte": true
+  },
+  {
+   "id": "13-13",
+   "giorno": 13,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G13-D-cena",
+   "testo": "Pensa a sabato 14 marzo. Quale di queste due cose è successa quel giorno?\nA) Per cena riso con le zucchine\nB) Per cena pizza surgelata davanti a un film",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "13-14",
+   "giorno": 13,
+   "tipo": "parafrasi",
+   "famiglia": "C",
+   "ep": "G13-C-555",
+   "testo": "Pensa a sabato 14 marzo. Perché hai dato un mazzo di chiavi alla vicina anziana?\nA) per innaffiare le piante mentre sei via\nB) per far entrare chi ripara i tubi",
+   "giusta": "B"
+  },
+  {
+   "id": "13-15",
+   "giorno": 13,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G13-A-401",
+   "testo": "Pensa a sabato 14 marzo. Quale bici costava di più ma aveva una garanzia?\nA) quella verde dell'annuncio online\nB) quella sistemata dall'officina dei ciclisti",
+   "giusta": "B"
+  },
+  {
+   "id": "13-16",
+   "giorno": 13,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G13-A-401",
+   "testo": "Pensa a sabato 14 marzo. Che consiglio ti ha dato la coinquilina sulla spesa?\nA) stare sotto i cento euro\nB) comprarne una nuova in negozio",
+   "giusta": "A"
+  },
+  {
+   "id": "13-17",
+   "giorno": 13,
+   "tipo": "parafrasi",
+   "famiglia": "B",
+   "ep": "G13-B-684",
+   "testo": "Pensa a sabato 14 marzo. Chi ti ha proposto il problema con i soldi?\nA) un conoscente incontrato tra le bancarelle\nB) un collega in pausa pranzo",
+   "giusta": "A"
+  },
+  {
+   "id": "13-18",
+   "giorno": 13,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G13-C-555",
+   "testo": "Pensa a sabato 14 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Giulia lascia una copia delle chiavi alla signora Rosa per l'idraulico\nB) Giulia fa la denuncia per la bici rubata",
+   "giusta": "A",
+   "altro": "G13-A-401"
+  },
+  {
+   "id": "13-19",
+   "giorno": 13,
+   "tipo": "ordine",
+   "famiglia": "A",
+   "ep": "G13-A-401",
+   "testo": "Pensa a sabato 14 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) al mercato Tommaso propone l'indovinello delle dieci monete\nB) Giulia fa la denuncia per la bici rubata",
+   "giusta": "B",
+   "altro": "G13-B-684"
+  },
+  {
+   "id": "13-20",
+   "giorno": 13,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G13-C-555",
+   "testo": "Pensa a sabato 14 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) al mercato Tommaso propone l'indovinello delle dieci monete\nB) Giulia lascia una copia delle chiavi alla signora Rosa per l'idraulico",
+   "giusta": "B",
+   "altro": "G13-B-684"
+  },
+  {
+   "id": "13-21",
+   "giorno": 13,
+   "tipo": "vero",
+   "famiglia": "B",
+   "ep": "G13-B-684",
+   "testo": "Il sabato 14 marzo, ti è successo questo: «al mercato Tommaso propone l'indovinello delle dieci monete»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "13-22",
+   "giorno": 13,
+   "tipo": "vero",
+   "famiglia": "B",
+   "ep": "G13-B-684",
+   "testo": "Il sabato 14 marzo, ti è successo questo: «il capo di Tommaso ha sbagliato tutte e due le parti»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "13-23",
+   "giorno": 13,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G13-A-401",
+   "testo": "Il sabato 14 marzo, ti è successo questo: «la bici del cugino di Sara costa 90 euro ma è troppo alta»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "13-24",
+   "giorno": 13,
+   "tipo": "vero",
+   "famiglia": "B",
+   "ep": "G13-B-684",
+   "testo": "Il sabato 14 marzo, ti è successo questo: «le monete da 2 euro e da 50 centesimi fanno 11 euro»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "13-25",
+   "giorno": 13,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il sabato 14 marzo, ti è successo questo: «Giulia torna a casa a piedi in quaranta minuti»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G12-E-672"
+  },
+  {
+   "id": "13-26",
+   "giorno": 13,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il sabato 14 marzo, ti è successo questo: «la serie è ambientata in una chiesa su un'isola»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G16-B-478"
+  },
+  {
+   "id": "13-27",
+   "giorno": 13,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il sabato 14 marzo, ti è successo questo: «mi sono tagliata i capelli cortissimi»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "13-28",
+   "giorno": 13,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il sabato 14 marzo, ti è successo questo: «ho comprato un tappeto persiano»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "13-29",
+   "giorno": 13,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il sabato 14 marzo, ti è successo questo: «sono andata in palestra la sera»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "13-30",
+   "giorno": 13,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il sabato 14 marzo, ti è successo questo: «ho fatto la chiamata del martedì con la mamma»?\nA) sì\nB) no",
+   "giusta": "B"
+  }
+ ],
+ "14": [
+  {
+   "id": "14-0",
+   "giorno": 14,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G14-A-110",
+   "testo": "Pensa a domenica 15 marzo. Quale di queste due cose è successa quel giorno?\nA) l'affitto è 1.350 euro al mese, 450 a testa\nB) la mamma vuole una festa a sorpresa per i 60 anni di papà sabato 11 aprile",
+   "giusta": "B"
+  },
+  {
+   "id": "14-1",
+   "giorno": 14,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G14-A-110",
+   "testo": "Pensa a domenica 15 marzo. Quale di queste due cose è successa quel giorno?\nA) il budget della festa è 600 euro con 45 invitati\nB) ai colloqui per la stanza vengono Irene, Kevin e Bianca",
+   "giusta": "A"
+  },
+  {
+   "id": "14-2",
+   "giorno": 14,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G14-A-110",
+   "testo": "Pensa a domenica 15 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia fa la denuncia per la bici rubata\nB) la sala della parrocchia tiene al massimo 35 persone",
+   "giusta": "B"
+  },
+  {
+   "id": "14-3",
+   "giorno": 14,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G14-A-110",
+   "testo": "Pensa a domenica 15 marzo. Quale di queste due cose è successa quel giorno?\nA) l'agriturismo dello zio Carlo costa 25 euro a persona\nB) il proprietario vuole una risposta entro il 31",
+   "giusta": "A"
+  },
+  {
+   "id": "14-4",
+   "giorno": 14,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G14-A-110",
+   "testo": "Pensa a domenica 15 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia si occupa degli inviti e decide il posto con la mamma entro sabato\nB) Paolo chiede una mail con il lavoro dell'anno e i numeri",
+   "giusta": "A"
+  },
+  {
+   "id": "14-5",
+   "giorno": 14,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G14-C-428",
+   "testo": "Pensa a domenica 15 marzo. Quale di queste due cose è successa quel giorno?\nA) domenica tocca a Giulia pulire il bagno\nB) la riunione di lunedì è spostata alle 9",
+   "giusta": "B"
+  },
+  {
+   "id": "14-6",
+   "giorno": 14,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G14-C-428",
+   "testo": "Pensa a domenica 15 marzo. Quale di queste due cose è successa quel giorno?\nA) la ricetta delle gocce per gli occhi si ritira in farmacia con la tessera sanitaria\nB) la riunione di lunedì è spostata alle 9",
+   "giusta": "B"
+  },
+  {
+   "id": "14-7",
+   "giorno": 14,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G14-C-428",
+   "testo": "Pensa a domenica 15 marzo. Quale di queste due cose è successa quel giorno?\nA) la riunione di lunedì è spostata alle 9\nB) Giulia lascia una copia delle chiavi alla signora Rosa per l'idraulico",
+   "giusta": "A"
+  },
+  {
+   "id": "14-8",
+   "giorno": 14,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G14-B-922",
+   "testo": "Pensa a domenica 15 marzo. Quale di queste due cose è successa quel giorno?\nA) sul giornale c'è un quadrato magico tre per tre\nB) Giulia studia il percorso di una gita sui colli",
+   "giusta": "B"
+  },
+  {
+   "id": "14-9",
+   "giorno": 14,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G14-B-922",
+   "testo": "Pensa a domenica 15 marzo. Quale di queste due cose è successa quel giorno?\nA) il sentiero da Sasso Marconi è di 14 chilometri con 600 metri di salita\nB) una linguetta di plastica piegata non faceva contatto",
+   "giusta": "A"
+  },
+  {
+   "id": "14-10",
+   "giorno": 14,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G14-B-922",
+   "testo": "Pensa a domenica 15 marzo. Quale di queste due cose è successa quel giorno?\nA) il sentiero da Pianoro ha un tratto chiuso per frana\nB) Elena e Giulia non sono d'accordo sul finale di una serie poliziesca svedese",
+   "giusta": "A"
+  },
+  {
+   "id": "14-11",
+   "giorno": 14,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G14-D-cena",
+   "testo": "Pensa a domenica 15 marzo. Quale di queste due cose è successa quel giorno?\nA) Per cena pizza surgelata davanti a un film\nB) Per cena riso con le zucchine",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "14-12",
+   "giorno": 14,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G14-D-570",
+   "testo": "Pensa a domenica 15 marzo. Quale di queste due cose è successa quel giorno?\nA) a pranzo dai genitori ci sono le lasagne della mamma\nB) Marco lascia i 20 euro sul tavolo con un post-it",
+   "giusta": "A",
+   "vicino_forte": true
+  },
+  {
+   "id": "14-13",
+   "giorno": 14,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G14-D-colazione",
+   "testo": "Pensa a domenica 15 marzo. Quale di queste due cose è successa quel giorno?\nA) A colazione prendo tè verde e una mela, fuori c'è vento\nB) A colazione prendo un cappuccino e una brioche al bar sotto casa, fuori c'è vento",
+   "giusta": "B",
+   "vicino_forte": false
+  },
+  {
+   "id": "14-14",
+   "giorno": 14,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G14-A-110",
+   "testo": "Pensa a domenica 15 marzo. Perché la sala della parrocchia non andava bene?\nA) costa troppo per una sera\nB) ci stanno meno persone di quelle invitate",
+   "giusta": "B"
+  },
+  {
+   "id": "14-15",
+   "giorno": 14,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G14-A-110",
+   "testo": "Pensa a domenica 15 marzo. Qual era il problema per mantenere il segreto con tuo padre?\nA) guarda sempre il telefono di tua madre\nB) sente tutte le telefonate di casa",
+   "giusta": "A"
+  },
+  {
+   "id": "14-16",
+   "giorno": 14,
+   "tipo": "parafrasi",
+   "famiglia": "C",
+   "ep": "G14-C-428",
+   "testo": "Pensa a domenica 15 marzo. Cosa è cambiato per l'incontro di inizio settimana in studio?\nA) comincia un'ora prima\nB) è stato annullato",
+   "giusta": "A"
+  },
+  {
+   "id": "14-17",
+   "giorno": 14,
+   "tipo": "parafrasi",
+   "famiglia": "B",
+   "ep": "G14-B-922",
+   "testo": "Pensa a domenica 15 marzo. Come è finita la gita che avevi organizzato?\nA) non si è fatta\nB) è stata spostata al giorno dopo",
+   "giusta": "A"
+  },
+  {
+   "id": "14-18",
+   "giorno": 14,
+   "tipo": "ordine",
+   "famiglia": "A",
+   "ep": "G14-A-110",
+   "testo": "Pensa a domenica 15 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Giulia studia il percorso di una gita sui colli\nB) la mamma vuole una festa a sorpresa per i 60 anni di papà sabato 11 aprile",
+   "giusta": "B",
+   "altro": "G14-B-922"
+  },
+  {
+   "id": "14-19",
+   "giorno": 14,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G14-C-428",
+   "testo": "Pensa a domenica 15 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Giulia studia il percorso di una gita sui colli\nB) la riunione di lunedì è spostata alle 9",
+   "giusta": "B",
+   "altro": "G14-B-922"
+  },
+  {
+   "id": "14-20",
+   "giorno": 14,
+   "tipo": "ordine",
+   "famiglia": "A",
+   "ep": "G14-A-110",
+   "testo": "Pensa a domenica 15 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) la mamma vuole una festa a sorpresa per i 60 anni di papà sabato 11 aprile\nB) la riunione di lunedì è spostata alle 9",
+   "giusta": "A",
+   "altro": "G14-C-428"
+  },
+  {
+   "id": "14-21",
+   "giorno": 14,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G14-A-110",
+   "testo": "Il domenica 15 marzo, ti è successo questo: «il budget della festa è 600 euro con 45 invitati»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "14-22",
+   "giorno": 14,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G14-A-110",
+   "testo": "Il domenica 15 marzo, ti è successo questo: «Giulia si occupa degli inviti e decide il posto con la mamma entro sabato»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "14-23",
+   "giorno": 14,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G14-A-110",
+   "testo": "Il domenica 15 marzo, ti è successo questo: «l'agriturismo dello zio Carlo costa 25 euro a persona»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "14-24",
+   "giorno": 14,
+   "tipo": "vero",
+   "famiglia": "B",
+   "ep": "G14-B-922",
+   "testo": "Il domenica 15 marzo, ti è successo questo: «Giulia studia il percorso di una gita sui colli»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "14-25",
+   "giorno": 14,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il domenica 15 marzo, ti è successo questo: «sul forum due lampeggi significano testina surriscaldata o coperchio non chiuso»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G15-B-866"
+  },
+  {
+   "id": "14-26",
+   "giorno": 14,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il domenica 15 marzo, ti è successo questo: «27 foto non hanno la data nei metadati»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G09-B-458"
+  },
+  {
+   "id": "14-27",
+   "giorno": 14,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il domenica 15 marzo, ti è successo questo: «ho vinto una gara di bocce»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "14-28",
+   "giorno": 14,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il domenica 15 marzo, ti è successo questo: «sono stata dal parrucchiere»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "14-29",
+   "giorno": 14,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il domenica 15 marzo, ti è successo questo: «sono andata in palestra la sera»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "14-30",
+   "giorno": 14,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il domenica 15 marzo, ti è successo questo: «sono andata al mercato del sabato»?\nA) sì\nB) no",
+   "giusta": "B"
+  }
+ ],
+ "15": [
+  {
+   "id": "15-0",
+   "giorno": 15,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G15-B-866",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa quel giorno?\nA) il turista regala a Giulia un portachiavi a forma di gatto\nB) la stampante degli scontrini del bar lampeggia arancione due volte",
+   "giusta": "B"
+  },
+  {
+   "id": "15-1",
+   "giorno": 15,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G15-B-866",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa quel giorno?\nA) il giornale del cruciverba va restituito al bancone del bar\nB) sul forum due lampeggi significano testina surriscaldata o coperchio non chiuso",
+   "giusta": "B"
+  },
+  {
+   "id": "15-2",
+   "giorno": 15,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G15-B-866",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa quel giorno?\nA) una linguetta di plastica piegata non faceva contatto\nB) il commesso consiglia la seconda offerta",
+   "giusta": "A"
+  },
+  {
+   "id": "15-3",
+   "giorno": 15,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G15-A-181",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa quel giorno?\nA) Paolo dice niente aumento ma da aprile lavoro da casa il venerdì\nB) Giulia porta al Forno Bellini la spiga arancione con un carattere più caldo",
+   "giusta": "B"
+  },
+  {
+   "id": "15-4",
+   "giorno": 15,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G15-A-181",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa quel giorno?\nA) il disegno del forno a legna va sulle buste del pane e sul sito\nB) Giulia si occupa degli inviti e decide il posto con la mamma entro sabato",
+   "giusta": "A"
+  },
+  {
+   "id": "15-5",
+   "giorno": 15,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G15-A-181",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa quel giorno?\nA) il forno a legna del Forno Bellini c'è dal 1962\nB) la mamma teme che la zia Teresa sveli la sorpresa",
+   "giusta": "A"
+  },
+  {
+   "id": "15-6",
+   "giorno": 15,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G15-A-181",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa quel giorno?\nA) il cliente vuole il nome più grande e il colore più scuro color crosta\nB) la bici ricondizionata si ritira mercoledì",
+   "giusta": "A"
+  },
+  {
+   "id": "15-7",
+   "giorno": 15,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G15-A-181",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa quel giorno?\nA) il contratto scade a settembre\nB) le prove stampate vanno consegnate entro venerdì 27",
+   "giusta": "B"
+  },
+  {
+   "id": "15-8",
+   "giorno": 15,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G15-C-543",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa quel giorno?\nA) il compleanno della nonna è martedì 24 e le piacciono i gigli bianchi\nB) il tecnico della caldaia viene mercoledì alle 8",
+   "giusta": "B"
+  },
+  {
+   "id": "15-9",
+   "giorno": 15,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G15-C-543",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa quel giorno?\nA) il tecnico della caldaia viene mercoledì alle 8\nB) la riunione di lunedì è spostata alle 9",
+   "giusta": "A"
+  },
+  {
+   "id": "15-10",
+   "giorno": 15,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G15-C-543",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa quel giorno?\nA) il tecnico della caldaia viene mercoledì alle 8\nB) il compleanno della nonna è martedì 24 e le piacciono i gigli bianchi",
+   "giusta": "A"
+  },
+  {
+   "id": "15-11",
+   "giorno": 15,
+   "tipo": "ricordo",
+   "famiglia": "E",
+   "ep": "G15-E-157",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa quel giorno?\nA) Davide e Paolo organizzano una torta per i tre anni di Giulia nello studio\nB) salta la luce in tutto il palazzo alle otto",
+   "giusta": "A"
+  },
+  {
+   "id": "15-12",
+   "giorno": 15,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G15-D-lavoro",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa quel giorno?\nA) In studio correggo le bozze del volantino della palestra\nB) In studio preparo i biglietti da visita per un dentista",
+   "giusta": "A",
+   "vicino_forte": true
+  },
+  {
+   "id": "15-13",
+   "giorno": 15,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G15-D-palestra",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa quel giorno?\nA) Palestra la sera: lezione di funzionale, stanchissima\nB) Palestra la sera: tapis roulant e pesi",
+   "giusta": "A",
+   "vicino_forte": true
+  },
+  {
+   "id": "15-14",
+   "giorno": 15,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G15-D-cena",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa quel giorno?\nA) Per cena minestra di verdure\nB) Per cena una frittata con quello che c'era in frigo",
+   "giusta": "B",
+   "vicino_forte": false
+  },
+  {
+   "id": "15-15",
+   "giorno": 15,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G15-D-uso0",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa quel giorno?\nA) Ritiro il pacco dal tabaccaio di via Saragozza dando il codice\nB) La signora Rosa mi scrive che ha aperto all'idraulico e che il rubinetto è a posto",
+   "giusta": "B",
+   "vicino_forte": true
+  },
+  {
+   "id": "15-16",
+   "giorno": 15,
+   "tipo": "parafrasi",
+   "famiglia": "B",
+   "ep": "G15-B-866",
+   "testo": "Pensa a lunedì 16 marzo. Cosa ti ha dato il barista per ringraziarti?\nA) un cornetto\nB) un caffè gratis per un mese",
+   "giusta": "A"
+  },
+  {
+   "id": "15-17",
+   "giorno": 15,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G15-A-181",
+   "testo": "Pensa a lunedì 16 marzo. Dove finirà il disegno del forno a legna?\nA) sui sacchetti del pane e sulle pagine web\nB) sull'insegna fuori dal negozio",
+   "giusta": "A"
+  },
+  {
+   "id": "15-18",
+   "giorno": 15,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G15-A-181",
+   "testo": "Pensa a lunedì 16 marzo. Che tinta ha chiesto il cliente per il marchio?\nA) un colore più scuro, come la crosta\nB) un arancione più acceso",
+   "giusta": "A"
+  },
+  {
+   "id": "15-19",
+   "giorno": 15,
+   "tipo": "parafrasi",
+   "famiglia": "C",
+   "ep": "G15-C-543",
+   "testo": "Pensa a lunedì 16 marzo. Chi verrà a casa a metà settimana di primo mattino?\nA) chi legge il contatore della luce\nB) chi controlla il riscaldamento",
+   "giusta": "B"
+  },
+  {
+   "id": "15-20",
+   "giorno": 15,
+   "tipo": "parafrasi",
+   "famiglia": "E",
+   "ep": "G15-E-157",
+   "testo": "Pensa a lunedì 16 marzo. Cosa hanno preparato i colleghi?\nA) una cena per il tuo compleanno\nB) un dolce per il tuo anniversario in studio",
+   "giusta": "B"
+  },
+  {
+   "id": "15-21",
+   "giorno": 15,
+   "tipo": "ordine",
+   "famiglia": "A",
+   "ep": "G15-A-181",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) il tecnico della caldaia viene mercoledì alle 8\nB) Giulia porta al Forno Bellini la spiga arancione con un carattere più caldo",
+   "giusta": "B",
+   "altro": "G15-C-543"
+  },
+  {
+   "id": "15-22",
+   "giorno": 15,
+   "tipo": "ordine",
+   "famiglia": "B",
+   "ep": "G15-B-866",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Giulia porta al Forno Bellini la spiga arancione con un carattere più caldo\nB) la stampante degli scontrini del bar lampeggia arancione due volte",
+   "giusta": "B",
+   "altro": "G15-A-181"
+  },
+  {
+   "id": "15-23",
+   "giorno": 15,
+   "tipo": "ordine",
+   "famiglia": "B",
+   "ep": "G15-B-866",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) il tecnico della caldaia viene mercoledì alle 8\nB) la stampante degli scontrini del bar lampeggia arancione due volte",
+   "giusta": "B",
+   "altro": "G15-C-543"
+  },
+  {
+   "id": "15-24",
+   "giorno": 15,
+   "tipo": "ordine",
+   "famiglia": "B",
+   "ep": "G15-B-866",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) la stampante degli scontrini del bar lampeggia arancione due volte\nB) Davide e Paolo organizzano una torta per i tre anni di Giulia nello studio",
+   "giusta": "A",
+   "altro": "G15-E-157"
+  },
+  {
+   "id": "15-25",
+   "giorno": 15,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G15-C-543",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Davide e Paolo organizzano una torta per i tre anni di Giulia nello studio\nB) il tecnico della caldaia viene mercoledì alle 8",
+   "giusta": "B",
+   "altro": "G15-E-157"
+  },
+  {
+   "id": "15-26",
+   "giorno": 15,
+   "tipo": "ordine",
+   "famiglia": "A",
+   "ep": "G15-A-181",
+   "testo": "Pensa a lunedì 16 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Giulia porta al Forno Bellini la spiga arancione con un carattere più caldo\nB) Davide e Paolo organizzano una torta per i tre anni di Giulia nello studio",
+   "giusta": "A",
+   "altro": "G15-E-157"
+  },
+  {
+   "id": "15-27",
+   "giorno": 15,
+   "tipo": "vero",
+   "famiglia": "B",
+   "ep": "G15-B-866",
+   "testo": "Il lunedì 16 marzo, ti è successo questo: «sul forum due lampeggi significano testina surriscaldata o coperchio non chiuso»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "15-28",
+   "giorno": 15,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G15-A-181",
+   "testo": "Il lunedì 16 marzo, ti è successo questo: «le prove stampate vanno consegnate entro venerdì 27»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "15-29",
+   "giorno": 15,
+   "tipo": "vero",
+   "famiglia": "C",
+   "ep": "G15-C-543",
+   "testo": "Il lunedì 16 marzo, ti è successo questo: «il tecnico della caldaia viene mercoledì alle 8»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "15-30",
+   "giorno": 15,
+   "tipo": "vero",
+   "famiglia": "B",
+   "ep": "G15-B-866",
+   "testo": "Il lunedì 16 marzo, ti è successo questo: «la stampante degli scontrini del bar lampeggia arancione due volte»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "15-31",
+   "giorno": 15,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il lunedì 16 marzo, ti è successo questo: «Sara, Elena e Giulia vanno a Lisbona per il ponte del primo maggio»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G21-A-357"
+  },
+  {
+   "id": "15-32",
+   "giorno": 15,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il lunedì 16 marzo, ti è successo questo: «l'ultima pagina con la soluzione è stata usata per avvolgere le bucce»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G18-B-244"
+  },
+  {
+   "id": "15-33",
+   "giorno": 15,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il lunedì 16 marzo, ti è successo questo: «ho perso il portafoglio in autobus»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "15-34",
+   "giorno": 15,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il lunedì 16 marzo, ti è successo questo: «ho iniziato un corso di tedesco»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "15-35",
+   "giorno": 15,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il lunedì 16 marzo, ti è successo questo: «sono andata al mercato del sabato»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "15-36",
+   "giorno": 15,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il lunedì 16 marzo, ti è successo questo: «ho fatto la chiamata del martedì con la mamma»?\nA) sì\nB) no",
+   "giusta": "B"
+  }
+ ],
+ "16": [
+  {
+   "id": "16-0",
+   "giorno": 16,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G16-C-022",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa quel giorno?\nA) il compleanno della nonna è martedì 24 e le piacciono i gigli bianchi\nB) la ricetta delle gocce per gli occhi si ritira in farmacia con la tessera sanitaria",
+   "giusta": "B"
+  },
+  {
+   "id": "16-1",
+   "giorno": 16,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G16-C-022",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia presta a Sara il libro Lessico famigliare di Natalia Ginzburg\nB) la ricetta delle gocce per gli occhi si ritira in farmacia con la tessera sanitaria",
+   "giusta": "B"
+  },
+  {
+   "id": "16-2",
+   "giorno": 16,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G16-C-022",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa quel giorno?\nA) l'appuntamento dal dentista è spostato a giovedì 19 marzo alle 15\nB) la ricetta delle gocce per gli occhi si ritira in farmacia con la tessera sanitaria",
+   "giusta": "B"
+  },
+  {
+   "id": "16-3",
+   "giorno": 16,
+   "tipo": "ricordo",
+   "famiglia": "E",
+   "ep": "G16-E-592",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia torna a casa a piedi in quaranta minuti\nB) Giulia vince una macchina da caffè alla lotteria del fornitore di carta",
+   "giusta": "B"
+  },
+  {
+   "id": "16-4",
+   "giorno": 16,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G16-A-628",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa quel giorno?\nA) Marco si trasferisce a Torino a maggio\nB) Sara, Elena e Giulia vanno a Lisbona per il ponte del primo maggio",
+   "giusta": "A"
+  },
+  {
+   "id": "16-5",
+   "giorno": 16,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G16-A-628",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa quel giorno?\nA) l'affitto è 1.350 euro al mese, 450 a testa\nB) dopo sei mesi Sara potrebbe lavorare due giorni a settimana da Bologna",
+   "giusta": "A"
+  },
+  {
+   "id": "16-6",
+   "giorno": 16,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G16-A-628",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa quel giorno?\nA) i turni cominciano lunedì 16 con Giulia al bagno, Marco in cucina, Elena ai pavimenti\nB) il contratto scade a settembre",
+   "giusta": "B"
+  },
+  {
+   "id": "16-7",
+   "giorno": 16,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G16-A-628",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa quel giorno?\nA) la bici del cugino di Sara costa 90 euro ma è troppo alta\nB) la caparra di Marco è di 900 euro e la deve restituire chi subentra",
+   "giusta": "B"
+  },
+  {
+   "id": "16-8",
+   "giorno": 16,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G16-A-628",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa quel giorno?\nA) Elena vuole scegliere con calma, Giulia vuole pubblicare subito l'annuncio\nB) la ciclofficina di via Zamboni vende bici ricondizionate a 150 euro con tre mesi di garanzia",
+   "giusta": "A"
+  },
+  {
+   "id": "16-9",
+   "giorno": 16,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G16-B-478",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa quel giorno?\nA) il sentiero da Sasso Marconi è di 14 chilometri con 600 metri di salita\nB) Elena e Giulia non sono d'accordo sul finale di una serie poliziesca svedese",
+   "giusta": "B"
+  },
+  {
+   "id": "16-10",
+   "giorno": 16,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G16-B-478",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa quel giorno?\nA) il sentiero da Sasso Marconi è di 14 chilometri con 600 metri di salita\nB) la serie è ambientata in una chiesa su un'isola",
+   "giusta": "B"
+  },
+  {
+   "id": "16-11",
+   "giorno": 16,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G16-B-478",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa quel giorno?\nA) Davide decide di cantarla in portoghese\nB) secondo Giulia l'assassino è la commissaria",
+   "giusta": "B"
+  },
+  {
+   "id": "16-12",
+   "giorno": 16,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G16-D-mamma",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa quel giorno?\nA) Chiamata del martedì con la mamma, mi racconta del giardino\nB) Chiamata del martedì con la mamma, parliamo della nonna",
+   "giusta": "B",
+   "vicino_forte": true
+  },
+  {
+   "id": "16-13",
+   "giorno": 16,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G16-D-pranzo",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa quel giorno?\nA) A pranzo mangio un'insalata di farro dal bar vicino allo studio\nB) A pranzo mangio la zuppa di lenticchie portata da casa",
+   "giusta": "A",
+   "vicino_forte": true
+  },
+  {
+   "id": "16-14",
+   "giorno": 16,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G16-D-colazione",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa quel giorno?\nA) A colazione prendo caffè e due fette biscottate con il miele, fuori è nuvoloso\nB) A colazione prendo caffè e pane tostato con la marmellata di fragole, fuori fa freddo",
+   "giusta": "B",
+   "vicino_forte": false
+  },
+  {
+   "id": "16-15",
+   "giorno": 16,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G16-D-lavoro",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa quel giorno?\nA) In studio sistemo i colori del catalogo di primavera\nB) In studio impagino il menù di un ristorante",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "16-16",
+   "giorno": 16,
+   "tipo": "parafrasi",
+   "famiglia": "C",
+   "ep": "G16-C-022",
+   "testo": "Pensa a martedì 17 marzo. Cosa ti serve per avere il collirio?\nA) una ricetta di carta firmata\nB) la tessera della salute in farmacia",
+   "giusta": "B"
+  },
+  {
+   "id": "16-17",
+   "giorno": 16,
+   "tipo": "parafrasi",
+   "famiglia": "E",
+   "ep": "G16-E-592",
+   "testo": "Pensa a martedì 17 marzo. Cosa hai portato a casa dall'estrazione?\nA) un buono per la spesa\nB) un apparecchio per l'espresso",
+   "giusta": "B"
+  },
+  {
+   "id": "16-18",
+   "giorno": 16,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G16-A-628",
+   "testo": "Pensa a martedì 17 marzo. Chi deve ridare i soldi della cauzione a chi se ne va?\nA) la persona che prenderà il suo posto\nB) il padrone di casa",
+   "giusta": "A"
+  },
+  {
+   "id": "16-19",
+   "giorno": 16,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G16-A-628",
+   "testo": "Pensa a martedì 17 marzo. Su cosa non eravate d'accordo tu e la coinquilina?\nA) se cercare qualcuno subito o con calma\nB) se alzare l'affitto a tutti",
+   "giusta": "A"
+  },
+  {
+   "id": "16-20",
+   "giorno": 16,
+   "tipo": "parafrasi",
+   "famiglia": "B",
+   "ep": "G16-B-478",
+   "testo": "Pensa a martedì 17 marzo. Su chi pensavi ricadessero i sospetti nel telefilm?\nA) sul fratello del prete\nB) sulla poliziotta",
+   "giusta": "B"
+  },
+  {
+   "id": "16-21",
+   "giorno": 16,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G16-C-022",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Marco si trasferisce a Torino a maggio\nB) la ricetta delle gocce per gli occhi si ritira in farmacia con la tessera sanitaria",
+   "giusta": "B",
+   "altro": "G16-A-628"
+  },
+  {
+   "id": "16-22",
+   "giorno": 16,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G16-C-022",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) la ricetta delle gocce per gli occhi si ritira in farmacia con la tessera sanitaria\nB) Elena e Giulia non sono d'accordo sul finale di una serie poliziesca svedese",
+   "giusta": "A",
+   "altro": "G16-B-478"
+  },
+  {
+   "id": "16-23",
+   "giorno": 16,
+   "tipo": "ordine",
+   "famiglia": "E",
+   "ep": "G16-E-592",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Elena e Giulia non sono d'accordo sul finale di una serie poliziesca svedese\nB) Giulia vince una macchina da caffè alla lotteria del fornitore di carta",
+   "giusta": "B",
+   "altro": "G16-B-478"
+  },
+  {
+   "id": "16-24",
+   "giorno": 16,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G16-C-022",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) la ricetta delle gocce per gli occhi si ritira in farmacia con la tessera sanitaria\nB) Giulia vince una macchina da caffè alla lotteria del fornitore di carta",
+   "giusta": "A",
+   "altro": "G16-E-592"
+  },
+  {
+   "id": "16-25",
+   "giorno": 16,
+   "tipo": "ordine",
+   "famiglia": "E",
+   "ep": "G16-E-592",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Marco si trasferisce a Torino a maggio\nB) Giulia vince una macchina da caffè alla lotteria del fornitore di carta",
+   "giusta": "B",
+   "altro": "G16-A-628"
+  },
+  {
+   "id": "16-26",
+   "giorno": 16,
+   "tipo": "ordine",
+   "famiglia": "A",
+   "ep": "G16-A-628",
+   "testo": "Pensa a martedì 17 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Marco si trasferisce a Torino a maggio\nB) Elena e Giulia non sono d'accordo sul finale di una serie poliziesca svedese",
+   "giusta": "A",
+   "altro": "G16-B-478"
+  },
+  {
+   "id": "16-27",
+   "giorno": 16,
+   "tipo": "vero",
+   "famiglia": "B",
+   "ep": "G16-B-478",
+   "testo": "Il martedì 17 marzo, ti è successo questo: «la serie è ambientata in una chiesa su un'isola»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "16-28",
+   "giorno": 16,
+   "tipo": "vero",
+   "famiglia": "E",
+   "ep": "G16-E-592",
+   "testo": "Il martedì 17 marzo, ti è successo questo: «Giulia vince una macchina da caffè alla lotteria del fornitore di carta»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "16-29",
+   "giorno": 16,
+   "tipo": "vero",
+   "famiglia": "B",
+   "ep": "G16-B-478",
+   "testo": "Il martedì 17 marzo, ti è successo questo: «Elena e Giulia non sono d'accordo sul finale di una serie poliziesca svedese»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "16-30",
+   "giorno": 16,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il martedì 17 marzo, ti è successo questo: «l'ultima pagina con la soluzione è stata usata per avvolgere le bucce»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G18-B-244"
+  },
+  {
+   "id": "16-31",
+   "giorno": 16,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il martedì 17 marzo, ti è successo questo: «al negozio di telefonia un signore anziano chiede aiuto per l'offerta del nipote»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G20-B-752"
+  },
+  {
+   "id": "16-32",
+   "giorno": 16,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il martedì 17 marzo, ti è successo questo: «ho fatto volontariato al canile»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "16-33",
+   "giorno": 16,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il martedì 17 marzo, ti è successo questo: «ho iniziato un corso di tedesco»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "16-34",
+   "giorno": 16,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il martedì 17 marzo, ti è successo questo: «sono andata in palestra la sera»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "16-35",
+   "giorno": 16,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il martedì 17 marzo, ti è successo questo: «sono andata al mercato del sabato»?\nA) sì\nB) no",
+   "giusta": "B"
+  }
+ ],
+ "17": [
+  {
+   "id": "17-0",
+   "giorno": 17,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G17-B-795",
+   "testo": "Pensa a mercoledì 18 marzo. Quale di queste due cose è successa quel giorno?\nA) il turista regala a Giulia un portachiavi a forma di gatto\nB) Davide chiede a Giulia di tradurre una canzone portoghese",
+   "giusta": "B"
+  },
+  {
+   "id": "17-1",
+   "giorno": 17,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G17-B-795",
+   "testo": "Pensa a mercoledì 18 marzo. Quale di queste due cose è successa quel giorno?\nA) Davide pensa che una delle risposte sia Pisa\nB) Giulia ha fatto un corso di portoghese all'università",
+   "giusta": "B"
+  },
+  {
+   "id": "17-2",
+   "giorno": 17,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G17-B-795",
+   "testo": "Pensa a mercoledì 18 marzo. Quale di queste due cose è successa quel giorno?\nA) Davide vuole cantare la canzone alla festa del cugino\nB) il conto della pizzeria è di 137 euro in sei",
+   "giusta": "A"
+  },
+  {
+   "id": "17-3",
+   "giorno": 17,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G17-A-279",
+   "testo": "Pensa a mercoledì 18 marzo. Quale di queste due cose è successa quel giorno?\nA) a Sara offrono un posto a Milano con 400 euro in più al mese\nB) l'affitto è 1.350 euro al mese, 450 a testa",
+   "giusta": "A"
+  },
+  {
+   "id": "17-4",
+   "giorno": 17,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G17-A-279",
+   "testo": "Pensa a mercoledì 18 marzo. Quale di queste due cose è successa quel giorno?\nA) Sara deve rispondere entro lunedì 23\nB) il budget della festa è 600 euro con 45 invitati",
+   "giusta": "A"
+  },
+  {
+   "id": "17-5",
+   "giorno": 17,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G17-A-279",
+   "testo": "Pensa a mercoledì 18 marzo. Quale di queste due cose è successa quel giorno?\nA) a Milano l'affitto costerebbe a Sara 300 euro in più\nB) il forno a legna del Forno Bellini c'è dal 1962",
+   "giusta": "A"
+  },
+  {
+   "id": "17-6",
+   "giorno": 17,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G17-A-279",
+   "testo": "Pensa a mercoledì 18 marzo. Quale di queste due cose è successa quel giorno?\nA) a settembre Paolo e Giulia riparlano dell'aumento\nB) dopo sei mesi Sara potrebbe lavorare due giorni a settimana da Bologna",
+   "giusta": "B"
+  },
+  {
+   "id": "17-7",
+   "giorno": 17,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G17-A-279",
+   "testo": "Pensa a mercoledì 18 marzo. Quale di queste due cose è successa quel giorno?\nA) la ricevuta del passaggio di proprietà è del 18 gennaio\nB) Sara chiede a Giulia di non dirlo a nessuno",
+   "giusta": "B"
+  },
+  {
+   "id": "17-8",
+   "giorno": 17,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G17-C-957",
+   "testo": "Pensa a mercoledì 18 marzo. Quale di queste due cose è successa quel giorno?\nA) domenica tocca a Giulia pulire il bagno\nB) Giulia presta a Sara il libro Lessico famigliare di Natalia Ginzburg",
+   "giusta": "B"
+  },
+  {
+   "id": "17-9",
+   "giorno": 17,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G17-C-957",
+   "testo": "Pensa a mercoledì 18 marzo. Quale di queste due cose è successa quel giorno?\nA) il compleanno della nonna è martedì 24 e le piacciono i gigli bianchi\nB) Giulia presta a Sara il libro Lessico famigliare di Natalia Ginzburg",
+   "giusta": "B"
+  },
+  {
+   "id": "17-10",
+   "giorno": 17,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G17-C-957",
+   "testo": "Pensa a mercoledì 18 marzo. Quale di queste due cose è successa quel giorno?\nA) il pacco è dal tabaccaio in via Saragozza con codice 4471\nB) Giulia presta a Sara il libro Lessico famigliare di Natalia Ginzburg",
+   "giusta": "B"
+  },
+  {
+   "id": "17-11",
+   "giorno": 17,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G17-D-colazione",
+   "testo": "Pensa a mercoledì 18 marzo. Quale di queste due cose è successa quel giorno?\nA) A colazione prendo yogurt bianco con i cereali, fuori è nuvoloso\nB) A colazione prendo caffè e due fette biscottate con il miele, fuori c'è il sole",
+   "giusta": "B",
+   "vicino_forte": false
+  },
+  {
+   "id": "17-12",
+   "giorno": 17,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G17-D-uso2",
+   "testo": "Pensa a mercoledì 18 marzo. Quale di queste due cose è successa quel giorno?\nA) Passo in farmacia a prendere le gocce per gli occhi con la tessera sanitaria\nB) La signora Rosa mi scrive che ha aperto all'idraulico e che il rubinetto è a posto",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "17-13",
+   "giorno": 17,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G17-D-uso1",
+   "testo": "Pensa a mercoledì 18 marzo. Quale di queste due cose è successa quel giorno?\nA) La signora Rosa mi scrive che ha aperto all'idraulico e che il rubinetto è a posto\nB) Ritiro in ciclofficina la bici ricondizionata, è blu",
+   "giusta": "B",
+   "vicino_forte": false
+  },
+  {
+   "id": "17-14",
+   "giorno": 17,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G17-D-lavoro",
+   "testo": "Pensa a mercoledì 18 marzo. Quale di queste due cose è successa quel giorno?\nA) In studio impagino il menù di un ristorante\nB) In studio rispondo alle mail dei clienti",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "17-15",
+   "giorno": 17,
+   "tipo": "parafrasi",
+   "famiglia": "B",
+   "ep": "G17-B-795",
+   "testo": "Pensa a mercoledì 18 marzo. Come ha deciso di cantare il collega?\nA) nella lingua originale\nB) con la tua traduzione",
+   "giusta": "A"
+  },
+  {
+   "id": "17-16",
+   "giorno": 17,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G17-A-279",
+   "testo": "Pensa a mercoledì 18 marzo. Quanto guadagnerebbe in più la tua amica?\nA) duecento euro al mese\nB) quattrocento euro al mese",
+   "giusta": "B"
+  },
+  {
+   "id": "17-17",
+   "giorno": 17,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G17-A-279",
+   "testo": "Pensa a mercoledì 18 marzo. Cosa ti ha chiesto di fare l'amica alla fine della chiamata?\nA) parlarne con il suo ragazzo\nB) mantenere il segreto con tutti",
+   "giusta": "B"
+  },
+  {
+   "id": "17-18",
+   "giorno": 17,
+   "tipo": "parafrasi",
+   "famiglia": "C",
+   "ep": "G17-C-957",
+   "testo": "Pensa a mercoledì 18 marzo. Cosa hai lasciato in prestito alla tua amica?\nA) un romanzo di una scrittrice italiana\nB) un vestito per una festa",
+   "giusta": "A"
+  },
+  {
+   "id": "17-19",
+   "giorno": 17,
+   "tipo": "ordine",
+   "famiglia": "B",
+   "ep": "G17-B-795",
+   "testo": "Pensa a mercoledì 18 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) a Sara offrono un posto a Milano con 400 euro in più al mese\nB) Davide chiede a Giulia di tradurre una canzone portoghese",
+   "giusta": "B",
+   "altro": "G17-A-279"
+  },
+  {
+   "id": "17-20",
+   "giorno": 17,
+   "tipo": "ordine",
+   "famiglia": "A",
+   "ep": "G17-A-279",
+   "testo": "Pensa a mercoledì 18 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) a Sara offrono un posto a Milano con 400 euro in più al mese\nB) Giulia presta a Sara il libro Lessico famigliare di Natalia Ginzburg",
+   "giusta": "A",
+   "altro": "G17-C-957"
+  },
+  {
+   "id": "17-21",
+   "giorno": 17,
+   "tipo": "ordine",
+   "famiglia": "B",
+   "ep": "G17-B-795",
+   "testo": "Pensa a mercoledì 18 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Davide chiede a Giulia di tradurre una canzone portoghese\nB) Giulia presta a Sara il libro Lessico famigliare di Natalia Ginzburg",
+   "giusta": "A",
+   "altro": "G17-C-957"
+  },
+  {
+   "id": "17-22",
+   "giorno": 17,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G17-A-279",
+   "testo": "Il mercoledì 18 marzo, ti è successo questo: «dopo sei mesi Sara potrebbe lavorare due giorni a settimana da Bologna»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "17-23",
+   "giorno": 17,
+   "tipo": "vero",
+   "famiglia": "B",
+   "ep": "G17-B-795",
+   "testo": "Il mercoledì 18 marzo, ti è successo questo: «Davide chiede a Giulia di tradurre una canzone portoghese»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "17-24",
+   "giorno": 17,
+   "tipo": "vero",
+   "famiglia": "C",
+   "ep": "G17-C-957",
+   "testo": "Il mercoledì 18 marzo, ti è successo questo: «Giulia presta a Sara il libro Lessico famigliare di Natalia Ginzburg»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "17-25",
+   "giorno": 17,
+   "tipo": "vero",
+   "famiglia": "B",
+   "ep": "G17-B-795",
+   "testo": "Il mercoledì 18 marzo, ti è successo questo: «Giulia ha fatto un corso di portoghese all'università»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "17-26",
+   "giorno": 17,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il mercoledì 18 marzo, ti è successo questo: «Elena dice che quaranta euro sono troppi perché fa la specializzazione»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G09-A-112"
+  },
+  {
+   "id": "17-27",
+   "giorno": 17,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il mercoledì 18 marzo, ti è successo questo: «la stampante degli scontrini del bar lampeggia arancione due volte»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G15-B-866"
+  },
+  {
+   "id": "17-28",
+   "giorno": 17,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il mercoledì 18 marzo, ti è successo questo: «ho vinto una gara di bocce»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "17-29",
+   "giorno": 17,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il mercoledì 18 marzo, ti è successo questo: «mi sono tagliata i capelli cortissimi»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "17-30",
+   "giorno": 17,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il mercoledì 18 marzo, ti è successo questo: «sono andata al mercato del sabato»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "17-31",
+   "giorno": 17,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il mercoledì 18 marzo, ti è successo questo: «ho fatto la chiamata del martedì con la mamma»?\nA) sì\nB) no",
+   "giusta": "B"
+  }
+ ],
+ "18": [
+  {
+   "id": "18-0",
+   "giorno": 18,
+   "tipo": "ricordo",
+   "famiglia": "E",
+   "ep": "G18-E-372",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia vince una macchina da caffè alla lotteria del fornitore di carta\nB) in libreria Giulia incontra Matteo Righi, compagno di banco delle medie",
+   "giusta": "B"
+  },
+  {
+   "id": "18-1",
+   "giorno": 18,
+   "tipo": "ricordo",
+   "famiglia": "E",
+   "ep": "G18-E-372",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa quel giorno?\nA) la bici rossa del nonno viene rubata davanti allo studio\nB) Matteo fa il pompiere a Ravenna e ha due gemelli",
+   "giusta": "B"
+  },
+  {
+   "id": "18-2",
+   "giorno": 18,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G18-C-311",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia presta 20 euro a Marco per la spesa\nB) domenica tocca a Giulia pulire il bagno",
+   "giusta": "B"
+  },
+  {
+   "id": "18-3",
+   "giorno": 18,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G18-C-311",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia lascia una copia delle chiavi alla signora Rosa per l'idraulico\nB) domenica tocca a Giulia pulire il bagno",
+   "giusta": "B"
+  },
+  {
+   "id": "18-4",
+   "giorno": 18,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G18-C-311",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa quel giorno?\nA) domenica tocca a Giulia pulire il bagno\nB) la riunione di lunedì è spostata alle 9",
+   "giusta": "A"
+  },
+  {
+   "id": "18-5",
+   "giorno": 18,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G18-A-570",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa quel giorno?\nA) la ricevuta del passaggio di proprietà è del 18 gennaio\nB) la festa si fa all'agriturismo dello zio Carlo a 18 euro a persona",
+   "giusta": "B"
+  },
+  {
+   "id": "18-6",
+   "giorno": 18,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G18-A-570",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa quel giorno?\nA) il costo totale della festa è 810 euro\nB) Elena minaccia di cercare un'altra casa entro fine mese",
+   "giusta": "A"
+  },
+  {
+   "id": "18-7",
+   "giorno": 18,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G18-A-570",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa quel giorno?\nA) chi salta un turno paga la pizza a tutti il venerdì\nB) Giulia e Luca mettono 105 euro a testa",
+   "giusta": "B"
+  },
+  {
+   "id": "18-8",
+   "giorno": 18,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G18-A-570",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa quel giorno?\nA) il gruppo degli invitati si chiama Gita di aprile\nB) i piatti della sera li lava chi ha cucinato",
+   "giusta": "A"
+  },
+  {
+   "id": "18-9",
+   "giorno": 18,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G18-A-570",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa quel giorno?\nA) i piatti della sera li lava chi ha cucinato\nB) la mamma teme che la zia Teresa sveli la sorpresa",
+   "giusta": "B"
+  },
+  {
+   "id": "18-10",
+   "giorno": 18,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G18-B-244",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa quel giorno?\nA) sul giornale c'è un quadrato magico tre per tre\nB) il prossimo quiz è giovedì 2 aprile",
+   "giusta": "A"
+  },
+  {
+   "id": "18-11",
+   "giorno": 18,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G18-B-244",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa quel giorno?\nA) nel quadrato magico il 2 è in alto a sinistra e l'8 in basso a destra\nB) in stazione Giulia aiuta un turista giapponese con il biglietto per Firenze",
+   "giusta": "A"
+  },
+  {
+   "id": "18-12",
+   "giorno": 18,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G18-B-244",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa quel giorno?\nA) Marco si prende l'ultimo yogurt\nB) sul forum due lampeggi significano testina surriscaldata o coperchio non chiuso",
+   "giusta": "A"
+  },
+  {
+   "id": "18-13",
+   "giorno": 18,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G18-D-lavoro",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa quel giorno?\nA) In studio rispondo alle mail dei clienti\nB) In studio correggo le bozze del volantino della palestra",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "18-14",
+   "giorno": 18,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G18-D-cena",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa quel giorno?\nA) Per cena pasta al pomodoro con Elena\nB) Per cena riso con le zucchine",
+   "giusta": "A",
+   "vicino_forte": true
+  },
+  {
+   "id": "18-15",
+   "giorno": 18,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G18-D-tragitto",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa quel giorno?\nA) Vado allo studio con la bici blu nuova, la lego con due lucchetti\nB) Vado allo studio con la mia bici rossa, arrivo in dieci minuti",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "18-16",
+   "giorno": 18,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G18-D-pranzo",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa quel giorno?\nA) A pranzo mangio un'insalata di farro dal bar vicino allo studio\nB) A pranzo mangio un panino con la mortadella in piazza",
+   "giusta": "B",
+   "vicino_forte": false
+  },
+  {
+   "id": "18-17",
+   "giorno": 18,
+   "tipo": "parafrasi",
+   "famiglia": "E",
+   "ep": "G18-E-372",
+   "testo": "Pensa a giovedì 19 marzo. Chi hai rivisto dopo tanti anni?\nA) una maestra delle elementari\nB) il tuo vicino di banco delle medie",
+   "giusta": "B"
+  },
+  {
+   "id": "18-18",
+   "giorno": 18,
+   "tipo": "parafrasi",
+   "famiglia": "C",
+   "ep": "G18-C-311",
+   "testo": "Pensa a giovedì 19 marzo. Quale lavoro di casa ti tocca nel fine settimana?\nA) sistemare il bagno\nB) fare la spesa grande",
+   "giusta": "A"
+  },
+  {
+   "id": "18-19",
+   "giorno": 18,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G18-A-570",
+   "testo": "Pensa a giovedì 19 marzo. Come avete abbassato il prezzo dell'agriturismo?\nA) invitando meno persone\nB) portando voi il dolce e da bere",
+   "giusta": "B"
+  },
+  {
+   "id": "18-20",
+   "giorno": 18,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G18-A-570",
+   "testo": "Pensa a giovedì 19 marzo. Come si chiama il gruppo finto per gli invitati?\nA) un nome che parla di un pranzo di lavoro\nB) un nome che parla di una gita",
+   "giusta": "B"
+  },
+  {
+   "id": "18-21",
+   "giorno": 18,
+   "tipo": "parafrasi",
+   "famiglia": "B",
+   "ep": "G18-B-244",
+   "testo": "Pensa a giovedì 19 marzo. Cosa ha preso il coinquilino dal frigo?\nA) l'ultimo vasetto di yogurt\nB) l'ultima birra",
+   "giusta": "A"
+  },
+  {
+   "id": "18-22",
+   "giorno": 18,
+   "tipo": "ordine",
+   "famiglia": "E",
+   "ep": "G18-E-372",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) in libreria Giulia incontra Matteo Righi, compagno di banco delle medie\nB) domenica tocca a Giulia pulire il bagno",
+   "giusta": "A",
+   "altro": "G18-C-311"
+  },
+  {
+   "id": "18-23",
+   "giorno": 18,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G18-C-311",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) la festa si fa all'agriturismo dello zio Carlo a 18 euro a persona\nB) domenica tocca a Giulia pulire il bagno",
+   "giusta": "B",
+   "altro": "G18-A-570"
+  },
+  {
+   "id": "18-24",
+   "giorno": 18,
+   "tipo": "ordine",
+   "famiglia": "E",
+   "ep": "G18-E-372",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) la festa si fa all'agriturismo dello zio Carlo a 18 euro a persona\nB) in libreria Giulia incontra Matteo Righi, compagno di banco delle medie",
+   "giusta": "B",
+   "altro": "G18-A-570"
+  },
+  {
+   "id": "18-25",
+   "giorno": 18,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G18-C-311",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) domenica tocca a Giulia pulire il bagno\nB) sul giornale c'è un quadrato magico tre per tre",
+   "giusta": "A",
+   "altro": "G18-B-244"
+  },
+  {
+   "id": "18-26",
+   "giorno": 18,
+   "tipo": "ordine",
+   "famiglia": "E",
+   "ep": "G18-E-372",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) in libreria Giulia incontra Matteo Righi, compagno di banco delle medie\nB) sul giornale c'è un quadrato magico tre per tre",
+   "giusta": "A",
+   "altro": "G18-B-244"
+  },
+  {
+   "id": "18-27",
+   "giorno": 18,
+   "tipo": "ordine",
+   "famiglia": "A",
+   "ep": "G18-A-570",
+   "testo": "Pensa a giovedì 19 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) la festa si fa all'agriturismo dello zio Carlo a 18 euro a persona\nB) sul giornale c'è un quadrato magico tre per tre",
+   "giusta": "A",
+   "altro": "G18-B-244"
+  },
+  {
+   "id": "18-28",
+   "giorno": 18,
+   "tipo": "vero",
+   "famiglia": "B",
+   "ep": "G18-B-244",
+   "testo": "Il giovedì 19 marzo, ti è successo questo: «sul giornale c'è un quadrato magico tre per tre»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "18-29",
+   "giorno": 18,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G18-A-570",
+   "testo": "Il giovedì 19 marzo, ti è successo questo: «il gruppo degli invitati si chiama Gita di aprile»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "18-30",
+   "giorno": 18,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G18-A-570",
+   "testo": "Il giovedì 19 marzo, ti è successo questo: «Giulia e Luca mettono 105 euro a testa»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "18-31",
+   "giorno": 18,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G18-A-570",
+   "testo": "Il giovedì 19 marzo, ti è successo questo: «la mamma teme che la zia Teresa sveli la sorpresa»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "18-32",
+   "giorno": 18,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il giovedì 19 marzo, ti è successo questo: «Giulia ha fatto un corso di portoghese all'università»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G17-B-795"
+  },
+  {
+   "id": "18-33",
+   "giorno": 18,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il giovedì 19 marzo, ti è successo questo: «il negozio di scarpe chiude il contratto e il catalogo non si fa più»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G09-B-458"
+  },
+  {
+   "id": "18-34",
+   "giorno": 18,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il giovedì 19 marzo, ti è successo questo: «sono stata dal parrucchiere»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "18-35",
+   "giorno": 18,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il giovedì 19 marzo, ti è successo questo: «ho vinto una gara di bocce»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "18-36",
+   "giorno": 18,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il giovedì 19 marzo, ti è successo questo: «sono andata in palestra la sera»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "18-37",
+   "giorno": 18,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il giovedì 19 marzo, ti è successo questo: «sono andata al mercato del sabato»?\nA) sì\nB) no",
+   "giusta": "B"
+  }
+ ],
+ "19": [
+  {
+   "id": "19-0",
+   "giorno": 19,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G19-C-637",
+   "testo": "Pensa a venerdì 20 marzo. Quale di queste due cose è successa quel giorno?\nA) il corso in palestra del lunedì sera si sposta al giovedì\nB) il compleanno della nonna è martedì 24 e le piacciono i gigli bianchi",
+   "giusta": "A"
+  },
+  {
+   "id": "19-1",
+   "giorno": 19,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G19-C-637",
+   "testo": "Pensa a venerdì 20 marzo. Quale di queste due cose è successa quel giorno?\nA) il corso in palestra del lunedì sera si sposta al giovedì\nB) la riunione di lunedì è spostata alle 9",
+   "giusta": "A"
+  },
+  {
+   "id": "19-2",
+   "giorno": 19,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G19-C-637",
+   "testo": "Pensa a venerdì 20 marzo. Quale di queste due cose è successa quel giorno?\nA) il corso in palestra del lunedì sera si sposta al giovedì\nB) domenica tocca a Giulia pulire il bagno",
+   "giusta": "A"
+  },
+  {
+   "id": "19-3",
+   "giorno": 19,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G19-A-961",
+   "testo": "Pensa a venerdì 20 marzo. Quale di queste due cose è successa quel giorno?\nA) papà consiglia di pagare e basta\nB) Paolo dice niente aumento ma da aprile lavoro da casa il venerdì",
+   "giusta": "B"
+  },
+  {
+   "id": "19-4",
+   "giorno": 19,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G19-A-961",
+   "testo": "Pensa a venerdì 20 marzo. Quale di queste due cose è successa quel giorno?\nA) Sara, Elena e Giulia vanno a Lisbona per il ponte del primo maggio\nB) a settembre Paolo e Giulia riparlano dell'aumento",
+   "giusta": "B"
+  },
+  {
+   "id": "19-5",
+   "giorno": 19,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G19-A-961",
+   "testo": "Pensa a venerdì 20 marzo. Quale di queste due cose è successa quel giorno?\nA) Elena vuole scegliere con calma, Giulia vuole pubblicare subito l'annuncio\nB) ai colloqui per la stanza vengono Irene, Kevin e Bianca",
+   "giusta": "B"
+  },
+  {
+   "id": "19-6",
+   "giorno": 19,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G19-A-961",
+   "testo": "Pensa a venerdì 20 marzo. Quale di queste due cose è successa quel giorno?\nA) a Milano l'affitto costerebbe a Sara 300 euro in più\nB) Bianca può entrare a maggio e paga la caparra",
+   "giusta": "B"
+  },
+  {
+   "id": "19-7",
+   "giorno": 19,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G19-A-961",
+   "testo": "Pensa a venerdì 20 marzo. Quale di queste due cose è successa quel giorno?\nA) il proprietario vuole una risposta entro il 31\nB) chi salta un turno paga la pizza a tutti il venerdì",
+   "giusta": "A"
+  },
+  {
+   "id": "19-8",
+   "giorno": 19,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G19-B-630",
+   "testo": "Pensa a venerdì 20 marzo. Quale di queste due cose è successa quel giorno?\nA) il conto della pizzeria è di 137 euro in sei\nB) nel quadrato in alto a sinistra ci sono due 7",
+   "giusta": "A"
+  },
+  {
+   "id": "19-9",
+   "giorno": 19,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G19-B-630",
+   "testo": "Pensa a venerdì 20 marzo. Quale di queste due cose è successa quel giorno?\nA) due hanno diviso una bottiglia di vino da 24 euro\nB) il giornale del cruciverba va restituito al bancone del bar",
+   "giusta": "A"
+  },
+  {
+   "id": "19-10",
+   "giorno": 19,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G19-B-630",
+   "testo": "Pensa a venerdì 20 marzo. Quale di queste due cose è successa quel giorno?\nA) gli amici di Sara sono a Bologna per un concerto\nB) Nicola risponde giovedì e Bea martedì",
+   "giusta": "A"
+  },
+  {
+   "id": "19-11",
+   "giorno": 19,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G19-D-cena",
+   "testo": "Pensa a venerdì 20 marzo. Quale di queste due cose è successa quel giorno?\nA) Per cena riso con le zucchine\nB) Per cena pizza surgelata davanti a un film",
+   "giusta": "A",
+   "vicino_forte": true
+  },
+  {
+   "id": "19-12",
+   "giorno": 19,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G19-D-colazione",
+   "testo": "Pensa a venerdì 20 marzo. Quale di queste due cose è successa quel giorno?\nA) A colazione prendo yogurt bianco con i cereali, fuori è nuvoloso\nB) A colazione prendo caffè e pane tostato con la marmellata di fragole, fuori piove",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "19-13",
+   "giorno": 19,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G19-D-tragitto",
+   "testo": "Pensa a venerdì 20 marzo. Quale di queste due cose è successa quel giorno?\nA) Vado allo studio con la bici blu nuova, la lego con due lucchetti\nB) Vado allo studio con la mia bici rossa, arrivo in dieci minuti",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "19-14",
+   "giorno": 19,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G19-D-palestra",
+   "testo": "Pensa a venerdì 20 marzo. Quale di queste due cose è successa quel giorno?\nA) Palestra la sera: lezione di funzionale, stanchissima\nB) Palestra la sera: corso di pilates",
+   "giusta": "B",
+   "vicino_forte": false
+  },
+  {
+   "id": "19-15",
+   "giorno": 19,
+   "tipo": "parafrasi",
+   "famiglia": "C",
+   "ep": "G19-C-637",
+   "testo": "Pensa a venerdì 20 marzo. Cosa cambia in palestra?\nA) la palestra chiude il lunedì\nB) la lezione di inizio settimana passa a fine settimana",
+   "giusta": "B"
+  },
+  {
+   "id": "19-16",
+   "giorno": 19,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G19-A-961",
+   "testo": "Pensa a venerdì 20 marzo. Cosa ti ha concesso il capo al posto dell'aumento?\nA) un premio a fine anno\nB) il venerdì a casa da aprile",
+   "giusta": "B"
+  },
+  {
+   "id": "19-17",
+   "giorno": 19,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G19-A-961",
+   "testo": "Pensa a venerdì 20 marzo. Perché la coinquilina preferiva l'ultima candidata?\nA) è conosciuta da amici e può entrare prima\nB) è una studentessa molto ordinata",
+   "giusta": "A"
+  },
+  {
+   "id": "19-18",
+   "giorno": 19,
+   "tipo": "parafrasi",
+   "famiglia": "B",
+   "ep": "G19-B-630",
+   "testo": "Pensa a venerdì 20 marzo. Chi ha pagato la cena alla fine?\nA) tu con la carta\nB) uno degli ospiti venuti da fuori",
+   "giusta": "B"
+  },
+  {
+   "id": "19-19",
+   "giorno": 19,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G19-C-637",
+   "testo": "Pensa a venerdì 20 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Paolo dice niente aumento ma da aprile lavoro da casa il venerdì\nB) il corso in palestra del lunedì sera si sposta al giovedì",
+   "giusta": "B",
+   "altro": "G19-A-961"
+  },
+  {
+   "id": "19-20",
+   "giorno": 19,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G19-C-637",
+   "testo": "Pensa a venerdì 20 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) il conto della pizzeria è di 137 euro in sei\nB) il corso in palestra del lunedì sera si sposta al giovedì",
+   "giusta": "B",
+   "altro": "G19-B-630"
+  },
+  {
+   "id": "19-21",
+   "giorno": 19,
+   "tipo": "ordine",
+   "famiglia": "A",
+   "ep": "G19-A-961",
+   "testo": "Pensa a venerdì 20 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Paolo dice niente aumento ma da aprile lavoro da casa il venerdì\nB) il conto della pizzeria è di 137 euro in sei",
+   "giusta": "A",
+   "altro": "G19-B-630"
+  },
+  {
+   "id": "19-22",
+   "giorno": 19,
+   "tipo": "vero",
+   "famiglia": "B",
+   "ep": "G19-B-630",
+   "testo": "Il venerdì 20 marzo, ti è successo questo: «un amico di Ferrara paga tutto con la carta»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "19-23",
+   "giorno": 19,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G19-A-961",
+   "testo": "Il venerdì 20 marzo, ti è successo questo: «Bianca può entrare a maggio e paga la caparra»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "19-24",
+   "giorno": 19,
+   "tipo": "vero",
+   "famiglia": "B",
+   "ep": "G19-B-630",
+   "testo": "Il venerdì 20 marzo, ti è successo questo: «due hanno diviso una bottiglia di vino da 24 euro»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "19-25",
+   "giorno": 19,
+   "tipo": "vero",
+   "famiglia": "C",
+   "ep": "G19-C-637",
+   "testo": "Il venerdì 20 marzo, ti è successo questo: «il corso in palestra del lunedì sera si sposta al giovedì»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "19-26",
+   "giorno": 19,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il venerdì 20 marzo, ti è successo questo: «Giulia e Luca mettono 105 euro a testa»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G18-A-570"
+  },
+  {
+   "id": "19-27",
+   "giorno": 19,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il venerdì 20 marzo, ti è successo questo: «la bici rossa del nonno viene rubata davanti allo studio»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G12-E-672"
+  },
+  {
+   "id": "19-28",
+   "giorno": 19,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il venerdì 20 marzo, ti è successo questo: «ho fatto volontariato al canile»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "19-29",
+   "giorno": 19,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il venerdì 20 marzo, ti è successo questo: «ho rotto lo schermo del telefono»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "19-30",
+   "giorno": 19,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il venerdì 20 marzo, ti è successo questo: «sono andata al mercato del sabato»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "19-31",
+   "giorno": 19,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il venerdì 20 marzo, ti è successo questo: «ho fatto la chiamata del martedì con la mamma»?\nA) sì\nB) no",
+   "giusta": "B"
+  }
+ ],
+ "20": [
+  {
+   "id": "20-0",
+   "giorno": 20,
+   "tipo": "ricordo",
+   "famiglia": "E",
+   "ep": "G20-E-308",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa quel giorno?\nA) il lucchetto è tagliato e lasciato vicino alla rastrelliera\nB) il 21 marzo nevica e cadono dieci centimetri di neve",
+   "giusta": "B"
+  },
+  {
+   "id": "20-1",
+   "giorno": 20,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G20-C-676",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa quel giorno?\nA) domenica tocca a Giulia pulire il bagno\nB) la bolletta del gas è di 212 euro e scade il 28",
+   "giusta": "B"
+  },
+  {
+   "id": "20-2",
+   "giorno": 20,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G20-C-676",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia lascia una copia delle chiavi alla signora Rosa per l'idraulico\nB) la bolletta del gas è di 212 euro e scade il 28",
+   "giusta": "B"
+  },
+  {
+   "id": "20-3",
+   "giorno": 20,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G20-C-676",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa quel giorno?\nA) il corso in palestra del lunedì sera si sposta al giovedì\nB) la bolletta del gas è di 212 euro e scade il 28",
+   "giusta": "B"
+  },
+  {
+   "id": "20-4",
+   "giorno": 20,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G20-A-860",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa quel giorno?\nA) Sara deve rispondere entro lunedì 23\nB) arriva una multa di 87 euro per divieto di sosta in via Indipendenza",
+   "giusta": "B"
+  },
+  {
+   "id": "20-5",
+   "giorno": 20,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G20-A-860",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa quel giorno?\nA) la macchina è stata venduta a gennaio a un signore di Imola\nB) Elena consiglia di non spendere più di cento euro",
+   "giusta": "A"
+  },
+  {
+   "id": "20-6",
+   "giorno": 20,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G20-A-860",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa quel giorno?\nA) dopo sei mesi Sara potrebbe lavorare due giorni a settimana da Bologna\nB) la ricevuta del passaggio di proprietà è del 18 gennaio",
+   "giusta": "B"
+  },
+  {
+   "id": "20-7",
+   "giorno": 20,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G20-A-860",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia lascia le tele ad asciugare in corridoio da dieci giorni\nB) l'annullamento si chiede alla polizia locale di persona il martedì",
+   "giusta": "B"
+  },
+  {
+   "id": "20-8",
+   "giorno": 20,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G20-A-860",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa quel giorno?\nA) papà consiglia di pagare e basta\nB) Marco dice di lavorare fino alle otto",
+   "giusta": "A"
+  },
+  {
+   "id": "20-9",
+   "giorno": 20,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G20-B-752",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa quel giorno?\nA) la gita viene annullata\nB) al negozio di telefonia un signore anziano chiede aiuto per l'offerta del nipote",
+   "giusta": "B"
+  },
+  {
+   "id": "20-10",
+   "giorno": 20,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G20-B-752",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa quel giorno?\nA) la prima offerta costa 7,99 euro al mese con 20 euro di attivazione\nB) una linguetta di plastica piegata non faceva contatto",
+   "giusta": "A"
+  },
+  {
+   "id": "20-11",
+   "giorno": 20,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G20-B-752",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa quel giorno?\nA) Davide chiede a Giulia di tradurre una canzone portoghese\nB) il commesso consiglia la seconda offerta",
+   "giusta": "B"
+  },
+  {
+   "id": "20-12",
+   "giorno": 20,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G20-D-mercato",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa quel giorno?\nA) Mercato del sabato: prendo il pane e le uova\nB) Mercato del sabato: solo frutta, c'è troppa gente",
+   "giusta": "A",
+   "vicino_forte": true
+  },
+  {
+   "id": "20-13",
+   "giorno": 20,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G20-D-cena",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa quel giorno?\nA) Per cena pizza surgelata davanti a un film\nB) Per cena riso con le zucchine",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "20-14",
+   "giorno": 20,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G20-D-colazione",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa quel giorno?\nA) A colazione prendo caffè e due fette biscottate con il miele, fuori è nuvoloso\nB) A colazione prendo un cappuccino e una brioche al bar sotto casa, fuori è nuvoloso",
+   "giusta": "B",
+   "vicino_forte": true
+  },
+  {
+   "id": "20-15",
+   "giorno": 20,
+   "tipo": "parafrasi",
+   "famiglia": "E",
+   "ep": "G20-E-308",
+   "testo": "Pensa a sabato 21 marzo. Che tempo strano c'è stato?\nA) è scesa la neve in primavera\nB) una grandinata fortissima",
+   "giusta": "A"
+  },
+  {
+   "id": "20-16",
+   "giorno": 20,
+   "tipo": "parafrasi",
+   "famiglia": "C",
+   "ep": "G20-C-676",
+   "testo": "Pensa a sabato 21 marzo. Quale scadenza hai per il riscaldamento?\nA) pagare il conto del gas entro fine mese\nB) fare la revisione della caldaia",
+   "giusta": "A"
+  },
+  {
+   "id": "20-17",
+   "giorno": 20,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G20-A-860",
+   "testo": "Pensa a sabato 21 marzo. Perché la multa non poteva essere tua?\nA) quel giorno eri fuori città\nB) l'auto era già stata venduta mesi prima",
+   "giusta": "B"
+  },
+  {
+   "id": "20-18",
+   "giorno": 20,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G20-A-860",
+   "testo": "Pensa a sabato 21 marzo. Che cosa ti suggeriva tuo padre?\nA) saldare subito senza discutere\nB) rivolgersi a un avvocato",
+   "giusta": "A"
+  },
+  {
+   "id": "20-19",
+   "giorno": 20,
+   "tipo": "parafrasi",
+   "famiglia": "B",
+   "ep": "G20-B-752",
+   "testo": "Pensa a sabato 21 marzo. Cosa ha fatto il signore anziano dopo i conti?\nA) è andato via senza firmare niente\nB) ha preso la seconda offerta",
+   "giusta": "A"
+  },
+  {
+   "id": "20-20",
+   "giorno": 20,
+   "tipo": "ordine",
+   "famiglia": "A",
+   "ep": "G20-A-860",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) arriva una multa di 87 euro per divieto di sosta in via Indipendenza\nB) al negozio di telefonia un signore anziano chiede aiuto per l'offerta del nipote",
+   "giusta": "A",
+   "altro": "G20-B-752"
+  },
+  {
+   "id": "20-21",
+   "giorno": 20,
+   "tipo": "ordine",
+   "famiglia": "E",
+   "ep": "G20-E-308",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) il 21 marzo nevica e cadono dieci centimetri di neve\nB) la bolletta del gas è di 212 euro e scade il 28",
+   "giusta": "A",
+   "altro": "G20-C-676"
+  },
+  {
+   "id": "20-22",
+   "giorno": 20,
+   "tipo": "ordine",
+   "famiglia": "E",
+   "ep": "G20-E-308",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) al negozio di telefonia un signore anziano chiede aiuto per l'offerta del nipote\nB) il 21 marzo nevica e cadono dieci centimetri di neve",
+   "giusta": "B",
+   "altro": "G20-B-752"
+  },
+  {
+   "id": "20-23",
+   "giorno": 20,
+   "tipo": "ordine",
+   "famiglia": "E",
+   "ep": "G20-E-308",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) il 21 marzo nevica e cadono dieci centimetri di neve\nB) arriva una multa di 87 euro per divieto di sosta in via Indipendenza",
+   "giusta": "A",
+   "altro": "G20-A-860"
+  },
+  {
+   "id": "20-24",
+   "giorno": 20,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G20-C-676",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) al negozio di telefonia un signore anziano chiede aiuto per l'offerta del nipote\nB) la bolletta del gas è di 212 euro e scade il 28",
+   "giusta": "B",
+   "altro": "G20-B-752"
+  },
+  {
+   "id": "20-25",
+   "giorno": 20,
+   "tipo": "ordine",
+   "famiglia": "C",
+   "ep": "G20-C-676",
+   "testo": "Pensa a sabato 21 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) la bolletta del gas è di 212 euro e scade il 28\nB) arriva una multa di 87 euro per divieto di sosta in via Indipendenza",
+   "giusta": "A",
+   "altro": "G20-A-860"
+  },
+  {
+   "id": "20-26",
+   "giorno": 20,
+   "tipo": "vero",
+   "famiglia": "B",
+   "ep": "G20-B-752",
+   "testo": "Il sabato 21 marzo, ti è successo questo: «al negozio di telefonia un signore anziano chiede aiuto per l'offerta del nipote»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "20-27",
+   "giorno": 20,
+   "tipo": "vero",
+   "famiglia": "C",
+   "ep": "G20-C-676",
+   "testo": "Il sabato 21 marzo, ti è successo questo: «la bolletta del gas è di 212 euro e scade il 28»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "20-28",
+   "giorno": 20,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G20-A-860",
+   "testo": "Il sabato 21 marzo, ti è successo questo: «la ricevuta del passaggio di proprietà è del 18 gennaio»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "20-29",
+   "giorno": 20,
+   "tipo": "vero",
+   "famiglia": "B",
+   "ep": "G20-B-752",
+   "testo": "Il sabato 21 marzo, ti è successo questo: «il commesso consiglia la seconda offerta»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "20-30",
+   "giorno": 20,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il sabato 21 marzo, ti è successo questo: «la figlia del titolare dice che il disegno a mano è da nonni»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G10-A-091"
+  },
+  {
+   "id": "20-31",
+   "giorno": 20,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il sabato 21 marzo, ti è successo questo: «Matteo fa il pompiere a Ravenna e ha due gemelli»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G18-E-372"
+  },
+  {
+   "id": "20-32",
+   "giorno": 20,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il sabato 21 marzo, ti è successo questo: «sono stata dal parrucchiere»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "20-33",
+   "giorno": 20,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il sabato 21 marzo, ti è successo questo: «ho iniziato un corso di tedesco»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "20-34",
+   "giorno": 20,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il sabato 21 marzo, ti è successo questo: «sono andata in palestra la sera»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "20-35",
+   "giorno": 20,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il sabato 21 marzo, ti è successo questo: «ho fatto la chiamata del martedì con la mamma»?\nA) sì\nB) no",
+   "giusta": "B"
+  }
+ ],
+ "21": [
+  {
+   "id": "21-0",
+   "giorno": 21,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G21-B-499",
+   "testo": "Pensa a domenica 22 marzo. Quale di queste due cose è successa quel giorno?\nA) al mercato Tommaso propone l'indovinello delle dieci monete\nB) in stazione Giulia aiuta un turista giapponese con il biglietto per Firenze",
+   "giusta": "B"
+  },
+  {
+   "id": "21-1",
+   "giorno": 21,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G21-B-499",
+   "testo": "Pensa a domenica 22 marzo. Quale di queste due cose è successa quel giorno?\nA) il sentiero da Pianoro ha un tratto chiuso per frana\nB) il treno del turista parte alle 11:05 dal binario 16",
+   "giusta": "B"
+  },
+  {
+   "id": "21-2",
+   "giorno": 21,
+   "tipo": "ricordo",
+   "famiglia": "B",
+   "ep": "G21-B-499",
+   "testo": "Pensa a domenica 22 marzo. Quale di queste due cose è successa quel giorno?\nA) la gita viene annullata\nB) il traduttore del telefono sbaglia la parola binario",
+   "giusta": "B"
+  },
+  {
+   "id": "21-3",
+   "giorno": 21,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G21-A-357",
+   "testo": "Pensa a domenica 22 marzo. Quale di queste due cose è successa quel giorno?\nA) la mamma vuole una festa a sorpresa per i 60 anni di papà sabato 11 aprile\nB) Sara, Elena e Giulia vanno a Lisbona per il ponte del primo maggio",
+   "giusta": "B"
+  },
+  {
+   "id": "21-4",
+   "giorno": 21,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G21-A-357",
+   "testo": "Pensa a domenica 22 marzo. Quale di queste due cose è successa quel giorno?\nA) il disegno del forno a legna va sulle buste del pane e sul sito\nB) il volo da Bologna costa 189 euro e parte giovedì 30 aprile alle 6:40",
+   "giusta": "B"
+  },
+  {
+   "id": "21-5",
+   "giorno": 21,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G21-A-357",
+   "testo": "Pensa a domenica 22 marzo. Quale di queste due cose è successa quel giorno?\nA) il volo da Bergamo costa 112 euro ma serve il treno\nB) la prima proposta è una spiga arancione con un carattere tondo",
+   "giusta": "A"
+  },
+  {
+   "id": "21-6",
+   "giorno": 21,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G21-A-357",
+   "testo": "Pensa a domenica 22 marzo. Quale di queste due cose è successa quel giorno?\nA) l'appartamento ad Alfama costa 95 euro a notte per tre\nB) l'agriturismo dello zio Carlo costa 25 euro a persona",
+   "giusta": "A"
+  },
+  {
+   "id": "21-7",
+   "giorno": 21,
+   "tipo": "ricordo",
+   "famiglia": "A",
+   "ep": "G21-A-357",
+   "testo": "Pensa a domenica 22 marzo. Quale di queste due cose è successa quel giorno?\nA) il gruppo degli invitati si chiama Gita di aprile\nB) Elena accetta Alfama se il primo giorno si va a Belém",
+   "giusta": "B"
+  },
+  {
+   "id": "21-8",
+   "giorno": 21,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G21-C-117",
+   "testo": "Pensa a domenica 22 marzo. Quale di queste due cose è successa quel giorno?\nA) la ricetta delle gocce per gli occhi si ritira in farmacia con la tessera sanitaria\nB) il codice della prenotazione del volo per Lisbona è KX7P2M",
+   "giusta": "B"
+  },
+  {
+   "id": "21-9",
+   "giorno": 21,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G21-C-117",
+   "testo": "Pensa a domenica 22 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia presta a Sara il libro Lessico famigliare di Natalia Ginzburg\nB) il codice della prenotazione del volo per Lisbona è KX7P2M",
+   "giusta": "B"
+  },
+  {
+   "id": "21-10",
+   "giorno": 21,
+   "tipo": "ricordo",
+   "famiglia": "C",
+   "ep": "G21-C-117",
+   "testo": "Pensa a domenica 22 marzo. Quale di queste due cose è successa quel giorno?\nA) Giulia presta a Sara il libro Lessico famigliare di Natalia Ginzburg\nB) il codice della prenotazione del volo per Lisbona è KX7P2M",
+   "giusta": "B"
+  },
+  {
+   "id": "21-11",
+   "giorno": 21,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G21-D-colazione",
+   "testo": "Pensa a domenica 22 marzo. Quale di queste due cose è successa quel giorno?\nA) A colazione prendo caffè e due fette biscottate con il miele, fuori è nuvoloso\nB) A colazione prendo caffè e pane tostato con la marmellata di fragole, fuori fa freddo",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "21-12",
+   "giorno": 21,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G21-D-cena",
+   "testo": "Pensa a domenica 22 marzo. Quale di queste due cose è successa quel giorno?\nA) Per cena pizza surgelata davanti a un film\nB) Per cena riso con le zucchine",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "21-13",
+   "giorno": 21,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G21-D-750",
+   "testo": "Pensa a domenica 22 marzo. Quale di queste due cose è successa quel giorno?\nA) lo sgrassatore è finito ed è sulla lista della spesa\nB) il portatile si collega al wifi al primo colpo",
+   "giusta": "A",
+   "vicino_forte": false
+  },
+  {
+   "id": "21-14",
+   "giorno": 21,
+   "tipo": "ricordo",
+   "famiglia": "D",
+   "ep": "G21-D-pranzo_genitori",
+   "testo": "Pensa a domenica 22 marzo. Quale di queste due cose è successa quel giorno?\nA) Pranzo della domenica dai miei: papà ha fatto la grigliata\nB) Pranzo della domenica dai miei: tortellini in brodo",
+   "giusta": "B",
+   "vicino_forte": true
+  },
+  {
+   "id": "21-15",
+   "giorno": 21,
+   "tipo": "parafrasi",
+   "famiglia": "B",
+   "ep": "G21-B-499",
+   "testo": "Pensa a domenica 22 marzo. Che regalo ti ha fatto il viaggiatore?\nA) un piccolo gatto da appendere alle chiavi\nB) una tazza da tè",
+   "giusta": "A"
+  },
+  {
+   "id": "21-16",
+   "giorno": 21,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G21-A-357",
+   "testo": "Pensa a domenica 22 marzo. In quale zona di Lisbona dormirete?\nA) vicino al mare a Cascais\nB) il vecchio quartiere dove hai vissuto da studentessa",
+   "giusta": "B"
+  },
+  {
+   "id": "21-17",
+   "giorno": 21,
+   "tipo": "parafrasi",
+   "famiglia": "A",
+   "ep": "G21-A-357",
+   "testo": "Pensa a domenica 22 marzo. A quale condizione la coinquilina ha accettato la zona?\nA) visitare Belém per prima cosa\nB) uscire tutte le sere nei locali",
+   "giusta": "A"
+  },
+  {
+   "id": "21-18",
+   "giorno": 21,
+   "tipo": "parafrasi",
+   "famiglia": "C",
+   "ep": "G21-C-117",
+   "testo": "Pensa a domenica 22 marzo. Cosa hai ricevuto per il viaggio?\nA) il biglietto stampato\nB) un codice di sei caratteri",
+   "giusta": "B"
+  },
+  {
+   "id": "21-19",
+   "giorno": 21,
+   "tipo": "ordine",
+   "famiglia": "B",
+   "ep": "G21-B-499",
+   "testo": "Pensa a domenica 22 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) Sara, Elena e Giulia vanno a Lisbona per il ponte del primo maggio\nB) in stazione Giulia aiuta un turista giapponese con il biglietto per Firenze",
+   "giusta": "B",
+   "altro": "G21-A-357"
+  },
+  {
+   "id": "21-20",
+   "giorno": 21,
+   "tipo": "ordine",
+   "famiglia": "B",
+   "ep": "G21-B-499",
+   "testo": "Pensa a domenica 22 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) il codice della prenotazione del volo per Lisbona è KX7P2M\nB) in stazione Giulia aiuta un turista giapponese con il biglietto per Firenze",
+   "giusta": "B",
+   "altro": "G21-C-117"
+  },
+  {
+   "id": "21-21",
+   "giorno": 21,
+   "tipo": "ordine",
+   "famiglia": "A",
+   "ep": "G21-A-357",
+   "testo": "Pensa a domenica 22 marzo. Quale di queste due cose è successa PRIMA, quel giorno?\nA) il codice della prenotazione del volo per Lisbona è KX7P2M\nB) Sara, Elena e Giulia vanno a Lisbona per il ponte del primo maggio",
+   "giusta": "B",
+   "altro": "G21-C-117"
+  },
+  {
+   "id": "21-22",
+   "giorno": 21,
+   "tipo": "vero",
+   "famiglia": "B",
+   "ep": "G21-B-499",
+   "testo": "Il domenica 22 marzo, ti è successo questo: «il turista regala a Giulia un portachiavi a forma di gatto»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "21-23",
+   "giorno": 21,
+   "tipo": "vero",
+   "famiglia": "B",
+   "ep": "G21-B-499",
+   "testo": "Il domenica 22 marzo, ti è successo questo: «in stazione Giulia aiuta un turista giapponese con il biglietto per Firenze»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "21-24",
+   "giorno": 21,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G21-A-357",
+   "testo": "Il domenica 22 marzo, ti è successo questo: «Sara, Elena e Giulia vanno a Lisbona per il ponte del primo maggio»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "21-25",
+   "giorno": 21,
+   "tipo": "vero",
+   "famiglia": "A",
+   "ep": "G21-A-357",
+   "testo": "Il domenica 22 marzo, ti è successo questo: «il volo da Bologna costa 189 euro e parte giovedì 30 aprile alle 6:40»?\nA) sì\nB) no",
+   "giusta": "A"
+  },
+  {
+   "id": "21-26",
+   "giorno": 21,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il domenica 22 marzo, ti è successo questo: «il capo di Tommaso ha sbagliato tutte e due le parti»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G13-B-684"
+  },
+  {
+   "id": "21-27",
+   "giorno": 21,
+   "tipo": "falso_altro_giorno",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il domenica 22 marzo, ti è successo questo: «Davide decide di cantarla in portoghese»?\nA) sì\nB) no",
+   "giusta": "B",
+   "da": "G17-B-795"
+  },
+  {
+   "id": "21-28",
+   "giorno": 21,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il domenica 22 marzo, ti è successo questo: «ho cucinato il sushi per la prima volta»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "21-29",
+   "giorno": 21,
+   "tipo": "falso_mai",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il domenica 22 marzo, ti è successo questo: «ho iniziato un corso di tedesco»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "21-30",
+   "giorno": 21,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il domenica 22 marzo, ti è successo questo: «sono andata in palestra la sera»?\nA) sì\nB) no",
+   "giusta": "B"
+  },
+  {
+   "id": "21-31",
+   "giorno": 21,
+   "tipo": "falso_routine",
+   "famiglia": null,
+   "ep": null,
+   "testo": "Il domenica 22 marzo, ti è successo questo: «sono andata al mercato del sabato»?\nA) sì\nB) no",
+   "giusta": "B"
+  }
+ ]
+}

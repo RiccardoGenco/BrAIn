@@ -1,0 +1,75 @@
+{
+ "G0": {
+  "L_T": 0.90625,
+  "L_C": 0.96875,
+  "superata": true,
+  "L_sbagliate_T": [
+   {
+    "diario": 0,
+    "domande": [
+     [
+      "A) ho messo una camera d'aria fresca sulle due ruote",
+      "B) ho versato i soldi per la corrente"
+     ],
+     [
+      "A) ho versato i soldi per la corrente",
+      "B) ho messo una camera d'aria fresca sulle due ruote"
+     ],
+     [
+      "A) ho messo una camera d'aria fresca sulle due ruote",
+      "B) ho colorato un'anfora di ceramica"
+     ],
+     [
+      "A) ho versato i soldi per la corrente",
+      "B) ho colorato un'anfora di ceramica"
+     ]
+    ]
+   },
+   {
+    "diario": 3,
+    "domande": [
+     [
+      "A) ho sostituito il tesserino scaduto in municipio",
+      "B) ho rifornito l'auto alla pompa"
+     ]
+    ]
+   },
+   {
+    "diario": 4,
+    "domande": [
+     [
+      "A) ho chiesto un volume alla mediateca comunale",
+      "B) ho accorciato il manto verde dietro casa"
+     ],
+     [
+      "A) ho accorciato il manto verde dietro casa",
+      "B) ho visto un'esposizione di pittura"
+     ]
+    ]
+   },
+   {
+    "diario": 6,
+    "domande": [
+     [
+      "A) ho recuperato dall'ottico la mia montatura fresca",
+      "B) ho consegnato una scatola al corriere"
+     ]
+    ]
+   },
+   {
+    "diario": 7,
+    "domande": [
+     [
+      "A) ho fatto girare un album di Miles Davis",
+      "B) ho tolto tutto dal locale sotterraneo"
+     ]
+    ]
+   }
+  ]
+ },
+ "G1": {
+  "N0_T": 0.5104166666666666,
+  "coppie_entrambe_giuste": 0.2916666666666667,
+  "superata": true
+ }
+}
