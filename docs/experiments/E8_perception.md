@@ -35,7 +35,7 @@ Hyper-parameters were tuned on 8 separate seeds, then frozen. Evaluation uses 20
 - **The eye is not the bottleneck.** With DINOv2, every learner does as well as with perfect perception. Linear probes show that DINOv2 encodes the features (R² 0.52-0.92).
 - **The ensemble System 1 fails.** It equals its own shuffled control.
 - **The "mushroom body" is the best learner,** classical rivals included. It is inspired by the insect learning centre: a fixed sparse random code, with fear written in a single dedicated output and updated by a dopamine-like error.
-- **One-shot trauma fails for every learner.** A single strong bite after six safe encounters never crosses the fear threshold.
+- **One-shot trauma fails for every learner** (observing only; when the agent acts, see [E9](E9_body.md)). A single strong bite after six safe encounters never crosses the fear threshold.
 
 **The ideal-learner analysis.** A Bayesian learner that knows only that *rules involve 1-2 features with a threshold* (310 hypotheses) reaches a Brier score of 0.105 after 8 encounters and 0.017 after 32. The generic learners stay at base-rate level even after 32 encounters. So the information was there. What was missing was a learner that **looks for simple hypotheses**: the explicit rule system of COVIS (Ashby et al., 1998).
 

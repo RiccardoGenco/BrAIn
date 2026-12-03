@@ -44,7 +44,8 @@ brAIn is an open research diary, not a product. Every experiment in this reposit
 | E5 | Can the system say "this never happened"? | Six approaches (familiarity, lexical check, NLI, 1.7B/4B/8B judges, affinity) all ≤ 0.74 AUC, and controls show they mostly measure plausibility | ❌ open problem, documented |
 | E6 | In a simulated world with hidden rules, does experience shape behaviour and generalise? | No-LM rivals: names-only Q-table 0.62 on never-seen things, trait-linear 0.94; simple avoidance keeps a fear forever. A frozen 2B's states generalise only by category (0.72). Prompted rule induction: 0/4 true rules, and the model's prior beats the evidence in its prompt | ⚠️ behaviour must be learned in the weights |
 | E7 | Where does a rule learned from outcomes live in the network? | Rank-4 LoRA on one band of layers: **hue rules are learned exactly only in high layers, intensity rules only in low/middle layers (5/5 seeds each)**. An **arbiter** that weights layer bands by their error on lived episodes beats every fixed choice (Brier 0.175 vs 0.234, shuffled-error control 0.290; 20 worlds) | ✅ position matters, ⚠️ composite rules and paraphrases weak |
-| E8 | Can it learn from images instead of words? | DINOv2 "eye" is not the bottleneck. An insect-inspired **"mushroom body" System 1** nearly halves the error in a similarity world (0.132 vs 0.230 base rate); a hypothesis-testing **System 2** helps on rules; a **COVIS arbiter** stays within 0.01 of the best system in both worlds without knowing which one it is in. One-shot trauma: not learned by any method | ✅ two systems + arbiter, ❌ one-shot fear |
+| E8 | Can it learn from images instead of words? | DINOv2 "eye" is not the bottleneck. An insect-inspired **"mushroom body" System 1** nearly halves the error in a similarity world (0.132 vs 0.230 base rate); a hypothesis-testing **System 2** helps on rules; a **COVIS arbiter** stays within 0.01 of the best system in both worlds without knowing which one it is in. Observing only, no method learns fear from one event | ✅ two systems + arbiter |
+| E9 | What happens when it acts, with a body that feels pain? | In a MiniGrid lava world the mushroom body becomes a policy (100% in an empty world). **One-shot fear is learned, but it becomes a phobia**: no more lava deaths, but 0% success. Extinction and safety traces alone do not cure it; binding fear to what the action touches nearly does (0.53, lava −77%, exploratory). **Episodic control, a hippocampus, is best (0.89)** | ⚠️ fear must discriminate |
 
 **The most important open point, stated plainly:** in no experiment so far has learning in the weights beaten the simplest serious rival, the same model reading its own memories as text and reasoning over them (in E6 the rival won, Brier 0.156 vs 0.179). Showing one case where weights win, at equal compute, is the next milestone.
 
@@ -111,7 +112,8 @@ The full design, with the mapping of each module to a brain area and the reasons
 | Pattern completion (CA3) | Drawers trained on varied partial cues during sleep | Tested (E5) |
 | Sleep replay | Relive the day in order, interleaved with old material | Tested (E1, E2, E4) |
 | Source monitoring | Question selects the drawer but never enters reconstruction; "lived" vs "told" tag | Tested (E5) |
-| Amygdala / striatum (System 1) | "Mushroom body": sparse random code, fear written in one dedicated output, dopamine-like error | Partly working (E8): similarity yes, one-shot trauma no |
+| Amygdala / striatum (System 1) | "Mushroom body": sparse random code, fear written in one dedicated output, dopamine-like error; becomes a policy when it acts | Partly working (E8, E9): learns by similarity and acts, but one-shot fear turns into a phobia |
+| Hippocampus (fast learning to act) | Episodic control: best return remembered per situation | Best agent in the body (E9, 0.89) |
 | Prefrontal rule system (System 2) | Simple hypotheses (1-2 features) scored on the outcomes | Works on true features; fails on entangled perceptual axes (E8) |
 | Arbitration between systems | COVIS-style arbiter, and an arbiter over LoRA layer bands, both driven by each part's own error | Tested (E7, E8) |
 | Neocortex (learning from outcomes) | Small LoRA per band of layers on Qwen3.5-2B | Tested (E7): position matters |
@@ -134,6 +136,7 @@ Each experiment has its own page with hypothesis, protocol, pre-registered crite
 | [E6 · Learning to behave](docs/experiments/E6_reinforcement_world.md) | Simulated world with hidden rules: does experience shape behaviour and generalise? | no LM, Qwen3.5-2B, Qwen3-4B | ~5 h + CPU |
 | [E7 · Layer bands and arbiter](docs/experiments/E7_layer_bands_and_arbiter.md) | Where does a rule learned from outcomes live, and can an arbiter choose the layers? | Qwen3.5-2B | ~12 h |
 | [E8 · Perception](docs/experiments/E8_perception.md) | Learning from images: DINOv2 eye, System 1 and 2, COVIS arbiter | DINOv2-small | CPU |
+| [E9 · A body that acts](docs/experiments/E9_body.md) | Action, pain and one-shot fear in a MiniGrid lava world | no LM | CPU |
 | [Designed, not run](docs/experiments/UNFINISHED.md) | Habits, four memory lobes, scale test | - | - |
 
 <p align="center">
@@ -160,6 +163,7 @@ brAIn is only interesting if it beats something sensible. The rivals used so far
 | **Embedding model as critic** (Qwen3-Embedding-0.6B) | E6 | Ties the frozen 2B (0.73 vs 0.72 on unseen paraphrases), fewer wrong fears |
 | **Fixed layer bands, all layers, plain average** | E7 | 0.234 / 0.265 / 0.196 vs 0.175 for the error-driven arbiter |
 | **Logistic regression, k-NN, MLP, ideal Bayesian learner** | E8 | Mushroom-body System 1 best of the generic learners; the ideal learner (0.017 at 32 encounters) shows how much is still missing |
+| **Random, tabular Q, linear SARSA(λ), episodic control** | E9 | Episodic control best (0.89 in the lava world); mushroom body 0.69 without pain, 0.00 with one-shot fear |
 | **Nightly rewritten text profile** | planned | The hardest rival according to the literature; not yet run |
 
 <p align="center">
@@ -180,7 +184,8 @@ A large part of the value of this diary is in its negative results. The full lis
 - **Inducing abstract rules by prompting.** 2B and 4B models list single cases instead of rules, invent attributes when asked to perceive, and in a "mirror" world they follow their prior ("bright = dangerous") over the evidence in the prompt (E6).
 - **An early optimistic claim.** A first LoRA run seemed to overturn the model's prior in a "mirror" world in 2 of 3 seeds. One shuffled control had kept 14 of 16 outcomes, and results were picked as best-of-doses. With rule-breaking controls on 5 new seeds the claim did not hold, and it was withdrawn (E7).
 - **An ensemble of small networks as System 1.** It equalled its own shuffled control: fear spread across the weights does not work, fear in one dedicated output does (E8).
-- **One-shot trauma.** No learner acquires a fear from a single strong event, which the amygdala does easily (E8).
+- **One-shot fear, two ways.** Observing only, no learner acquires a fear from a single strong event (E8). Acting, fear bound to the whole scene is learned at once but generalises to the safe gap too and paralyses the agent: a phobia (E9). Extinction and a safety trace alone do not cure it.
+- **A mis-posed criterion.** The first lava criterion measured episodes that still fell in the random-exploration phase, so every agent looked alike; it was corrected in the second round (E9).
 - **Rejected shortcut.** Training drawers to say "no" would pass the benchmark without solving the problem, and was not done.
 
 ---
@@ -249,9 +254,10 @@ experiments/
   e6_reinforcement_world/  simulated worlds, rivals, probes, hypothesis induction, LoRA
   e7_layer_arbiter/        LoRA per layer band (5 seeds), generic world, error-driven arbiter
   e8_perception/           synthetic images, DINOv2 eye, System 1/2, COVIS arbiter (CPU)
+  e9_body/                 MiniGrid body: action, pain, fear store, episodic control (CPU)
   unfinished/              designed but not run: habits, lobes, scale test
 scripts/make_figures.py     PNG figures for E2-E6
-scripts/make_svg_figures.py SVG figures for E7-E8 (no plotting library needed)
+scripts/make_svg_figures.py SVG figures for E7-E9 (no plotting library needed)
 tools/                     tiny random model for CPU dry runs
 ```
 
@@ -288,12 +294,12 @@ The honest verdict is moderate novelty, of combination and application, on small
 
 ## Status and roadmap
 
-**Status (December 2026).** The **memory track** (E1-E5) is consolidated: per-episode drawers, an index outside the weights, varied-cue sleep, blind reconstruction; "never happened" remains a known limit at 0.6-4B. It also showed that weights are a poor archive of details (42 MB of adapter for ~1 KB of text), which moved the goal. The **behaviour track** (E6-E8) is now the focus: character, preferences, aversions and reflexes must emerge from positive and negative outcomes, with a fast System 1, a slower hypothesis system, and an arbiter between them.
+**Status (December 2026).** The **memory track** (E1-E5) is consolidated: per-episode drawers, an index outside the weights, varied-cue sleep, blind reconstruction; "never happened" remains a known limit at 0.6-4B. It also showed that weights are a poor archive of details (42 MB of adapter for ~1 KB of text), which moved the goal. The **behaviour track** (E6-E9) is now the focus: character, preferences, aversions and reflexes must emerge from positive and negative outcomes, with a fast System 1, a slower hypothesis system, and an arbiter between them.
 
 **Next steps** (none started yet)
 1. Perceptual dimensions learned without outcomes ("colour", "size" as separate axes), to unlock System 2.
-2. Learning proportional to outcome intensity, for one-shot fear and a danger gradient.
-3. Two-trace extinction and curiosity: a fear that fades in a new context and returns in the old one.
+2. Fear that discriminates: bind it, in a learned way, to the object the action touches, so that it teaches without paralysing; then a danger gradient and context-dependent fear.
+3. Hippocampus then habit: episodic control for the first episodes, the mushroom body for habits, with an arbiter between them.
 4. **The decisive test:** weights vs a RAG archive vs a nightly text profile at equal compute, on choices made without text in the prompt, habit persistence and token cost.
 5. Long simulated lives (60-100 days): do two copies with different histories develop different, stable characters?
 6. "Buried but recoverable" memories under 1 MB, then a release for a scientific workshop.

@@ -12,6 +12,7 @@ Each folder holds the scripts exactly as they were run, plus the raw results (JS
 | `e6_reinforcement_world/` | [E6](../docs/experiments/E6_reinforcement_world.md) | `rivali.py` (CPU), `attivita2*.py`, `ipotesi.py`, `ipotesi2.py`, `gabbie.py`, `lora_mondo3.py` |
 | `e7_layer_arbiter/` | [E7](../docs/experiments/E7_layer_bands_and_arbiter.md) | `lora_mondo3_v2.py`, `lora_mondo4.py` (need `PYTHONPATH=experiments/e6_reinforcement_world`) |
 | `e8_perception/` | [E8](../docs/experiments/E8_perception.md) | `banca.py`, `tara.py`, `p1.py`, `p2.py` (CPU) |
+| `e9_body/` | [E9](../docs/experiments/E9_body.md) | `c1.py`, `analizza.py` (CPU, needs `gymnasium` and `minigrid`) |
 | `unfinished/` | [Designed, not run](../docs/experiments/UNFINISHED.md) | - |
 
 Run scripts from the repository root, or set `BRAIN_DIR` to it. Models are read from `models/` (override with `BRAIN_MODELLI` for the Qwen3 folder and `BRAIN_2B` for Qwen3.5-2B). Logs go to `experiments/logs/` (not versioned). `brain_log.py` is the small shared logging helper.

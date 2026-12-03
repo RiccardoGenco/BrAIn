@@ -44,7 +44,8 @@ brAIn è un diario di ricerca aperto, non un prodotto. Tutti gli esperimenti di 
 | E5 | Il sistema sa dire "questo non è mai successo"? | Sei approcci (familiarità, controllo lessicale, NLI, giudici 1.7B/4B/8B, affinità) tutti a un'AUC ≤ 0,74, e i controlli mostrano che misurano soprattutto la plausibilità | ❌ problema aperto, documentato |
 | E6 | In un mondo simulato con regole nascoste, l'esperienza plasma il comportamento e generalizza? | Rivali senza modello linguistico: tabella Q sui nomi 0,62 sulle cose mai viste, lineare sui tratti 0,94; il solo evitamento conserva la paura per sempre. Lo stato di un 2B congelato generalizza solo per categoria (0,72). Induzione di regole via prompt: 0 regole vere su 4, e il priore del modello batte gli episodi nel prompt | ⚠️ il comportamento va imparato nei pesi |
 | E7 | Dove vive nella rete una regola imparata dagli esiti? | LoRA di rango 4 su una fascia di strati: **le regole sulla tinta si imparano esattamente solo negli strati alti, quelle sull'intensità solo nei bassi e medi (5 semi su 5)**. Un **arbitro** che pesa le fasce con il loro errore sugli episodi vissuti batte ogni scelta fissa (Brier 0,175 contro 0,234; controllo con errori rimescolati 0,290; 20 mondi) | ✅ la posizione conta, ⚠️ deboli regole composte e parafrasi |
-| E8 | Può imparare da immagini invece che da parole? | L'"occhio" DINOv2 non è il collo di bottiglia. Un **Sistema 1 "corpo a fungo"**, ispirato agli insetti, quasi dimezza l'errore in un mondo di somiglianze (0,132 contro 0,230 della sola frequenza); un **Sistema 2** a ipotesi aiuta sulle regole; un **arbitro COVIS** resta entro 0,01 dal sistema migliore in entrambi i mondi senza sapere in quale si trova. Trauma da un solo evento: nessun metodo lo impara | ✅ due sistemi + arbitro, ❌ paura da un solo evento |
+| E8 | Può imparare da immagini invece che da parole? | L'"occhio" DINOv2 non è il collo di bottiglia. Un **Sistema 1 "corpo a fungo"**, ispirato agli insetti, quasi dimezza l'errore in un mondo di somiglianze (0,132 contro 0,230 della sola frequenza); un **Sistema 2** a ipotesi aiuta sulle regole; un **arbitro COVIS** resta entro 0,01 dal sistema migliore in entrambi i mondi senza sapere in quale si trova. Osservando soltanto, nessun metodo impara la paura da un solo evento | ✅ due sistemi + arbitro |
+| E9 | Cosa succede quando agisce, con un corpo che prova dolore? | In un mondo MiniGrid con la lava il corpo a fungo diventa una politica (100% nel mondo vuoto). **La paura da un solo evento si impara, ma diventa una fobia**: niente più morti nella lava, ma 0% di successo. Estinzione e segnale di sicurezza da soli non la curano; legare la paura a ciò che l'azione tocca quasi sì (0,53, lava -77%, esplorativo). **La memoria episodica, un ippocampo, è la migliore (0,89)** | ⚠️ la paura deve discriminare |
 
 **Il punto aperto più importante, detto chiaramente:** in nessun esperimento l'apprendimento nei pesi ha ancora battuto il rivale serio più semplice, cioè lo stesso modello che legge i propri ricordi come testo e ci ragiona sopra (nell'E6 ha vinto il rivale, Brier 0,156 contro 0,179). Mostrare un caso in cui vincono i pesi, a parità di calcolo, è il prossimo traguardo.
 
@@ -111,7 +112,8 @@ Il progetto completo, con la corrispondenza fra moduli e aree del cervello e le 
 | Completamento da indizio parziale (CA3) | Cassetti addestrati nel sonno con indizi parziali diversi | Provato (E5) |
 | Replay nel sonno | Rivivere la giornata in ordine, mescolata a materiale vecchio | Provato (E1, E2, E4) |
 | Controllo della fonte | La domanda sceglie il cassetto ma non entra nella ricostruzione; etichetta "vissuto" o "raccontato" | Provato (E5) |
-| Amigdala e striato (Sistema 1) | "Corpo a fungo": codice sparso casuale, paura scritta in un'unica uscita dedicata, errore simile alla dopamina | Funziona in parte (E8): somiglianza sì, trauma da un solo evento no |
+| Amigdala e striato (Sistema 1) | "Corpo a fungo": codice sparso casuale, paura scritta in un'unica uscita dedicata, errore simile alla dopamina; diventa una politica quando agisce | Funziona in parte (E8, E9): impara per somiglianza e agisce, ma la paura da un solo evento diventa fobia |
+| Ippocampo (imparare ad agire in fretta) | Memoria episodica: il miglior esito ricordato per ogni situazione | Il miglior agente nel corpo (E9, 0,89) |
 | Sistema a regole prefrontale (Sistema 2) | Ipotesi semplici (1-2 caratteristiche) valutate sugli esiti | Funziona sulle caratteristiche vere; fallisce sugli assi percettivi mescolati (E8) |
 | Arbitraggio fra sistemi | Arbitro stile COVIS e arbitro sulle fasce di strati LoRA, guidati dall'errore di ciascuna parte | Provato (E7, E8) |
 | Neocorteccia (imparare dagli esiti) | Piccolo LoRA per fascia di strati su Qwen3.5-2B | Provato (E7): la posizione conta |
@@ -134,6 +136,7 @@ Ogni esperimento ha una pagina con ipotesi, protocollo, criteri fissati prima, t
 | [E6 · Imparare a comportarsi](docs/it/esperimenti/E6_mondo_e_rinforzo.md) | Mondo simulato con regole nascoste: l'esperienza plasma il comportamento e generalizza? | nessun LM, Qwen3.5-2B, Qwen3-4B | ~5 h + CPU |
 | [E7 · Fasce di strati e arbitro](docs/it/esperimenti/E7_fasce_e_arbitro.md) | Dove vive una regola imparata dagli esiti, e un arbitro può scegliere gli strati? | Qwen3.5-2B | ~12 h |
 | [E8 · Percezione](docs/it/esperimenti/E8_percezione.md) | Imparare da immagini: occhio DINOv2, Sistemi 1 e 2, arbitro COVIS | DINOv2-small | CPU |
+| [E9 · Un corpo che agisce](docs/it/esperimenti/E9_corpo.md) | Azione, dolore e paura da un solo evento in un mondo MiniGrid con la lava | nessun LM | CPU |
 | [Progettati, non lanciati](docs/it/esperimenti/NON_FINITI.md) | Abitudini, quattro lobi della memoria, test di scala | - | - |
 
 <p align="center">
@@ -160,6 +163,7 @@ brAIn ha senso solo se batte qualcosa di ragionevole. I rivali usati finora:
 | **Modello di embedding come critico** (Qwen3-Embedding-0.6B) | E6 | Pari con il 2B congelato (0,73 contro 0,72 sulle parafrasi mai viste), meno paure sbagliate |
 | **Fasce fisse, tutti gli strati, media semplice** | E7 | 0,234 / 0,265 / 0,196 contro 0,175 dell'arbitro guidato dall'errore |
 | **Regressione logistica, k-NN, MLP, apprendista bayesiano ideale** | E8 | Il Sistema 1 a corpo di fungo è il migliore fra gli apprendisti generici; l'ideale (0,017 dopo 32 incontri) mostra quanto manca ancora |
+| **Caso, Q tabellare, SARSA(λ) lineare, memoria episodica** | E9 | Memoria episodica migliore (0,89 nel mondo con la lava); fungo 0,69 senza dolore, 0,00 con la paura da un solo evento |
 | **Profilo testuale riscritto ogni notte** | previsto | Secondo la letteratura il rivale più duro; non ancora provato |
 
 <p align="center">
@@ -180,7 +184,8 @@ Gran parte del valore di questo diario sta nei risultati negativi. L'elenco comp
 - **Indurre regole astratte con il prompt.** I modelli da 2B e 4B elencano casi singoli invece di regole, inventano attributi quando devono percepire, e in un mondo "speculare" seguono il loro priore ("acceso = pericoloso") invece delle prove nel prompt (E6).
 - **Un'affermazione troppo ottimistica.** Un primo LoRA sembrava ribaltare il priore del modello in un mondo "speculare" in 2 semi su 3. Un controllo rimescolato conservava 14 esiti su 16 e i risultati erano scelti fra le dosi migliori. Con controlli che rompono la regola su 5 semi nuovi l'affermazione non ha retto ed è stata ritirata (E7).
 - **Un ensemble di piccole reti come Sistema 1.** Fa quanto il suo controllo rimescolato: la paura sparsa nei pesi non funziona, quella in un'uscita dedicata sì (E8).
-- **Trauma da un solo evento.** Nessun apprendista impara una paura da un unico evento forte, cosa che l'amigdala fa con facilità (E8).
+- **La paura da un solo evento, in due modi.** Osservando soltanto, nessun apprendista impara una paura da un unico evento forte (E8). Agendo, la paura legata a tutta la scena si impara subito ma si allarga anche al varco sicuro e paralizza l'agente: una fobia (E9). Estinzione e segnale di sicurezza da soli non la curano.
+- **Un criterio mal posto.** Il primo criterio sulla lava misurava episodi che cadevano ancora nell'esplorazione casuale, quindi tutti gli agenti sembravano uguali; è stato corretto nel secondo giro (E9).
 - **Scorciatoia rifiutata.** Addestrare i cassetti a dire "no" avrebbe superato il test senza risolvere il problema, e non è stato fatto.
 
 ---
@@ -250,9 +255,10 @@ experiments/
   e6_reinforcement_world/  mondi simulati, rivali, sonde, induzione di ipotesi, LoRA
   e7_layer_arbiter/        LoRA per fascia di strati (5 semi), mondo generico, arbitro guidato dall'errore
   e8_perception/           immagini sintetiche, occhio DINOv2, Sistemi 1 e 2, arbitro COVIS (CPU)
+  e9_body/                 corpo in MiniGrid: azione, dolore, sede della paura, memoria episodica (CPU)
   unfinished/              progettati ma non lanciati: abitudini, lobi, test di scala
 scripts/make_figures.py     grafici PNG per E2-E6
-scripts/make_svg_figures.py grafici SVG per E7-E8 (nessuna libreria grafica necessaria)
+scripts/make_svg_figures.py grafici SVG per E7-E9 (nessuna libreria grafica necessaria)
 tools/                     modello minuscolo casuale per le prove a secco su CPU
 ```
 
@@ -289,12 +295,12 @@ Il giudizio onesto è una novità moderata, di combinazione e di applicazione, s
 
 ## Stato e prossimi passi
 
-**Stato (dicembre 2026).** Il **filone della memoria** (E1-E5) è consolidato: cassetti per episodio, indice fuori dai pesi, sonno a indizi vari, ricostruzione cieca; il "non è successo" resta un limite noto a 0,6-4B. Ha anche mostrato che i pesi sono un cattivo archivio di dettagli (42 MB di adattatore per circa 1 KB di testo), e questo ha spostato l'obiettivo. Ora il centro è il **filone del comportamento** (E6-E8): carattere, preferenze, avversioni e riflessi devono nascere dagli esiti positivi e negativi, con un Sistema 1 veloce, un sistema a ipotesi più lento e un arbitro fra i due.
+**Stato (dicembre 2026).** Il **filone della memoria** (E1-E5) è consolidato: cassetti per episodio, indice fuori dai pesi, sonno a indizi vari, ricostruzione cieca; il "non è successo" resta un limite noto a 0,6-4B. Ha anche mostrato che i pesi sono un cattivo archivio di dettagli (42 MB di adattatore per circa 1 KB di testo), e questo ha spostato l'obiettivo. Ora il centro è il **filone del comportamento** (E6-E9): carattere, preferenze, avversioni e riflessi devono nascere dagli esiti positivi e negativi, con un Sistema 1 veloce, un sistema a ipotesi più lento e un arbitro fra i due.
 
 **Prossimi passi** (nessuno ancora avviato)
 1. Dimensioni percettive imparate senza esiti ("colore" e "taglia" come assi separati), per sbloccare il Sistema 2.
-2. Apprendimento proporzionale all'intensità dell'esito, per la paura da un solo evento e il gradiente di pericolo.
-3. Estinzione a due tracce e curiosità: una paura che si spegne in un contesto nuovo e torna in quello vecchio.
+2. Una paura che discrimina: legarla in modo appreso all'oggetto toccato dall'azione, così che insegni senza paralizzare; poi gradiente di pericolo e paura legata al contesto.
+3. Prima l'ippocampo, poi l'abitudine: memoria episodica per i primi episodi, corpo a fungo per le abitudini, con un arbitro fra i due.
 4. **La prova decisiva:** pesi contro archivio RAG contro profilo testuale notturno, a parità di calcolo, su scelte fatte senza testo nel prompt, persistenza delle abitudini e costo in token.
 5. Vite simulate lunghe (60-100 giornate): due copie con storie diverse sviluppano caratteri diversi e stabili?
 6. Ricordi "sepolti ma recuperabili" sotto 1 MB, poi il rilascio per un workshop scientifico.

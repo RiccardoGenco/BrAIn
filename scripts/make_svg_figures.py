@@ -118,3 +118,16 @@ def fig_two_systems():
 if __name__=="__main__":
     os.makedirs(OUT,exist_ok=True)
     fig_layers(); fig_arbiter(); fig_ideal(); fig_two_systems(); print("ok")
+
+def fig_body():
+    # Values from docs/experiments/E9_body.md (raw data in experiments/e9_body/ris/).
+    pct=lambda v:f"{round(v)}%"
+    rows=[("Random actions",[4],[GRAY]),("Tabular Q (exact states)",[21],[GRAY]),("Mushroom body, no pain",[69],[GRAY]),
+          ("+ fear bound to the whole scene",[0],[ORANGE]),("+ extinction and safety traces",[0],[ORANGE]),
+          ("+ fear bound to what is touched*",[53],[BLUE]),("Episodic control (hippocampus)",[89],[BLUE])]
+    hbars("e9_body.svg","A body in a lava world: one-shot fear turns into a phobia",
+      "MiniGrid LavaGap, 10 seeds, 50,000 steps. Share of greedy episodes that reach the goal (higher is better).",
+      rows,100,pct,note="*Exploratory arm, added after seeing the first results (not pre-registered).")
+
+if __name__=="__main__":
+    fig_body()

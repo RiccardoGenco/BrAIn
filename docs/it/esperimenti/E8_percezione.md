@@ -35,7 +35,7 @@ Gli iperparametri sono tarati su 8 semi separati e poi congelati; la valutazione
 - **L'occhio non è il collo di bottiglia.** Con DINOv2 ogni metodo fa quanto con la percezione perfetta, e le sonde lineari mostrano che DINOv2 codifica le caratteristiche (R² da 0,52 a 0,92).
 - **Il Sistema 1 a ensemble fallisce:** fa quanto il suo controllo rimescolato.
 - **Il "corpo a fungo" è il migliore di tutti,** rivali classici compresi. È ispirato al centro di apprendimento degli insetti: un codice sparso casuale fisso, con la paura scritta in un'unica uscita dedicata e aggiornata da un errore simile alla dopamina.
-- **Il trauma da un solo evento fallisce per tutti:** un morso forte dopo sei incontri sicuri non supera mai la soglia della paura.
+- **Il trauma da un solo evento fallisce per tutti** (solo osservando; quando l'agente agisce, vedi [E9](E9_corpo.md)): un morso forte dopo sei incontri sicuri non supera mai la soglia della paura.
 
 **L'apprendista ideale.** Un apprendista bayesiano che sa solo che *le regole riguardano 1-2 caratteristiche con una soglia* (310 ipotesi) arriva a 0,105 dopo 8 incontri e a 0,017 dopo 32. Gli apprendisti generici restano al livello della sola frequenza anche dopo 32 incontri. L'informazione quindi c'era. Mancava un apprendista che **cercasse ipotesi semplici**: è il sistema esplicito a regole del modello COVIS (Ashby e colleghi, 1998).
 
