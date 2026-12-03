@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Sonno testuale T (profilo riscritto ogni notte) e parte LoRA di TP (profilo addestrato nei pesi).
 
 T spende il suo budget cosi': (1) appunti sulle giornate nuove, blocchi da 10 generati 4 alla volta;

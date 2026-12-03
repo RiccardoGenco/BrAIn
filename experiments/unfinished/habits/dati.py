@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Generatore dei diari (solo CPU) + controlli anti-indizio e anti-fuga (assert).
 
 Un "mondo" = slot (cassetti di scelta) con 4 opzioni; ogni slot condizionale ha un governatore (meteo, compagnia,

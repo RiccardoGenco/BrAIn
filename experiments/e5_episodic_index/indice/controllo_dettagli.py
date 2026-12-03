@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Controllo dei dettagli (opzione A della revisione di progetto "non è successo", 30/11/2026).
 
 Come CA1: confronta i dettagli della domanda con il ricordo richiamato dal cassetto. Nessun addestramento.

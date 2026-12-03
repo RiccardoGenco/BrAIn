@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Rivali senza modello linguistico nel mondo simulato (attivita' 1 della ROADMAP). Solo CPU.
 
 Agenti:

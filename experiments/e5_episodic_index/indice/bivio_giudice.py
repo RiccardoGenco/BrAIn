@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Test del bivio 4B contro 8B (revisione di progetto sull'architettura, 30/11/2026). Solo inferenza, 4 bit.
 
 Le stesse 55 coppie mescolate del giudice grande alla cieca (cieco_coppie.json, chiave in cieco_chiave.json).

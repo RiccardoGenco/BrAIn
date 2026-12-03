@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """brAIn - Esperimento 3: i cassetti della memoria. Configurazione unica.
 
 Tutto cio' che si vuole cambiare tra un run e l'altro sta qui (o si passa da riga di comando).

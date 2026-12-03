@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """brAIn - Esperimento 2: sonno "in molte forme", ripasso del vecchio, orologio interno.
 
 Condizioni (una "notte" = un solo LoRA che consolida tutti e 5 i diari):

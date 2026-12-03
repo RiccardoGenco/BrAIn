@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Porta della fonte (revisione di progetto, ESITO_creativo.md, 30/11/2026). Quasi gratis: usa gli inizi del richiamo
 (64 token, greedy) gia' salvati da affinita.py.
 

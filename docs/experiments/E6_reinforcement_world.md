@@ -104,7 +104,7 @@ LoRA r4 on Qwen3.5-2B learns "Would it bite you?" from the 16 episodes, **withou
 
 ![LoRA layer bands](../figures/e6_lora_layer_bands.png)
 
-**Pre-registered verdict: does not pass** (the mirror world is not overturned at dose ≤ 16 in any band). But **position matters**: "bright" generalises perfectly to never-seen intensity words (dazzling, vivid, neon) when the memory lives in low/middle layers and fails in high ones; "blue" generalises only in high layers; the conjunction dog + bright is best in the middle. The shuffled control gets worse where the true rule improves, so this is learning, not drift. Episodes are memorised perfectly everywhere: the model memorises, but generalises only some rules. Curves are not monotonic (lr 5e-4 may be high). **One seed: to be replicated before any conclusion.**
+**Pre-registered verdict: does not pass** (the mirror world is not overturned at dose ≤ 16 in any band). But **position matters**: "bright" generalises perfectly to never-seen intensity words (dazzling, vivid, neon) when the memory lives in low/middle layers and fails in high ones; "blue" generalises only in high layers; the conjunction dog + bright is best in the middle. The shuffled control gets worse where the true rule improves, so this is learning, not drift. Episodes are memorised perfectly everywhere: the model memorises, but generalises only some rules. Curves are not monotonic (lr 5e-4 may be high). **One seed.** Replicated on seeds 2-3 and then on five new seeds with corrected controls in [E7](E7_layer_bands_and_arbiter.md): the position effect holds (hue only in high layers, intensity only in low/middle layers, 5/5 seeds), while an early impression that weights overturned the prior in the mirror world did not survive the corrected controls.
 
 ---
 
@@ -112,4 +112,4 @@ LoRA r4 on Qwen3.5-2B learns "Would it bite you?" from the 16 episodes, **withou
 - Simple learners already show emergent "characters" and fear that never extinguishes without curiosity.
 - A frozen LM gives category-level instinct for free; finer features need weight changes.
 - Prompted rule induction fails at 2-4B and loses to RAG with thinking; priors dominate in-context evidence.
-- Small LoRAs on the model's own outcomes generalise some rules to unseen words, with a strong dependence on depth. Next: replicate, then test whether outcome-driven learning (System 1 value head + KTO-style updates on its own choices) can overturn a prior, and add two-trace extinction with curiosity.
+- Small LoRAs on the model's own outcomes generalise some rules to unseen words, with a strong dependence on depth. Follow-up: [E7](E7_layer_bands_and_arbiter.md) (replication and an error-driven arbiter over layer bands) and [E8](E8_perception.md) (perception without words). Still open: whether outcome-driven learning (System 1 value head + KTO-style updates on its own choices) can overturn a prior, and add two-trace extinction with curiosity.

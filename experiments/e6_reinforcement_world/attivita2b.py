@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Attivita' 2b: la parte B (critico) di attivita2 con letture diverse dello stato interno del 2B congelato.
 
 Domanda (01/12/2026): il critico fallisce sulle cose nuove perche' legge solo il vettore dell'ultimo token

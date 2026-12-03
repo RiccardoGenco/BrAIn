@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Rivali senza LM nel mondo v2 (CPU). Stesse regole di esplorazione per tutti: 10% a caso, altrimenti il punteggio piu' alto
 (CRITICA_A23 punto 6). Le misure sono quelle che useranno anche i bracci con il 2B (sonde fisse, mai usate per imparare).
 

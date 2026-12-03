@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Rivivere 2 - costruzione degli esempi di ogni condizione (la parte piu' delicata, spec 5.3 e 5.4).
 
 Due livelli:

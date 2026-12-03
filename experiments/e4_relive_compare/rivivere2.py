@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """brAIn - Rivivere 2: il sonno che rivive la giornata, contro i controlli della letteratura (MCT, PAM) e con le
 varianti che attaccano il collegamento tra parole diverse (E+C+R, E-AUTO). Spec: proposte/CRITICA.md, sezione 5.
 

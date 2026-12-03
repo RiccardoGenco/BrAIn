@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Risposta naturale (1/12/2026, scelta al posto di "completa la frase").
 
 Il ricordo e' quello gia' ricostruito dal cassetto 2B (pensiero "Ripenso a..." + risposta) nelle prove del giorno 9

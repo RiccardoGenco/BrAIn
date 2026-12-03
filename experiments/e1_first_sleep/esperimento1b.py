@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """brAIn - Esperimento 1b: dove si rompe la catena?
 
 La run 2 ha mostrato che dopo il sonno il modello NON riordina meglio, ma che lo 0.6B

@@ -1,4 +1,6 @@
-﻿"""Aggiunge la fase "chiavi" (tappa 1, chiavi/PROPOSTA_CHIAVI.md) a importanza.py. Idempotente. Uso: python patch_chiavi.py"""
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
+"""Aggiunge la fase "chiavi" (tappa 1, chiavi/PROPOSTA_CHIAVI.md) a importanza.py. Idempotente. Uso: python patch_chiavi.py"""
 import shutil
 p = "importanza.py"
 s = open(p, encoding="utf-8").read()

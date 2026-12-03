@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Rivivere 2 - test, scelta forzata, punteggi, diagnosi e salute (spec 5.6).
 
 Ogni condizione risponde alle stesse 22 domande per diario (176 per notte), con il pensiero acceso, campionamento di

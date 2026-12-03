@@ -1,0 +1,17 @@
+brAIn
+Copyright (C) 2026 Riccardo Genco
+
+Source code: licensed under the GNU Affero General Public License,
+version 3 or (at your option) any later version (AGPL-3.0-or-later).
+See LICENSE.
+
+Documentation, figures and papers (docs/, figures, *.md outside the source
+tree): licensed under Creative Commons Attribution 4.0 International
+(CC BY 4.0). See LICENSE-DOCS.
+
+Commercial licences on different terms are available from the copyright
+holder. See COMMERCIAL.md.
+
+Third-party components keep their own licences (for example Qwen model
+weights and DINOv2: Apache License 2.0). They are not redistributed in this
+repository.

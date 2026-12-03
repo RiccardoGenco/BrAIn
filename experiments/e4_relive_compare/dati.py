@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Rivivere 2 - generatore dei dati (solo CPU) e controlli anti-fuga (spec 5.2).
 
 Per ogni notte (seme = numero della notte): 8 diari da 4 eventi (32 eventi diversi), date con mesi e giorni tutti

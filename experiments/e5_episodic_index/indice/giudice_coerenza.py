@@ -1,4 +1,6 @@
-﻿"""Giudizio "il ricordo risponde a QUESTA domanda?" (secondo revisione di progetto, ESITO_bis, 30/11/2026). Nessun addestramento.
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
+"""Giudizio "il ricordo risponde a QUESTA domanda?" (secondo revisione di progetto, ESITO_bis, 30/11/2026). Nessun addestramento.
 
 Dati: le risposte gia' generate (controllo_dettagli.py li raccoglie): vere col cassetto giusto, eventi mai accaduti col
 cassetto scelto dall'indice. Ricordo = pensiero + risposta del cassetto (primi 1500 caratteri).

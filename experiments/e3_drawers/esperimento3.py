@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """brAIn - Esperimento 3: i cassetti della memoria (albero di LoRA + indice ippocampale).
 
 Uso (dalla cartella BRAIN\\esperimento3, con il venv del progetto\\.venv-training):

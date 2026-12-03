@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Indice ippocampale: il buffer episodico usato come router dei rami.
 
 Ogni episodio del buffer ha: testo (racconto), data, ramo in cui e' stato consolidato.

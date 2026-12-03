@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """brAIn - funzioni condivise per gli esperimenti con il "pensiero" (thinking) di Qwen3. Versione di Rivivere 2.
 
 Deriva da comune_pensiero.py (libreria comune, provata sul modello finto il 26/11), a sua volta da esperimento3/comune.py.

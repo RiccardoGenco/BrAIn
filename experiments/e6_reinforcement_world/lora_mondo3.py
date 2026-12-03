@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Il ricordo nei pesi batte il priore? LoRA r4 sul 2B che impara gli esiti dei 16 episodi di mondo 3 (2/12 notte).
 
 Motivo: nelle prove in contesto (ipotesi, ipotesi2, paura aperta) il modello segue il suo priore ("acceso = pericoloso")

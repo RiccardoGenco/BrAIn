@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Regenerate every figure in docs/figures from the result files in experiments/.
 
 Where a result file is available in the repository the numbers are read from it.

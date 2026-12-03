@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Ricordo pulito (1/12/2026). Principio di architettura adottato:
 "il ricordo si ricostruisce solo dall'esperienza, mai da cio' che viene detto".
 

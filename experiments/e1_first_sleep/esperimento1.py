@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """brAIn - Esperimento 1: memoria episodica consolidata nei pesi (Qwen3-0.6B).
 
 Flusso per ogni episodio:

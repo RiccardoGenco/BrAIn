@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Attivita' 2d: critico NON lineare per imparare anche il colore (regola "E": categoria E colore). 2B congelato.
 
 Stesso mondo, esperienze, sonde, parafrasi A/B e criteri di attivita2c (importato). Cambia solo il critico:

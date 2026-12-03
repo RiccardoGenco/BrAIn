@@ -1,4 +1,6 @@
-﻿"""Sonno "indizi vari" (30/11/2026): il cassetto impara ad aprirsi con indizi diversi (completamento, come CA3).
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
+"""Sonno "indizi vari" (30/11/2026): il cassetto impara ad aprirsi con indizi diversi (completamento, come CA3).
 
 Come LORA_EP di prove_slot.py (un LoRA per episodio non di routine del giorno 9, stessi passi, rank, lr, ripasso),
 ma gli indizi del sonno non sono solo data e ora: 3 indizi con data/ora (come prima) + le domande scritte di notte

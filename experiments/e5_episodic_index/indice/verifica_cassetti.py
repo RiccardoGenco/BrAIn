@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Passo C (30/11/2026): il cassetto giusto si riconosce? (controllo con il cassetto sbagliato)
 
 Giorno 9, i 7 cassetti per episodio gia' salvati (g9_EP_<id>, da prove_slot.py). Per ogni domanda di g9

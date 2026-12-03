@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Porta dell'attributo (recall-to-reject, revisione di progetto, 30/11/2026). Tetto con il dettaglio tolto a mano.
 
 Per ogni domanda (g9 seme 1, g8, g10): dettaglio affermato X e domanda a slot vuoto (slot_mano.json).

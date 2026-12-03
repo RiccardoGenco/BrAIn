@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """brAIn - test del sonno per importanza (spec: rivivere2/proposte/TEST_IMPORTANZA.md, sezione 8 = modifiche del
 revisione del 28/11).
 

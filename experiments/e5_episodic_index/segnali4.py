@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """brAIn - i 4 segnali nuovi del sonno per importanza (TEST_IMPORTANZA.md, sezione 11; secondo giro di revisione, 28/11).
 
 Tutto con passaggi in avanti e logprob: niente generazione, niente pensiero, nessuna regola scritta a mano.

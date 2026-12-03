@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Banca del SONNO (autore S): frasi del diario, intestazioni, riempitivi, domande-episodio, righe del profilo vero.
 
 Regole per chi la modifica:

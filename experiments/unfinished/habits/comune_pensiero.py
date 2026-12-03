@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """brAIn - funzioni condivise per gli esperimenti con il "pensiero" (thinking) di Qwen3.
 
 Copiato identico in rivivere2/ e abitudini/ (ogni cartella resta autonoma). Deriva da esperimento3/comune.py.

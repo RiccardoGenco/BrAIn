@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Quali formati di domanda il modello sa risolvere QUANDO HA il diario davanti?
 Serve a scegliere test che misurino la memoria, non i limiti di ragionamento."""
 import itertools, sys, json

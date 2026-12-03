@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """brAIn - Abitudini dai pesi: ESPERIMENTO PRINCIPALE (dopo la Prova 0).
 
 48 regole condizionali (12 slot x 4) + 1 slot che cambia; 320 giornate in 8 notti da 40. Quattro sonni allo stesso

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Cassetti Qwen3.5-2B su tutto il giorno 9, con le correzioni del critico (PROTOCOLLO_q35_giorno.md, 1/12/2026).
 
 Fasi (una per processo):

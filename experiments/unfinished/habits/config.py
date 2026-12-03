@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """brAIn - Esperimento "Abitudini dai pesi". Configurazione unica (Prova 0 + esperimento principale).
 
 Tutto cio' che si puo' cambiare sta qui. Le SOGLIE sono fissate prima di vedere i risultati (spec: CRITICA.md,

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """brAIn - Rivivere 2, seconda tornata: sonno NREM a indizi (distillazione del contesto). Spec: proposte/NREM.md.
 
 Maestro = modello base con il diario nel prompt (come L). Studente = base + LoRA, senza diario. Lo studente impara a

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Banca del TEST (autore T): formulazioni delle domande e delle opzioni.
 
 DA FAR RIVEDERE: queste frasi le ha scritte lo stesso agente che ha scritto la banca del sonno (26/11), non un autore

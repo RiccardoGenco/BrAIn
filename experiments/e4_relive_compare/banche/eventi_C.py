@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Rivivere 2 - banca degli eventi, forma CANONICA (C): quella scritta nel diario e nel sonno.
 
 48 eventi neutri, senza un'ora tipica della giornata e senza legami causa-effetto tra loro (critica, problema 5:

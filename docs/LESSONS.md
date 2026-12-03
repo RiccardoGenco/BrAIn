@@ -48,3 +48,9 @@ Negative results are first-class results in this project. This page collects the
 4. **Keep failed runs** with their reason in the folder name.
 5. **Do not insist.** Two failures against a fair criterion close a line of work.
 6. **No benchmark shortcuts**, even when they would turn a red number green.
+
+## Behaviour track, December 2026 (E7-E8)
+- **Controls must break the rule.** A shuffled control that kept 14 of 16 outcomes, plus best-of-doses selection, produced a claim (weights overturn the prior in a mirror world) that disappeared with rule-breaking permutations on 5 new seeds. Permutations are now checked, and doses are fixed in advance.
+- **Fear belongs in a dedicated site.** A System 1 made of an ensemble of small networks equalled its shuffled control; a sparse "mushroom body" code with one dedicated danger output was the best learner.
+- **A good eye is not enough.** With DINOv2 every learner matched perfect perception, yet all stayed near base rate: what was missing was a prior for simple hypotheses, as an ideal Bayesian learner showed.
+- **Hypotheses need the right axes.** A System 2 on PCA/ICA axes of the eye got worse with more data, because the true features are not separate axes there.

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Test delle gabbie (2/12): dopo gli episodi, brAIn guarda uno per uno animali in gabbia mai visti
 con pellicce a chiazze di due colori, che possono richiamare ricordi di morso e di sicurezza insieme.
 

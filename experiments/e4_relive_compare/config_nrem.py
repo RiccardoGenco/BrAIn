@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """brAIn - Rivivere 2, seconda tornata: sonno NREM a indizi (distillazione del contesto). Pre-registrazione.
 Spec: proposte/NREM.md. File separato da config.py: l'impronta di config.py (pre-registrazione di rivivere2) non cambia.
 Tutto il resto (modello, RANK, LR, PASSI, MAX_LEN, banche, porte G0/G1, test, salute) viene da config.py.

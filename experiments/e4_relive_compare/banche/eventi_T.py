@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Rivivere 2 - banca degli eventi, forma TEST (T): usata SOLO nelle domande di test, mai nell'addestramento.
 
 Scritta dall'"autore T" (un autore LLM separato), che ha letto soltanto eventi_C.py e NON ha visto

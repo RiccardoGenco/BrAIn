@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Mondo 3 (revisione di progetto): riconoscimento di pattern da pochi episodi. Solo CPU.
 
 Animali con specie, tinta e intensita' (acceso/tenue). L'intensita' NON e' mai nominata: si capisce solo dalle parafrasi,

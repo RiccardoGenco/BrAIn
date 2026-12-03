@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Banco prove sul giorno 9 (29/11): quale "indirizzo" fa ricordare un episodio?
 
 Setup (uno per processo, --setup):

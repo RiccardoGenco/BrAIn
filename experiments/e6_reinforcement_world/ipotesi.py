@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Primo esperimento della revisione di progetto: brAIn induce ipotesi da pochi episodi (mondo3). Nessun addestramento.
 
 Bracci (stesso modello, probabilita' estratta sempre allo stesso modo: logit di " sì" contro " no"):

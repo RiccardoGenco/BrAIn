@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Prova dell'affinità domanda-ricordo (revisione di progetto GIRO_affinita.md, 30/11/2026). Solo inferenza.
 Versione 2, dopo la revisione di critico e ingegnere (PROTOCOLLO_affinita.md).
 

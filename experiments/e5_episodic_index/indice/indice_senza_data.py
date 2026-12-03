@@ -1,4 +1,6 @@
-﻿"""Passo 1 (30/11/2026): l'indice trova l'episodio giusto SENZA data e ora?
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
+"""Passo 1 (30/11/2026): l'indice trova l'episodio giusto SENZA data e ora?
 
 Pool = tutti gli episodi del diario V (24 giorni, routine compresa). Domande scritte a mano (domande_indice.json):
 g8 = taratura, g9 = test. Nessun cassetto, nessun addestramento: misura solo il recupero.

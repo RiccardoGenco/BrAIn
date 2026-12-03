@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Mondo v2 (attivita' 2-3, corretto secondo CRITICA_A23.md). Solo CPU, nessun modello linguistico.
 
 Differenze dal mondo v1:

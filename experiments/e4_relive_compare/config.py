@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """brAIn - Rivivere 2. Configurazione unica (la "pre-registrazione").
 
 Tutte le scelte decise PRIMA di vedere i risultati stanno qui: condizioni, iperparametri, soglie, ordine dei tagli.

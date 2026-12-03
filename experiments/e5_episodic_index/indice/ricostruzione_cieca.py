@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Ricostruzione cieca: test a 3 bracci (revisione di progetto sulla contaminazione, protocollo del critico, 1/12/2026).
 Principio: il ricordo si ricostruisce solo dall'esperienza, mai da cio' che viene detto.
 

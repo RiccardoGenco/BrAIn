@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Cassetti su Qwen3.5-2B contro Qwen3-0.6B (1/12/2026). Stesso sonno "indizi vari" di sonno_indizi.py.
 
 3 episodi del giorno 9 coinvolti nei "ricordi vicini": G09-A-661 (cataratta), G09-B-768 (carte), G09-E-595 (orecchino).

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Giudice v2 sulle risposte gia' salvate del giorno 9 (1/12/2026), dopo un controllo sul sì facile.
 
 Correzioni: (1) nel prompt NON c'e' la domanda con il dettaglio falso; (2) formulazione neutra ("menziona", niente

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """brAIn - Esperimento 4: i quattro lobi. Generatore dei dati (SOLO libreria standard, nessuna GPU).
 
 Uso:

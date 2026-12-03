@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """revisione di progetto: percezione -> ipotesi su attributi -> verifica esatta (modello COVIS). Mondo 3, nessun addestramento.
 
 Fase 4B (proponente, Qwen3-4B 4-bit):

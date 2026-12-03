@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Genera episodi, esempi del sonno, domande di test e registro d'uso simulato.
 
 Output (in DIR_RISULTATI/dati.json): tutto cio' che serve alle altre fasi, cosi' ogni run e' riproducibile.

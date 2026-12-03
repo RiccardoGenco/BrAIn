@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """
 Revisione 26/11 (coordinatore): S di e01 e08 e14 e17 e22 e33 e35 e45 riscritte evitando le parole delle forme T,
 perche' i due autori avevano scelto le stesse parole e nessuna coppia S/T passava il controllo anti-fuga.

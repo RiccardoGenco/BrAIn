@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Fasi comuni a prova0.py e abitudini.py: avvio (log + impronta), pre-volo, ripasso generico, limite ORACOLO (modo).
 I risultati comuni stanno in risultati/comuni: budget.json, generici.json, modo.json, taratura_T.json.
 """

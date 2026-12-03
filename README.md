@@ -2,7 +2,9 @@
 
 **English** · [Italiano](README.it.md)
 
-**A small local language model that remembers its own life, built by copying the brain's strategy: fast episodic memory by day, consolidation into the weights during "sleep".**
+**A small software brain that is changed by what it lives through. It records experiences by day, consolidates them into its weights during "sleep", and is meant to develop preferences, aversions, reflexes and habits from the consequences of its own actions, not from rules written by hand.**
+
+Today's AI assistants do not live: they read notes. Their weights are frozen, and when they seem to remember you, someone has handed them a page of notes before they answer. brAIn explores the alternative on a gaming PC, using one question as its compass: *how does the brain do it?*
 
 brAIn is an open research diary, not a product. Every experiment in this repository ran on a single consumer PC (one RTX 4060 with 8 GB of VRAM, 16 GB of RAM) with small open models (Qwen3-0.6B, Qwen3-1.7B, Qwen3.5-2B, Qwen3-4B in 4 bit). Each test was written down with its hypothesis, its protocol, a success criterion fixed *before* the run, the result, and what it means. Failures are reported with the same care as successes, because most of what this project learned came from them.
 
@@ -40,9 +42,18 @@ brAIn is an open research diary, not a product. Every experiment in this reposit
 | E5 | Can the right memory "drawer" be found and opened without a date? | Content embedding index: right episode 13/14 within a day, 14/26 top-1 among 291 episodes. **Varied-cue sleep: facts recalled 3/40 → 21/40** (replicated 48-73% on 3 days, 2 seeds); on Qwen3.5-2B **40/40** | ✅ index outside the weights, completion inside |
 | E5 | Does the question contaminate the recalled memory? | **Blind reconstruction** (the question selects the drawer but never enters recall): contaminated memories **4/20 → 0/20**, true facts kept (114/120) | ✅ clean recall, ⚠️ final answer still accepts some false events |
 | E5 | Can the system say "this never happened"? | Six approaches (familiarity, lexical check, NLI, 1.7B/4B/8B judges, affinity) all ≤ 0.74 AUC, and controls show they mostly measure plausibility | ❌ open problem, documented |
-| E6 | In a simulated world with hidden rules, does experience shape behaviour and generalise? | No-LM rivals: names-only Q-table 0.62 on never-seen things, trait-linear 0.94. A frozen 2B's states generalise only by category (0.72). A LoRA on the 2B's own outcomes generalises some rules perfectly (Brier 0.00) **depending on which layers it lives in**, but does not overturn a strong prior | ⚠️ promising, 1 seed |
+| E6 | In a simulated world with hidden rules, does experience shape behaviour and generalise? | No-LM rivals: names-only Q-table 0.62 on never-seen things, trait-linear 0.94; simple avoidance keeps a fear forever. A frozen 2B's states generalise only by category (0.72). Prompted rule induction: 0/4 true rules, and the model's prior beats the evidence in its prompt | ⚠️ behaviour must be learned in the weights |
+| E7 | Where does a rule learned from outcomes live in the network? | Rank-4 LoRA on one band of layers: **hue rules are learned exactly only in high layers, intensity rules only in low/middle layers (5/5 seeds each)**. An **arbiter** that weights layer bands by their error on lived episodes beats every fixed choice (Brier 0.175 vs 0.234, shuffled-error control 0.290; 20 worlds) | ✅ position matters, ⚠️ composite rules and paraphrases weak |
+| E8 | Can it learn from images instead of words? | DINOv2 "eye" is not the bottleneck. An insect-inspired **"mushroom body" System 1** nearly halves the error in a similarity world (0.132 vs 0.230 base rate); a hypothesis-testing **System 2** helps on rules; a **COVIS arbiter** stays within 0.01 of the best system in both worlds without knowing which one it is in. One-shot trauma: not learned by any method | ✅ two systems + arbiter, ❌ one-shot fear |
 
-Every number above links to a full write-up in [`docs/experiments/`](docs/experiments/), and every figure is regenerated from the result files by [`scripts/make_figures.py`](scripts/make_figures.py).
+**The most important open point, stated plainly:** in no experiment so far has learning in the weights beaten the simplest serious rival, the same model reading its own memories as text and reasoning over them (in E6 the rival won, Brier 0.156 vs 0.179). Showing one case where weights win, at equal compute, is the next milestone.
+
+Every number above links to a full write-up in [`docs/experiments/`](docs/experiments/), and every figure is regenerated from the result files by [`scripts/make_figures.py`](scripts/make_figures.py) and [`scripts/make_svg_figures.py`](scripts/make_svg_figures.py).
+
+<p align="center">
+  <img src="docs/figures/e7_arbiter.svg" width="49%" alt="E7 arbiter">
+  <img src="docs/figures/e8_two_systems.svg" width="49%" alt="E8 two systems">
+</p>
 
 <p align="center">
   <img src="docs/figures/e2_order_accuracy.png" width="48%" alt="E2 order accuracy">
@@ -100,8 +111,12 @@ The full design, with the mapping of each module to a brain area and the reasons
 | Pattern completion (CA3) | Drawers trained on varied partial cues during sleep | Tested (E5) |
 | Sleep replay | Relive the day in order, interleaved with old material | Tested (E1, E2, E4) |
 | Source monitoring | Question selects the drawer but never enters reconstruction; "lived" vs "told" tag | Tested (E5) |
-| Amygdala / striatum (System 1) | Fast value head and LoRA trained on the outcomes of its own choices | In progress (E6) |
-| Prefrontal cortex | The base LM reasons on what is recalled | Base model |
+| Amygdala / striatum (System 1) | "Mushroom body": sparse random code, fear written in one dedicated output, dopamine-like error | Partly working (E8): similarity yes, one-shot trauma no |
+| Prefrontal rule system (System 2) | Simple hypotheses (1-2 features) scored on the outcomes | Works on true features; fails on entangled perceptual axes (E8) |
+| Arbitration between systems | COVIS-style arbiter, and an arbiter over LoRA layer bands, both driven by each part's own error | Tested (E7, E8) |
+| Neocortex (learning from outcomes) | Small LoRA per band of layers on Qwen3.5-2B | Tested (E7): position matters |
+| Visual cortex | DINOv2-small as a frozen eye | Tested (E8): sufficient |
+| Prefrontal cortex (language) | The base LM reasons on what is recalled | Base model |
 
 ---
 
@@ -117,6 +132,8 @@ Each experiment has its own page with hypothesis, protocol, pre-registered crite
 | [E4 · Ways of sleeping](docs/experiments/E4_ways_of_sleeping.md) | Relive variants vs adapted literature baselines (MCT, PAM) | Qwen3-1.7B | ~10 h |
 | [E5 · Episodic index and drawers](docs/experiments/E5_episodic_index.md) | Index without dates, varied-cue sleep, "never happened", blind reconstruction | Qwen3-0.6B, Qwen3.5-2B, judges up to 8B | ~15 h |
 | [E6 · Learning to behave](docs/experiments/E6_reinforcement_world.md) | Simulated world with hidden rules: does experience shape behaviour and generalise? | no LM, Qwen3.5-2B, Qwen3-4B | ~5 h + CPU |
+| [E7 · Layer bands and arbiter](docs/experiments/E7_layer_bands_and_arbiter.md) | Where does a rule learned from outcomes live, and can an arbiter choose the layers? | Qwen3.5-2B | ~12 h |
+| [E8 · Perception](docs/experiments/E8_perception.md) | Learning from images: DINOv2 eye, System 1 and 2, COVIS arbiter | DINOv2-small | CPU |
 | [Designed, not run](docs/experiments/UNFINISHED.md) | Habits, four memory lobes, scale test | - | - |
 
 <p align="center">
@@ -141,6 +158,8 @@ brAIn is only interesting if it beats something sensible. The rivals used so far
 | **Q-table on names, linear model on traits, oracle** (no LM) | E6 | 0.62 / 0.94 / 1.00 on never-seen things |
 | **RAG and RAG with thinking, kNN, base rate** | E6 | RAG-with-thinking beat every hypothesis-induction arm (Brier 0.144-0.213) |
 | **Embedding model as critic** (Qwen3-Embedding-0.6B) | E6 | Ties the frozen 2B (0.73 vs 0.72 on unseen paraphrases), fewer wrong fears |
+| **Fixed layer bands, all layers, plain average** | E7 | 0.234 / 0.265 / 0.196 vs 0.175 for the error-driven arbiter |
+| **Logistic regression, k-NN, MLP, ideal Bayesian learner** | E8 | Mushroom-body System 1 best of the generic learners; the ideal learner (0.017 at 32 encounters) shows how much is still missing |
 | **Nightly rewritten text profile** | planned | The hardest rival according to the literature; not yet run |
 
 <p align="center">
@@ -159,13 +178,16 @@ A large part of the value of this diary is in its negative results. The full lis
 - **A small key trained inside the drawer.** It becomes a fragile password; the key must live outside the weights, as in hippocampal indexing theory (E5).
 - **Saying "this never happened".** Familiarity, lexical coverage, NLI, judges from 1.7B to 8B, and recall-question affinity all fail or are explained by sentence plausibility alone (E5). Sleep itself *causes* false "yes" answers, because the question contaminates reconstruction (E4), which led to the blind-reconstruction principle.
 - **Inducing abstract rules by prompting.** 2B and 4B models list single cases instead of rules, invent attributes when asked to perceive, and in a "mirror" world they follow their prior ("bright = dangerous") over the evidence in the prompt (E6).
+- **An early optimistic claim.** A first LoRA run seemed to overturn the model's prior in a "mirror" world in 2 of 3 seeds. One shuffled control had kept 14 of 16 outcomes, and results were picked as best-of-doses. With rule-breaking controls on 5 new seeds the claim did not hold, and it was withdrawn (E7).
+- **An ensemble of small networks as System 1.** It equalled its own shuffled control: fear spread across the weights does not work, fear in one dedicated output does (E8).
+- **One-shot trauma.** No learner acquires a fear from a single strong event, which the amygdala does easily (E8).
 - **Rejected shortcut.** Training drawers to say "no" would pass the benchmark without solving the problem, and was not done.
 
 ---
 
 ## Limitations
 
-- **Small scale.** 5-24 synthetic days, up to 291 episodes, 1-3 seeds. Enough to orient the research, not to claim a result publicly.
+- **Small scale.** 5-24 synthetic days, up to 291 episodes, 3-20 seeds, synthetic worlds. Enough to orient the research, not to claim a result publicly.
 - **Synthetic data.** Diaries are generated with separated topics; real conversations will be harder. The synthetic diaries are in Italian.
 - **Small models reason poorly.** The 0.6B stores memories but often cannot use them; validity rules were introduced (e.g. order tests only with thinking on the 1.7B).
 - **Memory size.** A rank-16 drawer on the 2B takes 42 MB on disk for ~1 KB of text. That is unacceptable at scale; any claim of scalability must be measured first (scale test designed, not run).
@@ -187,7 +209,7 @@ pip install -r requirements.txt
 # E6 activity 1: simulated world + no-LM rivals; reproduces risultati_attivita1.json bit for bit
 cd experiments/e6_reinforcement_world && python rivali.py
 # Regenerate every figure
-cd ../.. && python scripts/make_figures.py
+cd ../.. && python scripts/make_figures.py && python scripts/make_svg_figures.py
 # Dry run of any GPU script on a tiny random "Qwen3" (no download)
 python tools/make_dummy_qwen.py models/
 ```
@@ -225,8 +247,11 @@ experiments/
   e4_relive_compare/
   e5_episodic_index/       synthetic diaries, index, drawers, judges, blind reconstruction
   e6_reinforcement_world/  simulated worlds, rivals, probes, hypothesis induction, LoRA
+  e7_layer_arbiter/        LoRA per layer band (5 seeds), generic world, error-driven arbiter
+  e8_perception/           synthetic images, DINOv2 eye, System 1/2, COVIS arbiter (CPU)
   unfinished/              designed but not run: habits, lobes, scale test
-scripts/make_figures.py
+scripts/make_figures.py     PNG figures for E2-E6
+scripts/make_svg_figures.py SVG figures for E7-E8 (no plotting library needed)
 tools/                     tiny random model for CPU dry runs
 ```
 
@@ -263,16 +288,25 @@ The honest verdict is moderate novelty, of combination and application, on small
 
 ## Status and roadmap
 
-**Status (December 2026).** Memory track (E1-E5): consolidated into a working design: per-episode drawers, an index outside the weights, varied-cue sleep, blind reconstruction. "Never happened" is a known open limit at 0.6-4B. Behaviour track (E6): the current focus. The goal is that character, preferences, aversions and reflexes are *not written by hand* but emerge from continual positive and negative reinforcement, with a fast "System 1" learned in the weights and a slower reasoning system that can correct it.
+**Status (December 2026).** The **memory track** (E1-E5) is consolidated: per-episode drawers, an index outside the weights, varied-cue sleep, blind reconstruction; "never happened" remains a known limit at 0.6-4B. It also showed that weights are a poor archive of details (42 MB of adapter for ~1 KB of text), which moved the goal. The **behaviour track** (E6-E8) is now the focus: character, preferences, aversions and reflexes must emerge from positive and negative outcomes, with a fast System 1, a slower hypothesis system, and an arbiter between them.
 
-**Next steps**
-1. Replicate the layer-band LoRA result (seeds 2-3) and test whether learning from its own outcomes can overturn a prior.
-2. Two-trace extinction and curiosity: a learned fear should fade when the danger disappears, which simple avoidance never allows (E6 activity 1).
-3. Find where weights beat RAG and a nightly text profile (devaluation and double-lesion tests).
-4. Scale test: bytes per memory vs compressed text, with a 1 MB per memory gate, and "buried but recoverable" memories.
+**Next steps** (none started yet)
+1. Perceptual dimensions learned without outcomes ("colour", "size" as separate axes), to unlock System 2.
+2. Learning proportional to outcome intensity, for one-shot fear and a danger gradient.
+3. Two-trace extinction and curiosity: a fear that fades in a new context and returns in the old one.
+4. **The decisive test:** weights vs a RAG archive vs a nightly text profile at equal compute, on choices made without text in the prompt, habit persistence and token cost.
+5. Long simulated lives (60-100 days): do two copies with different histories develop different, stable characters?
+6. "Buried but recoverable" memories under 1 MB, then a release for a scientific workshop.
 
 ---
 
 ## License
 
-MIT, see [`LICENSE`](LICENSE). Model weights are not included and keep their own licenses.
+Copyright (C) 2026 Riccardo Genco.
+
+- **Code:** [GNU Affero General Public License v3.0 or later](LICENSE) (AGPL-3.0-or-later). You may use, study, modify and share it, keeping the copyright notice. If you distribute it, or let users interact with a modified version over a network, you must release the complete source under the same licence.
+- **Documentation, figures and papers:** [Creative Commons Attribution 4.0](LICENSE-DOCS) (CC BY 4.0).
+- **Commercial licences** on other terms (closed products, hosted services), collaborations and custom development: see [`COMMERCIAL.md`](COMMERCIAL.md).
+- **Contributions** are accepted under a Contributor License Agreement: see [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+Model weights are not included and keep their own licences (Qwen and DINOv2: Apache 2.0).

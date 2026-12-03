@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """brAIn - Abitudini dai pesi: PROVA 0 (da lanciare per prima, ~1 ora di GPU).
 
 Domanda: un Qwen3-1.7B che dorme (LoRA) su 400 giornate impara regole CONDIZIONALI che nessuna giornata dice?

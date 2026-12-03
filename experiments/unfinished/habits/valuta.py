@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Letture e punteggi: lettera (esplicita), continuazione del diario (implicita), sorpresa, doppio centraggio,
 mai accaduti, qualita' del profilo di T, RAG (BM25 + vettori), bootstrap per slot.
 

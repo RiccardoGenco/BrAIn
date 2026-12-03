@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """brAIn - Esperimento 4: i quattro lobi. Configurazione unica (BOZZA, non ancora eseguita).
 
 Solo libreria standard: genera_dati.py la importa anche su un PC senza GPU.

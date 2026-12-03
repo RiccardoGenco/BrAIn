@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Crea un 'Qwen3' finto minuscolo (pesi casuali) + tokenizer BPE byte-level con il chat template di Qwen3.
 Serve solo per le prove a secco su CPU degli script (nessun download possibile qui)."""
 import json, sys, glob, random

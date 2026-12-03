@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Indizi del tutore (LLM esterno) per le notti 1-2 di rivivere2/NREM, generati il 27/11/2026 con parafrasi scritte a mano.
 Uso: python tutore_indizi.py <cartella rivivere2> <uscita>. Richiede dati.json delle notti 1-2 in risultati_rapido/ (BRAIN_DIR)."""
 import itertools, json, random, sys

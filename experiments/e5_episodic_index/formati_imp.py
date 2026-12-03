@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """brAIn - test del sonno per importanza: testi del sonno e domande del test (niente torch).
 
 Sonno (tutto generato da sé, niente maestro e niente domande esterne):

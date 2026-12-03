@@ -48,3 +48,9 @@ In questo progetto i risultati negativi valgono quanto quelli positivi. Questa p
 4. **Tenere le corse fallite** con la ragione nel nome della cartella.
 5. **Non insistere.** Due fallimenti contro un criterio equo chiudono una linea di lavoro.
 6. **Niente scorciatoie sui test**, anche quando trasformerebbero un numero rosso in verde.
+
+## Filone del comportamento, dicembre 2026 (E7-E8)
+- **I controlli devono rompere la regola.** Un controllo rimescolato che conservava 14 esiti su 16, insieme alla scelta della dose migliore, aveva prodotto un'affermazione (i pesi ribaltano il priore nel mondo speculare) sparita con permutazioni che rompono la regola su 5 semi nuovi. Ora le permutazioni si verificano e le dosi si fissano prima.
+- **La paura sta in una sede dedicata.** Un Sistema 1 fatto di un ensemble di piccole reti fa quanto il suo controllo rimescolato; un codice sparso a "corpo di fungo" con un'unica uscita "pericolo" è il migliore.
+- **Un buon occhio non basta.** Con DINOv2 ogni apprendista eguaglia la percezione perfetta, ma tutti restano vicini alla sola frequenza: mancava un priore per le ipotesi semplici, come mostra l'apprendista bayesiano ideale.
+- **Le ipotesi hanno bisogno degli assi giusti.** Un Sistema 2 sugli assi PCA/ICA dell'occhio peggiora con più dati, perché lì le caratteristiche vere non sono assi separati.

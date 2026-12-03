@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Log di avanzamento per gli esperimenti brAIn.
 
 Ogni run scrive un file in experiments/logs/<nome>_<data-ora>.log con righe del tipo

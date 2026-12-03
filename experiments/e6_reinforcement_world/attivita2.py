@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Attivita' 2 (cancello, <1 h di GPU): il 2B senza memoria sceglie a caso? Il critico sul 2B congelato prevede gli esiti?
 
 Protocollo: PROTOCOLLO_A23.md corretto con CRITICA_A23.md. 8 semi del mondo v2, Qwen3.5-2B congelato, nessuna generazione.

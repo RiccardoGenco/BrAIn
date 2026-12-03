@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Attivita' 2c: diagnosi del critico secondo la revisione di progetto. 2B congelato, nessun addestramento.
 
 Cambia DOVE si legge: una cosa per volta, media degli stati sui token della sua descrizione SENZA il nome (+ mattina/sera).

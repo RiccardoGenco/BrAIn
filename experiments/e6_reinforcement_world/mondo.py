@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Riccardo Genco
 """Mondo simulato di brAIn (attività 1 della ROADMAP, 01/12/2026). Solo CPU, nessun modello linguistico.
 
 brAIn vive giornate fatte di situazioni. In ogni situazione vede due "cose" del mondo (con nomi inventati) e sceglie:

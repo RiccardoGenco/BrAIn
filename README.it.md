@@ -2,7 +2,9 @@
 
 [English](README.md) · **Italiano**
 
-**Un piccolo modello linguistico locale che ricorda la propria vita, costruito copiando la strategia del cervello: memoria episodica veloce di giorno, consolidamento nei pesi durante il "sonno".**
+**Un piccolo cervello software che viene cambiato da ciò che vive. Di giorno registra le esperienze, di notte le consolida nei pesi durante il "sonno"; l'obiettivo è che sviluppi preferenze, avversioni, riflessi e abitudini a partire dalle conseguenze delle proprie azioni, non da regole scritte a mano.**
+
+Gli assistenti di IA di oggi non vivono: leggono appunti. I loro pesi sono fissi, e quando sembrano ricordarsi di te è perché qualcuno ha passato loro un foglio di note prima della risposta. brAIn esplora l'alternativa su un PC da gioco, con una sola domanda come bussola: *come lo fa il cervello?*
 
 brAIn è un diario di ricerca aperto, non un prodotto. Tutti gli esperimenti di questa repository sono stati eseguiti su un solo PC da gioco (una RTX 4060 con 8 GB di VRAM, 16 GB di RAM) con piccoli modelli aperti (Qwen3-0.6B, Qwen3-1.7B, Qwen3.5-2B, Qwen3-4B a 4 bit). Ogni prova è descritta con la sua ipotesi, il protocollo, un criterio di successo fissato *prima* di lanciarla, il risultato e il suo significato. I fallimenti sono riportati con la stessa cura dei successi, perché gran parte di ciò che il progetto ha imparato viene da lì.
 
@@ -40,9 +42,18 @@ brAIn è un diario di ricerca aperto, non un prodotto. Tutti gli esperimenti di 
 | E5 | Si trova e si apre il "cassetto" giusto senza la data? | Indice per contenuto: episodio giusto 13/14 dentro una giornata, 14/26 al primo posto fra 291 episodi. **Sonno con indizi vari: fatti ricordati da 3/40 a 21/40** (replicato 48-73% su 3 giorni e 2 semi); con Qwen3.5-2B **40/40** | ✅ indice fuori dai pesi, completamento dentro |
 | E5 | La domanda contamina il ricordo richiamato? | **Ricostruzione cieca** (la domanda sceglie il cassetto ma non entra mai nel richiamo): ricordi contaminati **da 4/20 a 0/20**, fatti veri conservati (114/120) | ✅ richiamo pulito, ⚠️ la risposta finale accetta ancora qualche evento falso |
 | E5 | Il sistema sa dire "questo non è mai successo"? | Sei approcci (familiarità, controllo lessicale, NLI, giudici 1.7B/4B/8B, affinità) tutti a un'AUC ≤ 0,74, e i controlli mostrano che misurano soprattutto la plausibilità | ❌ problema aperto, documentato |
-| E6 | In un mondo simulato con regole nascoste, l'esperienza plasma il comportamento e generalizza? | Rivali senza modello linguistico: tabella Q sui nomi 0,62 sulle cose mai viste, lineare sui tratti 0,94. Lo stato di un 2B congelato generalizza solo per categoria (0,72). Un LoRA sugli esiti del 2B generalizza alcune regole alla perfezione (Brier 0,00) **a seconda degli strati in cui vive**, ma non ribalta un priore forte | ⚠️ promettente, 1 seme |
+| E6 | In un mondo simulato con regole nascoste, l'esperienza plasma il comportamento e generalizza? | Rivali senza modello linguistico: tabella Q sui nomi 0,62 sulle cose mai viste, lineare sui tratti 0,94; il solo evitamento conserva la paura per sempre. Lo stato di un 2B congelato generalizza solo per categoria (0,72). Induzione di regole via prompt: 0 regole vere su 4, e il priore del modello batte gli episodi nel prompt | ⚠️ il comportamento va imparato nei pesi |
+| E7 | Dove vive nella rete una regola imparata dagli esiti? | LoRA di rango 4 su una fascia di strati: **le regole sulla tinta si imparano esattamente solo negli strati alti, quelle sull'intensità solo nei bassi e medi (5 semi su 5)**. Un **arbitro** che pesa le fasce con il loro errore sugli episodi vissuti batte ogni scelta fissa (Brier 0,175 contro 0,234; controllo con errori rimescolati 0,290; 20 mondi) | ✅ la posizione conta, ⚠️ deboli regole composte e parafrasi |
+| E8 | Può imparare da immagini invece che da parole? | L'"occhio" DINOv2 non è il collo di bottiglia. Un **Sistema 1 "corpo a fungo"**, ispirato agli insetti, quasi dimezza l'errore in un mondo di somiglianze (0,132 contro 0,230 della sola frequenza); un **Sistema 2** a ipotesi aiuta sulle regole; un **arbitro COVIS** resta entro 0,01 dal sistema migliore in entrambi i mondi senza sapere in quale si trova. Trauma da un solo evento: nessun metodo lo impara | ✅ due sistemi + arbitro, ❌ paura da un solo evento |
 
-Ogni numero rimanda a un resoconto completo in [`docs/it/esperimenti/`](docs/it/esperimenti/), e ogni grafico viene rigenerato dai file dei risultati con [`scripts/make_figures.py`](scripts/make_figures.py).
+**Il punto aperto più importante, detto chiaramente:** in nessun esperimento l'apprendimento nei pesi ha ancora battuto il rivale serio più semplice, cioè lo stesso modello che legge i propri ricordi come testo e ci ragiona sopra (nell'E6 ha vinto il rivale, Brier 0,156 contro 0,179). Mostrare un caso in cui vincono i pesi, a parità di calcolo, è il prossimo traguardo.
+
+Ogni numero rimanda a un resoconto completo in [`docs/it/esperimenti/`](docs/it/esperimenti/), e ogni grafico viene rigenerato dai file dei risultati con [`scripts/make_figures.py`](scripts/make_figures.py) e [`scripts/make_svg_figures.py`](scripts/make_svg_figures.py).
+
+<p align="center">
+  <img src="docs/figures/e7_arbiter.svg" width="49%" alt="E7 arbitro">
+  <img src="docs/figures/e8_two_systems.svg" width="49%" alt="E8 due sistemi">
+</p>
 
 <p align="center">
   <img src="docs/figures/e2_order_accuracy.png" width="48%" alt="E2 ordine">
@@ -100,8 +111,12 @@ Il progetto completo, con la corrispondenza fra moduli e aree del cervello e le 
 | Completamento da indizio parziale (CA3) | Cassetti addestrati nel sonno con indizi parziali diversi | Provato (E5) |
 | Replay nel sonno | Rivivere la giornata in ordine, mescolata a materiale vecchio | Provato (E1, E2, E4) |
 | Controllo della fonte | La domanda sceglie il cassetto ma non entra nella ricostruzione; etichetta "vissuto" o "raccontato" | Provato (E5) |
-| Amigdala e striato (Sistema 1) | Testa di valore veloce e LoRA addestrato sugli esiti delle proprie scelte | In corso (E6) |
-| Corteccia prefrontale | Il modello base ragiona su ciò che viene richiamato | Modello base |
+| Amigdala e striato (Sistema 1) | "Corpo a fungo": codice sparso casuale, paura scritta in un'unica uscita dedicata, errore simile alla dopamina | Funziona in parte (E8): somiglianza sì, trauma da un solo evento no |
+| Sistema a regole prefrontale (Sistema 2) | Ipotesi semplici (1-2 caratteristiche) valutate sugli esiti | Funziona sulle caratteristiche vere; fallisce sugli assi percettivi mescolati (E8) |
+| Arbitraggio fra sistemi | Arbitro stile COVIS e arbitro sulle fasce di strati LoRA, guidati dall'errore di ciascuna parte | Provato (E7, E8) |
+| Neocorteccia (imparare dagli esiti) | Piccolo LoRA per fascia di strati su Qwen3.5-2B | Provato (E7): la posizione conta |
+| Corteccia visiva | DINOv2-small come occhio congelato | Provato (E8): sufficiente |
+| Corteccia prefrontale (linguaggio) | Il modello base ragiona su ciò che viene richiamato | Modello base |
 
 ---
 
@@ -117,6 +132,8 @@ Ogni esperimento ha una pagina con ipotesi, protocollo, criteri fissati prima, t
 | [E4 · Modi di dormire](docs/it/esperimenti/E4_modi_di_dormire.md) | Varianti del rivivere contro metodi della letteratura (MCT, PAM) | Qwen3-1.7B | ~10 h |
 | [E5 · Indice e cassetti episodici](docs/it/esperimenti/E5_indice_episodico.md) | Indice senza data, sonno con indizi vari, "non è successo", ricostruzione cieca | Qwen3-0.6B, Qwen3.5-2B, giudici fino a 8B | ~15 h |
 | [E6 · Imparare a comportarsi](docs/it/esperimenti/E6_mondo_e_rinforzo.md) | Mondo simulato con regole nascoste: l'esperienza plasma il comportamento e generalizza? | nessun LM, Qwen3.5-2B, Qwen3-4B | ~5 h + CPU |
+| [E7 · Fasce di strati e arbitro](docs/it/esperimenti/E7_fasce_e_arbitro.md) | Dove vive una regola imparata dagli esiti, e un arbitro può scegliere gli strati? | Qwen3.5-2B | ~12 h |
+| [E8 · Percezione](docs/it/esperimenti/E8_percezione.md) | Imparare da immagini: occhio DINOv2, Sistemi 1 e 2, arbitro COVIS | DINOv2-small | CPU |
 | [Progettati, non lanciati](docs/it/esperimenti/NON_FINITI.md) | Abitudini, quattro lobi della memoria, test di scala | - | - |
 
 <p align="center">
@@ -141,6 +158,8 @@ brAIn ha senso solo se batte qualcosa di ragionevole. I rivali usati finora:
 | **Tabella Q sui nomi, modello lineare sui tratti, oracolo** (senza LM) | E6 | 0,62 / 0,94 / 1,00 sulle cose mai viste |
 | **RAG e RAG con ragionamento, kNN, frequenza di base** | E6 | Il RAG con ragionamento ha battuto ogni braccio di induzione di ipotesi (Brier 0,144-0,213) |
 | **Modello di embedding come critico** (Qwen3-Embedding-0.6B) | E6 | Pari con il 2B congelato (0,73 contro 0,72 sulle parafrasi mai viste), meno paure sbagliate |
+| **Fasce fisse, tutti gli strati, media semplice** | E7 | 0,234 / 0,265 / 0,196 contro 0,175 dell'arbitro guidato dall'errore |
+| **Regressione logistica, k-NN, MLP, apprendista bayesiano ideale** | E8 | Il Sistema 1 a corpo di fungo è il migliore fra gli apprendisti generici; l'ideale (0,017 dopo 32 incontri) mostra quanto manca ancora |
 | **Profilo testuale riscritto ogni notte** | previsto | Secondo la letteratura il rivale più duro; non ancora provato |
 
 <p align="center">
@@ -159,13 +178,16 @@ Gran parte del valore di questo diario sta nei risultati negativi. L'elenco comp
 - **Una piccola chiave addestrata dentro il cassetto.** Diventa una password fragile; la chiave deve stare fuori dai pesi, come nella teoria dell'indicizzazione ippocampale (E5).
 - **Dire "non è mai successo".** Familiarità, copertura lessicale, NLI, giudici da 1.7B a 8B e affinità domanda-ricordo falliscono tutti, oppure si spiegano con la sola plausibilità della frase (E5). Il sonno stesso *provoca* i falsi "sì", perché la domanda contamina la ricostruzione (E4): da qui il principio della ricostruzione cieca.
 - **Indurre regole astratte con il prompt.** I modelli da 2B e 4B elencano casi singoli invece di regole, inventano attributi quando devono percepire, e in un mondo "speculare" seguono il loro priore ("acceso = pericoloso") invece delle prove nel prompt (E6).
+- **Un'affermazione troppo ottimistica.** Un primo LoRA sembrava ribaltare il priore del modello in un mondo "speculare" in 2 semi su 3. Un controllo rimescolato conservava 14 esiti su 16 e i risultati erano scelti fra le dosi migliori. Con controlli che rompono la regola su 5 semi nuovi l'affermazione non ha retto ed è stata ritirata (E7).
+- **Un ensemble di piccole reti come Sistema 1.** Fa quanto il suo controllo rimescolato: la paura sparsa nei pesi non funziona, quella in un'uscita dedicata sì (E8).
+- **Trauma da un solo evento.** Nessun apprendista impara una paura da un unico evento forte, cosa che l'amigdala fa con facilità (E8).
 - **Scorciatoia rifiutata.** Addestrare i cassetti a dire "no" avrebbe superato il test senza risolvere il problema, e non è stato fatto.
 
 ---
 
 ## Limiti
 
-- **Scala piccola.** 5-24 giornate sintetiche, fino a 291 episodi, 1-3 semi. Basta per orientare la ricerca, non per affermare un risultato in pubblico.
+- **Scala piccola.** 5-24 giornate sintetiche, fino a 291 episodi, da 3 a 20 semi, mondi sintetici. Basta per orientare la ricerca, non per affermare un risultato in pubblico.
 - **Dati sintetici.** I diari sono generati con argomenti ben separati; le conversazioni vere saranno più difficili. I diari sintetici sono in italiano.
 - **I modelli piccoli ragionano male.** Lo 0.6B conserva i ricordi ma spesso non li sa usare; per questo sono state introdotte regole di validità (per esempio i test sull'ordine solo con l'1.7B con ragionamento).
 - **Spazio per ricordo.** Un cassetto di rank 16 sul 2B occupa 42 MB su disco per circa 1 KB di testo. Su larga scala non è accettabile; ogni affermazione sulla scalabilità va prima misurata (test di scala progettato, non ancora lanciato).
@@ -187,7 +209,7 @@ pip install -r requirements.txt
 # E6 attività 1: mondo simulato + rivali senza LM; riproduce risultati_attivita1.json bit per bit
 cd experiments/e6_reinforcement_world && python rivali.py
 # Rigenera tutti i grafici
-cd ../.. && python scripts/make_figures.py
+cd ../.. && python scripts/make_figures.py && python scripts/make_svg_figures.py
 # Prova a secco di qualunque script GPU su un "Qwen3" minuscolo e casuale (nessun download)
 python tools/make_dummy_qwen.py models/
 ```
@@ -226,8 +248,11 @@ experiments/
   e4_relive_compare/
   e5_episodic_index/       diari sintetici, indice, cassetti, giudici, ricostruzione cieca
   e6_reinforcement_world/  mondi simulati, rivali, sonde, induzione di ipotesi, LoRA
+  e7_layer_arbiter/        LoRA per fascia di strati (5 semi), mondo generico, arbitro guidato dall'errore
+  e8_perception/           immagini sintetiche, occhio DINOv2, Sistemi 1 e 2, arbitro COVIS (CPU)
   unfinished/              progettati ma non lanciati: abitudini, lobi, test di scala
-scripts/make_figures.py
+scripts/make_figures.py     grafici PNG per E2-E6
+scripts/make_svg_figures.py grafici SVG per E7-E8 (nessuna libreria grafica necessaria)
 tools/                     modello minuscolo casuale per le prove a secco su CPU
 ```
 
@@ -264,16 +289,25 @@ Il giudizio onesto è una novità moderata, di combinazione e di applicazione, s
 
 ## Stato e prossimi passi
 
-**Stato (dicembre 2026).** Filone della memoria (E1-E5): consolidato in un progetto che funziona: cassetti per episodio, indice fuori dai pesi, sonno con indizi vari, ricostruzione cieca. Il "non è successo" resta un limite noto con modelli da 0,6-4B. Filone del comportamento (E6): è il lavoro attuale. L'obiettivo è che carattere, preferenze, avversioni e riflessi *non vengano scritti a mano* ma emergano da un rinforzo continuo, positivo e negativo, con un "Sistema 1" veloce imparato nei pesi e un sistema di ragionamento più lento che può correggerlo.
+**Stato (dicembre 2026).** Il **filone della memoria** (E1-E5) è consolidato: cassetti per episodio, indice fuori dai pesi, sonno a indizi vari, ricostruzione cieca; il "non è successo" resta un limite noto a 0,6-4B. Ha anche mostrato che i pesi sono un cattivo archivio di dettagli (42 MB di adattatore per circa 1 KB di testo), e questo ha spostato l'obiettivo. Ora il centro è il **filone del comportamento** (E6-E8): carattere, preferenze, avversioni e riflessi devono nascere dagli esiti positivi e negativi, con un Sistema 1 veloce, un sistema a ipotesi più lento e un arbitro fra i due.
 
-**Prossimi passi**
-1. Replicare il risultato del LoRA per fasce di strati (semi 2-3) e verificare se imparare dai propri esiti riesce a ribaltare un priore.
-2. Estinzione a due tracce e curiosità: una paura imparata dovrebbe svanire quando il pericolo scompare, cosa che il semplice evitamento non permette mai (E6, attività 1).
-3. Trovare dove i pesi battono il RAG e un profilo testuale notturno (prove di svalutazione e di doppia lesione).
-4. Test di scala: byte per ricordo contro testo compresso, con una soglia di 1 MB per ricordo, e ricordi "sepolti ma recuperabili".
+**Prossimi passi** (nessuno ancora avviato)
+1. Dimensioni percettive imparate senza esiti ("colore" e "taglia" come assi separati), per sbloccare il Sistema 2.
+2. Apprendimento proporzionale all'intensità dell'esito, per la paura da un solo evento e il gradiente di pericolo.
+3. Estinzione a due tracce e curiosità: una paura che si spegne in un contesto nuovo e torna in quello vecchio.
+4. **La prova decisiva:** pesi contro archivio RAG contro profilo testuale notturno, a parità di calcolo, su scelte fatte senza testo nel prompt, persistenza delle abitudini e costo in token.
+5. Vite simulate lunghe (60-100 giornate): due copie con storie diverse sviluppano caratteri diversi e stabili?
+6. Ricordi "sepolti ma recuperabili" sotto 1 MB, poi il rilascio per un workshop scientifico.
 
 ---
 
 ## Licenza
 
-MIT, vedi [`LICENSE`](LICENSE). I pesi dei modelli non sono inclusi e mantengono le loro licenze.
+Copyright (C) 2026 Riccardo Genco.
+
+- **Codice:** [GNU Affero General Public License v3.0 o successive](LICENSE) (AGPL-3.0-or-later). Puoi usarlo, studiarlo, modificarlo e condividerlo, conservando il copyright. Se lo distribuisci, o se fai usare in rete una versione modificata, devi pubblicare il codice completo con la stessa licenza.
+- **Documentazione, grafici e articoli:** [Creative Commons Attribuzione 4.0](LICENSE-DOCS) (CC BY 4.0).
+- **Licenze commerciali** a condizioni diverse (prodotti chiusi, servizi online), collaborazioni e sviluppi su misura: vedi [`COMMERCIAL.md`](COMMERCIAL.md).
+- **Contributi** accettati con un accordo di licenza del contributore: vedi [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+I pesi dei modelli non sono inclusi e mantengono le loro licenze (Qwen e DINOv2: Apache 2.0).
