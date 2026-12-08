@@ -12,7 +12,10 @@ Each folder holds the scripts exactly as they were run, plus the raw results (JS
 | `e6_reinforcement_world/` | [E6](../docs/experiments/E6_reinforcement_world.md) | `rivali.py` (CPU), `attivita2*.py`, `ipotesi.py`, `ipotesi2.py`, `gabbie.py`, `lora_mondo3.py` |
 | `e7_layer_arbiter/` | [E7](../docs/experiments/E7_layer_bands_and_arbiter.md) | `lora_mondo3_v2.py`, `lora_mondo4.py` (need `PYTHONPATH=experiments/e6_reinforcement_world`) |
 | `e8_perception/` | [E8](../docs/experiments/E8_perception.md) | `banca.py`, `tara.py`, `p1.py`, `p2.py` (CPU) |
-| `e9_body/` | [E9](../docs/experiments/E9_body.md) | `c1.py`, `analizza.py` (CPU, needs `gymnasium` and `minigrid`) |
+| `e8_perception/` (E10 step A) | [E10](../docs/experiments/E10_meaning_across_forms.md) | `hub.py prepara/esegui`, `q35.py` (CPU) |
+| `e7_layer_arbiter/` (E10 step B) | [E10](../docs/experiments/E10_meaning_across_forms.md) | `sonno_riform.py` (GPU; same `PYTHONPATH` as E7) |
+| `e9_body/` | [E9](../docs/experiments/E9_body.md) | `c1.py` (rounds 1-8, arms chosen with `AGENTI`/`MONDI`, DINO codes with `DINO_NPZ`), `c7/viste.py`, `c7/dino_viste.py`, `c9/vita.py`, `c9/lancia.py`, `analizza.py` (CPU, needs `gymnasium` and `minigrid`) |
+| `../brain_v0/` | [E11](../docs/experiments/E11_taste_overnight.md), [prototype](../docs/SYSTEM_V0.md) | `b6/passo0.py`, `b6/prova_b6.py`, `b6/comuni_b6.py`, `prova_b5.py` (GPU); `server.py`, `notte.py` |
 | `unfinished/` | [Designed, not run](../docs/experiments/UNFINISHED.md) | - |
 
 Run scripts from the repository root, or set `BRAIN_DIR` to it. Models are read from `models/` (override with `BRAIN_MODELLI` for the Qwen3 folder and `BRAIN_2B` for Qwen3.5-2B). Logs go to `experiments/logs/` (not versioned). `brain_log.py` is the small shared logging helper.
@@ -35,6 +38,11 @@ The code and the synthetic data are in Italian. The words that matter:
 | diario | diary | scena | scene |
 | domande | questions | risposte | answers |
 | giudice | judge | mai accaduto | never happened |
+| fungo | mushroom body | ippocampo (ippo) | hippocampus |
+| tocco (TOCCO) | touched cell | arbitro (ARB) | arbiter |
+| sepolti / riesumati | buried / exhumed | sensazioni | sensations (valence) |
+| notte / pesi | night / weights | gusto | taste |
+| riformulazioni (RIFORM) | reformulations | terrario | terrarium |
 | vere / vicine | true / near (decoy) | parafrasi | paraphrase |
 | mondo | world | rivali | rivals |
 | esito / esiti | outcome(s) | paura | fear |
@@ -45,4 +53,4 @@ The code and the synthetic data are in Italian. The words that matter:
 
 Folder names inside experiments also keep their original Italian (`risultati_*`, `indice/`, `diario2/`, `banche/`).
 
-Note: one character name in synthetic diary T was changed for this publication.
+Note: one character name in synthetic diary T was changed for this publication, and in the prototype's prompts the user's name was replaced by a neutral word ("l'utente", the user).

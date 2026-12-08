@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Copyright (C) 2026 Riccardo Genco
-"""SVG figures for E7 and E8 (no plotting library needed). Run: python scripts/make_svg_figures.py"""
+"""SVG figures for E7-E11 (no plotting library needed). Run: python scripts/make_svg_figures.py"""
 import os, math
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT=os.path.join(ROOT,"docs","figures")
@@ -115,9 +115,6 @@ def fig_two_systems():
       "Brier score after 8 encounters, 20 seeds, DINOv2 perception. Lower is better.",rows,0.28,f3,
       note="Source: experiments/e8_perception/ris2/grezzi_p2.json. The arbiter does not know which world it is in.")
 
-if __name__=="__main__":
-    os.makedirs(OUT,exist_ok=True)
-    fig_layers(); fig_arbiter(); fig_ideal(); fig_two_systems(); print("ok")
 
 def fig_body():
     # Values from docs/experiments/E9_body.md (raw data in experiments/e9_body/ris/).
@@ -129,5 +126,67 @@ def fig_body():
       "MiniGrid LavaGap, 10 seeds, 50,000 steps. Share of greedy episodes that reach the goal (higher is better).",
       rows,100,pct,note="*Exploratory arm, added after seeing the first results (not pre-registered).")
 
+def _means(fn):
+    m=collections.defaultdict(list)
+    for l in open(os.path.join(EXP,"e9_body","ris",fn),encoding="utf-8-sig"):
+        r=json.loads(l); m[(r["agente"],r["mondo"])].append(r["succ"])
+    return {k:100*statistics.mean(v) for k,v in m.items()}
+
+def fig_rounds():
+    c4,c7,c8=_means("grezzi_c4.jsonl"),_means("grezzi_c7.jsonl"),_means("grezzi_c8.jsonl")
+    pct=lambda v:f"{round(v)}%"
+    R=lambda lab,d,a,c:(lab,[d[(a,"E2")],d[(a,"E1")]],[c,LIGHTB if c==BLUE else GRAY if c==GRAY else "#f9c4a5"])
+    rows=[R("Symbols: mushroom body",c4,"FUNGO_NODOL",GRAY),R("Symbols: episodic control",c4,"EC",GRAY),
+          R("Symbols: arbiter (C4)",c4,"ARB",BLUE),R("DINO eye: episodic control",c7,"EC_DINO",GRAY),
+          R("DINO eye: arbiter (C7)",c7,"ARB_DINO",ORANGE),R("DINO + direction: episodic",c8,"EC_DINO_DIR",GRAY),
+          R("DINO + direction: arbiter (C8)",c8,"ARB_DINO_DIR",BLUE)]
+    rows=[(l,v,[c[0],c[0]]) for l,v,c in rows]
+    hbars("e9_rounds.svg","Hippocampus acts, mushroom body learns: the arbiter beats both",
+      "Greedy success, 10 seeds. Upper bar: lava world (E2). Lower bar: empty room (E1).",rows,100,pct,labelw=230,
+      note="Source: experiments/e9_body/ris/grezzi_c4, c7, c8.jsonl. Without a sense of direction the DINO arbiter fails the empty room (C7).")
+
+def fig_life():
+    m=collections.defaultdict(lambda:collections.defaultdict(list))
+    for l in open(os.path.join(EXP,"e9_body","c9","ris","vite.jsonl"),encoding="utf-8-sig"):
+        r=json.loads(l)
+        for g in r["giorni"]: m[r["braccio"]][g["giorno"]].append(g["E2"])
+    W,H=760,330; x0,y0,pw,ph=70,80,640,190
+    b=head("One life: ten days and nights, memory budget 200","Success on waking in the lava world (E2), mean of 10 seeds. Odd days in E2, even days in the empty room.")
+    for t in range(5):
+        y=y0+ph-ph*t/4; b+=f"<line x1='{x0}' y1='{y}' x2='{x0+pw}' y2='{y}' stroke='{GRID}'/>"+text(x0-8,y+4,f"{t*25}%",11,INK2,"end")
+    for d in range(1,11):
+        x=x0+pw*(d-1)/9; b+=text(x,y0+ph+18,f"day {d}",11,INK2,"middle")
+    arms=[("ILLIMITATO","unlimited memory",GRAY,"0"),("IMPORTANZA","burial by importance",BLUE,"0"),("CASO","burial at random",ORANGE,"5,4")]
+    lx=x0
+    for k,(a,lab,c,dash) in enumerate(arms):
+        pts=[(x0+pw*(d-1)/9, y0+ph-ph*statistics.mean(m[a][d])) for d in sorted(m[a])]
+        b+=f"<polyline points='{' '.join(f'{x:.1f},{y:.1f}' for x,y in pts)}' fill='none' stroke='{c}' stroke-width='2.5' stroke-dasharray='{dash}'/>"
+        b+="".join(f"<circle cx='{x:.1f}' cy='{y:.1f}' r='3' fill='{c}'/>" for x,y in pts)
+        b+=f"<line x1='{lx}' y1='{H-20}' x2='{lx+22}' y2='{H-20}' stroke='{c}' stroke-width='2.5' stroke-dasharray='{dash}'/>"+text(lx+28,H-16,lab,12,INK2); lx+=28+len(lab)*7+30
+    b+=f"<line x1='{x0}' y1='{y0+ph}' x2='{x0+pw}' y2='{y0+ph}' stroke='{AX}'/>"
+    open(os.path.join(OUT,"e9_life.svg"),"w").write(svg(W,H,b,"One life"))
+
+def fig_reform():
+    # Values from docs/experiments/E10_meaning_across_forms.md (step B run log; raw file not versioned).
+    rows=[("No sleep (base)",[0.298,0.304],[GRAY,GRAY]),("Sleep, same text x3",[0.428,0.209],[ORANGE,ORANGE]),
+          ("Sleep, reordered sentences",[0.304,0.145],[GRAY,GRAY]),("Sleep, model reformulations",[0.353,0.115],[BLUE,BLUE])]
+    hbars("e10_reform_sleep.svg","Sleep in several forms does not teach meaning",
+      "Brier on probes (lower is better). Upper bar: unseen paraphrases (10 worlds). Lower bar: fixed words (5 worlds).",
+      rows,0.5,lambda v:f"{v:.3f}",labelw=230,note="Qwen3.5-2B, rank-4 LoRA, same number of texts and steps in every arm.")
+
+def fig_taste():
+    # Values from docs/experiments/E11_taste_overnight.md. Pairs (lo,hi) are the two seeds.
+    pct=lambda v:f"{round(100*v)}%"
+    rows=[("Base model",[0.20,0.125],[GRAY,GRAY]),("Best generic style prompt",[0.025,0.0],[GRAY,GRAY]),
+          ("Written profile in the prompt",[(0.15,0.725),(0.125,0.20)],[ORANGE,ORANGE]),
+          ("RAG of rated replies",[(0.0,0.075),(0.15,0.20)],[ORANGE,ORANGE]),
+          ("Night LoRA, empty prompt",[(0.875,0.925),0.775],[BLUE,BLUE]),
+          ("Oracle: rule in the prompt",[1.0,0.90],[GRAY,GRAY])]
+    hbars("e11_taste.svg","A taste learned overnight in the weights beats text rivals",
+      "Replies matching the user's taste on 40 unseen topics. Upper bar: clean context. Lower bar: ~3k tokens of other talk.",
+      rows,1.0,pct,labelw=230,note="Qwen3.5-2B, KTO night with a KL anchor, 4.72 MB LoRA. Light segment: range over 2 seeds.")
+
 if __name__=="__main__":
-    fig_body()
+    os.makedirs(OUT,exist_ok=True)
+    fig_layers(); fig_arbiter(); fig_ideal(); fig_two_systems(); fig_body()
+    fig_rounds(); fig_life(); fig_reform(); fig_taste(); print("ok")

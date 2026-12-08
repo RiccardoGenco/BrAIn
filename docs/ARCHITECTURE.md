@@ -29,7 +29,9 @@ Three scientific anchors:
 | Sleep replay | Moves episodes to cortex, interleaved with old ones | **Consolidator** | Relive the day in order inside the thinking, with explicit comparison and paraphrases; generic rehearsal against forgetting | E2, E4: order 54% → 79-100% |
 | Source monitoring (prefrontal) | Recall before judging; lived vs heard | **Blind reconstruction + source tag** | The question selects the drawer but never enters reconstruction; only "lived" episodes are consolidated | E5: contamination 4/20 → 0/20 |
 | Shelf (raw memory) | - | **Text archive** | The original text is always kept; a pruned drawer can be rebuilt from it | E3: 0.86 recall from shelf |
-| Amygdala, striatum, dopamine | Fast valence, cue → outcome, reward prediction error | **System 1** | Value head on frozen states + small LoRA trained on its own outcomes; replay prioritised by surprise (|RPE|) | E6: in progress |
+| Amygdala, striatum, dopamine | Fast valence, cue → outcome, reward prediction error | **System 1** | "Mushroom body": sparse random code over the eye, SARSA(λ) values, fear in a dedicated output bound to the touched object | E8, E9: learns by similarity and acts; fear on the whole scene becomes a phobia |
+| Hippocampus (acting) | Memory-guided behaviour before habits form | **Episodic control + arbiter** | Best return per situation, keyed on view + head direction; acts when it knows the situation, otherwise the mushroom body acts | E9: 1.00 vs 0.89 alone, also on DINOv2 pixels |
+| Implicit memory in cortex | Preferences and habits without recollection | **Preference night** | KTO on the model's own rated replies, KL anchor to the base, 4.7 MB LoRA on upper MLPs, rollback on drift | E11: 0.88-0.93 vs ≤ 0.73 for text rivals |
 | Prefrontal cortex | Deliberate reasoning, correction of instinct | **Cortex** | The base LM with thinking, reading the recalled memory and System 1's first reaction | - |
 | Working memory | Few active items | **Workspace** | The prompt, with a fixed small budget | - |
 | Default mode network | Self-model | **Identity** | Planned: an identity core and a first-person diary written at each sleep | not built |
@@ -53,7 +55,7 @@ Three scientific anchors:
 - **RAM:** the index (a million episodes ≈ 2 GB).
 - **SSD:** the drawers, loaded one at a time in milliseconds. Today 20-42 MB each (rank 16); the target is ≤ 1 MB with lower rank and fewer layers.
 - **Shelf:** raw text, always.
-- **Buried memories (planned):** unused memories reduced to gist + key, with the full text compressed on disk; "exhumable" on demand, and relearned faster than new ones (the *savings* effect).
+- **Buried memories:** unused memories reduced to gist + key, with the full text compressed on disk, and exhumed when their scene or a strong cue returns. Tested in the 10-day body life (E9: budget 200 of ~710 memories, no loss of behaviour, 3.4 KB per episode) and used in the prototype ([`SYSTEM_V0.md`](SYSTEM_V0.md)). Choosing *what* to bury by importance gave no gain over random burial at that scale.
 
 Hard constraint: brAIn exists to beat retrieval in some contexts. A design that stores 42 MB of weights for 1 KB of text does not, so size at scale must be measured before any scalability claim (see the scale test in [`experiments/UNFINISHED.md`](experiments/UNFINISHED.md)).
 
@@ -77,9 +79,14 @@ Hard constraint: brAIn exists to beat retrieval in some contexts. A design that 
 | A yes/no judge for "never happened" | Measures plausibility or familiarity, not truth | E5 |
 | Prompted rule induction with 2-4B models | Lists cases, invents attributes, priors win | E6 |
 | Training drawers to answer "no" | Rejected on principle: a benchmark shortcut | E5 |
+| Hippocampus as a reward bonus for the striatum; habit by watching or by sleep replay of successes | Misleads or does not transfer; three attempts | E9 |
+| A Hebbian concept hub over frozen encoders | No better than a linear map on the same pairs | E10 |
+| Sleep with the model's own reformulations to learn meaning | No gain over no sleep on unseen paraphrases | E10 |
+| Supervised fine-tuning on liked replies | Learns the form, collapses the model | E11 |
 
 ## Where it is going
-1. **Behaviour from experience** (current focus): System 1 value head and outcome-driven LoRA, two-trace extinction with curiosity, character over a long simulated life, stress tests for dysfunctional drift.
-2. **Scale and burial:** ≤ 1 MB per memory, buried but recoverable memories, compaction of the index under a fixed budget, priority that rises with use.
-3. **Full loop:** a complete day → night cycle with real conversations instead of synthetic diaries.
-4. **Identity and dreams:** a stable self-model; a sleep phase that generates hypothetical scenarios, tagged as dreamed and never consolidated as fact.
+1. **Behaviour from experience** (current focus): the preference night of E11 on harder, multiple and real tastes; System 1 acting in a sandboxed browser (the terrarium); fear bound to the touched object in a learned way; character over a long simulated life, with stress tests for dysfunctional drift.
+2. **Meaning across forms:** still open after E10; candidates are consolidating a concept label instead of raw text, or leaving meaning to explicit reasoning.
+3. **Scale:** ≤ 1 MB per memory, compaction of the index under a fixed budget, priority that rises with use.
+4. **Full loop:** a first day → night prototype runs on one PC ([`SYSTEM_V0.md`](SYSTEM_V0.md)); it now needs evaluation with real conversations.
+5. **Identity and dreams:** a stable self-model; a sleep phase that generates hypothetical scenarios, tagged as dreamed and never consolidated as fact.

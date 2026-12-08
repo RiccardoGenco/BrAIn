@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Copyright (C) 2026 Riccardo Genco
-"""Mondo 4 (2/12, dopo il concilio 8): mondo GENERICO, non legato a colori o animali.
+"""Mondo 4 (2/12, dopo la revisione di progetto 8): mondo GENERICO, non legato a colori o animali.
 
 Ogni episodio e' una SCENA con 5 dimensioni di stimolo di natura diversa:
   luogo (dove), oggetto (cosa c'e'), suono (incluso l'ASSENZA di suono), persone (QUANTITA': 0,1,2,4; nuovo 3),
@@ -12,7 +12,7 @@ Regola nascosta per mondo, di FORMA diversa (scelta dal tipo, parametri a caso d
   singolo (d = v; puo' essere l'assenza di suono), soglia (persone >= k: le sonde con 3 persone, mai viste, la mettono alla
   prova), congiunzione (d1 = v1 e d2 = v2), eccezione (d1 = v1 tranne quando d2 = v2), ordine (porta prima della luce o viceversa).
 
-FORMA DELLO STIMOLO (critica concilio 8: parola fissa contro significato): per ogni mondo ogni dimensione e' espressa
+FORMA DELLO STIMOLO (critica della revisione 8: parola fissa contro significato): per ogni mondo ogni dimensione e' espressa
   "parola" (stessa parola negli episodi e nelle sonde) oppure "parafrasi" (episodi con 2 parafrasi, sonde con una parafrasi
   TENUTA DA PARTE). Le dimensioni della regola sono "parola" nei semi pari e "parafrasi" nei dispari (disegno bilanciato);
   le altre a caso. Cosi' "dove si scrive il ricordo" si confronta fra parola e significato a parita' di regola.

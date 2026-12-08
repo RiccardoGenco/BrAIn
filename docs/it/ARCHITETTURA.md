@@ -29,7 +29,9 @@ Tre riferimenti scientifici:
 | Replay nel sonno | Sposta gli episodi nella corteccia, mescolati ai vecchi | **Consolidatore** | Rivivere la giornata in ordine dentro il ragionamento, con confronto esplicito e parafrasi; ripasso generico contro l'oblio | E2, E4: ordine da 54% a 79-100% |
 | Controllo della fonte (prefrontale) | Ricordare prima di giudicare; vissuto o sentito dire | **Ricostruzione cieca + etichetta della fonte** | La domanda sceglie il cassetto ma non entra mai nella ricostruzione; si consolidano solo gli episodi "vissuti" | E5: contaminazione da 4/20 a 0/20 |
 | Scaffale (ricordo grezzo) | - | **Archivio di testo** | Il testo originale si tiene sempre; un cassetto potato si può ricostruire da lì | E3: 0,86 di racconto dallo scaffale |
-| Amigdala, striato, dopamina | Valenza veloce, indizio → esito, errore di previsione della ricompensa | **Sistema 1** | Testa di valore sugli stati congelati + piccolo LoRA addestrato sui propri esiti; ripasso ordinato per sorpresa (|RPE|) | E6: in corso |
+| Amigdala, striato, dopamina | Valenza veloce, indizio → esito, errore di previsione della ricompensa | **Sistema 1** | "Corpo a fungo": codice sparso casuale sopra l'occhio, valori SARSA(λ), paura in un'uscita dedicata legata all'oggetto toccato | E8, E9: impara per somiglianza e agisce; la paura su tutta la scena diventa fobia |
+| Ippocampo (che agisce) | Comportamento guidato dalla memoria prima che nascano le abitudini | **Memoria episodica + arbitro** | Miglior esito per situazione, con chiave vista + direzione della testa; agisce quando conosce la situazione, altrimenti agisce il corpo a fungo | E9: 1,00 contro 0,89 da sola, anche sui pixel di DINOv2 |
+| Memoria implicita nella corteccia | Preferenze e abitudini senza ricordo esplicito | **Notte delle preferenze** | KTO sulle risposte votate del modello stesso, ancora KL al base, LoRA da 4,7 MB sugli MLP alti, rollback se deriva | E11: 0,88-0,93 contro ≤ 0,73 dei rivali testuali |
 | Corteccia prefrontale | Ragionamento deliberato, correzione dell'istinto | **Corteccia** | Il modello base con il ragionamento, che legge il ricordo richiamato e la prima reazione del Sistema 1 | - |
 | Memoria di lavoro | Pochi elementi attivi | **Lavagna** | Il prompt, con un budget piccolo e fisso | - |
 | Rete di default | Modello di sé | **Identità** | Previsto: un nucleo di identità e un diario in prima persona scritto a ogni sonno | non costruito |
@@ -53,7 +55,7 @@ Tre riferimenti scientifici:
 - **RAM:** l'indice (un milione di episodi ≈ 2 GB).
 - **SSD:** i cassetti, caricati uno alla volta in millisecondi. Oggi 20-42 MB l'uno (rank 16); l'obiettivo è ≤ 1 MB con rank più basso e meno strati.
 - **Scaffale:** il testo grezzo, sempre.
-- **Ricordi sepolti (previsto):** i ricordi non usati ridotti a succo + chiave, con il testo completo compresso su disco; "riesumabili" quando servono, e reimparati più in fretta di quelli nuovi (l'effetto *risparmio*).
+- **Ricordi sepolti:** i ricordi non usati ridotti a succo + chiave, con il testo completo compresso su disco, e riesumati quando tornano la loro scena o un indizio forte. Provati nella vita di 10 giorni del corpo (E9: budget di 200 ricordi su ~710, nessuna perdita di comportamento, 3,4 KB per episodio) e usati nel prototipo ([`SISTEMA_V0.md`](SISTEMA_V0.md)). Scegliere *cosa* seppellire per importanza non ha dato vantaggi sulla sepoltura a caso a quella scala.
 
 Vincolo duro: brAIn esiste per battere la ricerca in archivio in alcuni contesti. Un progetto che conserva 42 MB di pesi per 1 KB di testo non ci riesce, quindi lo spazio su larga scala va misurato prima di qualsiasi affermazione sulla scalabilità (vedi il test di scala in [`esperimenti/NON_FINITI.md`](esperimenti/NON_FINITI.md)).
 
@@ -77,9 +79,14 @@ Vincolo duro: brAIn esiste per battere la ricerca in archivio in alcuni contesti
 | Un giudice sì/no per il "non è successo" | Misura plausibilità o familiarità, non la verità | E5 |
 | Induzione di regole via prompt con modelli da 2-4B | Elenca casi, inventa attributi, vincono i priori | E6 |
 | Addestrare i cassetti a rispondere "no" | Rifiutato per principio: è una scorciatoia sul test | E5 |
+| L'ippocampo come premio per lo striato; abitudine guardando o rivivendo i successi nel sonno | Inganna o non si trasferisce; tre tentativi | E9 |
+| Un hub hebbiano dei concetti sopra encoder congelati | Non meglio di una mappa lineare con le stesse coppie | E10 |
+| Sonno con le riformulazioni del modello per imparare il significato | Nessun guadagno sul modello senza sonno sulle parafrasi mai viste | E10 |
+| Fine-tuning supervisionato sulle risposte piaciute | Impara la forma, fa collassare il modello | E11 |
 
 ## Dove va il progetto
-1. **Comportamento dall'esperienza** (il lavoro attuale): testa di valore del Sistema 1 e LoRA guidato dagli esiti, estinzione a due tracce con curiosità, carattere in una lunga vita simulata, prove di stress contro derive disfunzionali.
-2. **Scala e sepoltura:** ≤ 1 MB per ricordo, ricordi sepolti ma recuperabili, compattazione dell'indice con un budget fisso, priorità che sale con l'uso.
-3. **Ciclo completo:** un giorno → notte intero con conversazioni vere invece dei diari sintetici.
-4. **Identità e sogni:** un modello di sé stabile; una fase di sonno che genera scenari ipotetici, marcati come sognati e mai consolidati come fatti.
+1. **Comportamento dall'esperienza** (il lavoro attuale): la notte delle preferenze dell'E11 su gusti più difficili, multipli e veri; il Sistema 1 che agisce in un browser isolato (il terrario); la paura legata in modo appreso all'oggetto toccato; il carattere in una lunga vita simulata, con prove di stress contro derive disfunzionali.
+2. **Il significato tra le forme:** ancora aperto dopo l'E10; le candidate sono consolidare un'etichetta di concetto invece del testo grezzo, o lasciare il significato al ragionamento esplicito.
+3. **Scala:** ≤ 1 MB per ricordo, compattazione dell'indice con un budget fisso, priorità che sale con l'uso.
+4. **Ciclo completo:** un primo prototipo giorno → notte gira su un PC ([`SISTEMA_V0.md`](SISTEMA_V0.md)); ora va valutato con conversazioni vere.
+5. **Identità e sogni:** un modello di sé stabile; una fase di sonno che genera scenari ipotetici, marcati come sognati e mai consolidati come fatti.

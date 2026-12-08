@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Copyright (C) 2026 Riccardo Genco
-"""Fase 0 del test di scala (revisione di progetto/12/2026, PROTOCOLLO_SCALA.md sez. 0): cassetti contro testo.
+"""Fase 0 del test di scala (revisione di progetto del 1/12/2026, PROTOCOLLO_SCALA.md sez. 0): cassetti contro testo.
 
 Bersagli: i 14 episodi non di routine dei giorni 9 e 10 (diario V), 44 fatti, una domanda per fatto (DOMANDE sotto,
 scritte a mano PRIMA di ogni prova, con le parole d'oro che la risposta deve contenere).

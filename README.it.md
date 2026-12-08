@@ -45,11 +45,18 @@ brAIn è un diario di ricerca aperto, non un prodotto. Tutti gli esperimenti di 
 | E6 | In un mondo simulato con regole nascoste, l'esperienza plasma il comportamento e generalizza? | Rivali senza modello linguistico: tabella Q sui nomi 0,62 sulle cose mai viste, lineare sui tratti 0,94; il solo evitamento conserva la paura per sempre. Lo stato di un 2B congelato generalizza solo per categoria (0,72). Induzione di regole via prompt: 0 regole vere su 4, e il priore del modello batte gli episodi nel prompt | ⚠️ il comportamento va imparato nei pesi |
 | E7 | Dove vive nella rete una regola imparata dagli esiti? | LoRA di rango 4 su una fascia di strati: **le regole sulla tinta si imparano esattamente solo negli strati alti, quelle sull'intensità solo nei bassi e medi (5 semi su 5)**. Un **arbitro** che pesa le fasce con il loro errore sugli episodi vissuti batte ogni scelta fissa (Brier 0,175 contro 0,234; controllo con errori rimescolati 0,290; 20 mondi) | ✅ la posizione conta, ⚠️ deboli regole composte e parafrasi |
 | E8 | Può imparare da immagini invece che da parole? | L'"occhio" DINOv2 non è il collo di bottiglia. Un **Sistema 1 "corpo a fungo"**, ispirato agli insetti, quasi dimezza l'errore in un mondo di somiglianze (0,132 contro 0,230 della sola frequenza); un **Sistema 2** a ipotesi aiuta sulle regole; un **arbitro COVIS** resta entro 0,01 dal sistema migliore in entrambi i mondi senza sapere in quale si trova. Osservando soltanto, nessun metodo impara la paura da un solo evento | ✅ due sistemi + arbitro |
-| E9 | Cosa succede quando agisce, con un corpo che prova dolore? | In un mondo MiniGrid con la lava il corpo a fungo diventa una politica (100% nel mondo vuoto). **La paura da un solo evento si impara, ma diventa una fobia**: niente più morti nella lava, ma 0% di successo. Estinzione e segnale di sicurezza da soli non la curano; legare la paura a ciò che l'azione tocca quasi sì (0,53, lava -77%, esplorativo). **La memoria episodica, un ippocampo, è la migliore (0,89)** | ⚠️ la paura deve discriminare |
+| E9 | Cosa succede quando agisce, con un corpo che prova dolore? | In un mondo MiniGrid con la lava **la paura da un solo evento legata a tutta la scena diventa una fobia** (0% di successo); legata a ciò che l'azione tocca quasi funziona. **L'ippocampo agisce, il corpo a fungo impara, un arbitro sceglie: 100% su tutti i 10 semi** contro l'89% della memoria episodica da sola, anche sui pixel di DINOv2 quando l'ippocampo sa da che parte è girato. Una vita di 10 giorni con notti, diario SQLite e sepoltura dei ricordi conserva il comportamento con 3,4 KB per episodio. Il passaggio dell'abitudine al fungo è fallito tre volte | ✅ Sistema 1 per un corpo, ❌ passaggio all'abitudine |
+| E10 | Si può separare il significato dalla forma (parafrasi, parole ↔ immagini)? | Un hub hebbiano dei concetti sopra encoder congelati non batte una mappa lineare con le stesse coppie (AUC 0,61 contro 0,74). Sonno che rivive ogni episodio nelle riformulazioni del modello stesso: **nessun braccio con sonno batte il modello senza sonno sulle parafrasi mai viste** (0,353 contro 0,298); la ripetizione identica peggiora (0,428) | ❌ il significato non si impara così |
+| E11 | I pesi possono imparare un *comportamento* dai 👍/👎 meglio di un modello che legge appunti? | L'addestramento supervisionato sulle risposte piaciute fa collassare il modello (B5). **Una notte KTO con ancora KL (LoRA da 4,7 MB) arriva a 0,88-0,93 su 40 argomenti mai visti con il prompt vuoto, contro 0,15-0,73 del profilo scritto ogni notte, 0-0,08 del RAG e 0,20 del base; con 3k token di altra conversazione 0,78 contro ≤ 0,20** (2 semi, utente simulato) | ✅ primo caso in cui i pesi battono il testo |
 
-**Il punto aperto più importante, detto chiaramente:** in nessun esperimento l'apprendimento nei pesi ha ancora battuto il rivale serio più semplice, cioè lo stesso modello che legge i propri ricordi come testo e ci ragiona sopra (nell'E6 ha vinto il rivale, Brier 0,156 contro 0,179). Mostrare un caso in cui vincono i pesi, a parità di calcolo, è il prossimo traguardo.
+**La domanda centrale, detta chiaramente:** fino all'E10 l'apprendimento nei pesi non aveva mai battuto il rivale serio più semplice, cioè lo stesso modello che legge i propri ricordi come testo (nell'E6 ha vinto il rivale, Brier 0,156 contro 0,179). **L'E11 è il primo caso in cui succede:** un gusto imparato di notte dai 👍/👎 regge con il prompt vuoto e in una conversazione lunga, dove il profilo scritto e il RAG falliscono. Le prove sono ancora piccole (2 semi, 40 prompt di test, un solo gusto semplice, un utente simulato), e per i fatti e per il significato tra parafrasi il testo resta migliore.
 
 Ogni numero rimanda a un resoconto completo in [`docs/it/esperimenti/`](docs/it/esperimenti/), e ogni grafico viene rigenerato dai file dei risultati con [`scripts/make_figures.py`](scripts/make_figures.py) e [`scripts/make_svg_figures.py`](scripts/make_svg_figures.py).
+
+<p align="center">
+  <img src="docs/figures/e11_taste.svg" width="49%" alt="E11 gusto imparato di notte">
+  <img src="docs/figures/e9_rounds.svg" width="49%" alt="E9 ippocampo e corpo a fungo con un arbitro">
+</p>
 
 <p align="center">
   <img src="docs/figures/e7_arbiter.svg" width="49%" alt="E7 arbitro">
@@ -112,8 +119,9 @@ Il progetto completo, con la corrispondenza fra moduli e aree del cervello e le 
 | Completamento da indizio parziale (CA3) | Cassetti addestrati nel sonno con indizi parziali diversi | Provato (E5) |
 | Replay nel sonno | Rivivere la giornata in ordine, mescolata a materiale vecchio | Provato (E1, E2, E4) |
 | Controllo della fonte | La domanda sceglie il cassetto ma non entra nella ricostruzione; etichetta "vissuto" o "raccontato" | Provato (E5) |
-| Amigdala e striato (Sistema 1) | "Corpo a fungo": codice sparso casuale, paura scritta in un'unica uscita dedicata, errore simile alla dopamina; diventa una politica quando agisce | Funziona in parte (E8, E9): impara per somiglianza e agisce, ma la paura da un solo evento diventa fobia |
-| Ippocampo (imparare ad agire in fretta) | Memoria episodica: il miglior esito ricordato per ogni situazione | Il miglior agente nel corpo (E9, 0,89) |
+| Amigdala e striato (Sistema 1) | "Corpo a fungo": codice sparso casuale, paura scritta in un'unica uscita dedicata, errore simile alla dopamina; diventa una politica quando agisce | Funziona in parte (E8, E9): impara per somiglianza e agisce; la paura da un solo evento va legata all'oggetto toccato, altrimenti diventa fobia |
+| Ippocampo (imparare ad agire in fretta) | Memoria episodica con chiave vista + direzione della testa; agisce per prima, un arbitro passa la mano al corpo a fungo nelle situazioni nuove | Funziona (E9): 100% con l'arbitro, sui simboli e sui pixel di DINOv2 |
+| Preferenza implicita (corteccia) | Una LoRA da 4,7 MB addestrata ogni notte con KTO sulle risposte votate del modello stesso, ancorata al base con la KL | Funziona (E11) su un gusto simulato; collegata al prototipo |
 | Sistema a regole prefrontale (Sistema 2) | Ipotesi semplici (1-2 caratteristiche) valutate sugli esiti | Funziona sulle caratteristiche vere; fallisce sugli assi percettivi mescolati (E8) |
 | Arbitraggio fra sistemi | Arbitro stile COVIS e arbitro sulle fasce di strati LoRA, guidati dall'errore di ciascuna parte | Provato (E7, E8) |
 | Neocorteccia (imparare dagli esiti) | Piccolo LoRA per fascia di strati su Qwen3.5-2B | Provato (E7): la posizione conta |
@@ -136,7 +144,10 @@ Ogni esperimento ha una pagina con ipotesi, protocollo, criteri fissati prima, t
 | [E6 · Imparare a comportarsi](docs/it/esperimenti/E6_mondo_e_rinforzo.md) | Mondo simulato con regole nascoste: l'esperienza plasma il comportamento e generalizza? | nessun LM, Qwen3.5-2B, Qwen3-4B | ~5 h + CPU |
 | [E7 · Fasce di strati e arbitro](docs/it/esperimenti/E7_fasce_e_arbitro.md) | Dove vive una regola imparata dagli esiti, e un arbitro può scegliere gli strati? | Qwen3.5-2B | ~12 h |
 | [E8 · Percezione](docs/it/esperimenti/E8_percezione.md) | Imparare da immagini: occhio DINOv2, Sistemi 1 e 2, arbitro COVIS | DINOv2-small | CPU |
-| [E9 · Un corpo che agisce](docs/it/esperimenti/E9_corpo.md) | Azione, dolore e paura da un solo evento in un mondo MiniGrid con la lava | nessun LM | CPU |
+| [E9 · Un corpo che agisce](docs/it/esperimenti/E9_corpo.md) | Azione, dolore e paura in MiniGrid; ippocampo + corpo a fungo + arbitro; occhio DINOv2; una vita di 10 giorni | nessun LM, DINOv2-small | CPU |
+| [E10 · Il significato tra le forme](docs/it/esperimenti/E10_significato_tra_forme.md) | Hub dei concetti sopra encoder congelati; sonno con le riformulazioni del modello | Qwen3-Embedding, DINOv2, SigLIP2, Qwen3.5-2B | CPU + ~4 h |
+| [E11 · Un gusto di notte](docs/it/esperimenti/E11_gusto_di_notte.md) | Imparare una preferenza dai 👍/👎 nei pesi, contro profilo scritto e RAG | Qwen3.5-2B | ~19 h |
+| [Il prototipo in funzione](docs/it/SISTEMA_V0.md) | Ciclo giorno/notte con diario, sensazioni, sepoltura, notte delle preferenze, terrario | Qwen3.5-2B | - |
 | [Progettati, non lanciati](docs/it/esperimenti/NON_FINITI.md) | Abitudini, quattro lobi della memoria, test di scala | - | - |
 
 <p align="center">
@@ -163,8 +174,11 @@ brAIn ha senso solo se batte qualcosa di ragionevole. I rivali usati finora:
 | **Modello di embedding come critico** (Qwen3-Embedding-0.6B) | E6 | Pari con il 2B congelato (0,73 contro 0,72 sulle parafrasi mai viste), meno paure sbagliate |
 | **Fasce fisse, tutti gli strati, media semplice** | E7 | 0,234 / 0,265 / 0,196 contro 0,175 dell'arbitro guidato dall'errore |
 | **Regressione logistica, k-NN, MLP, apprendista bayesiano ideale** | E8 | Il Sistema 1 a corpo di fungo è il migliore fra gli apprendisti generici; l'ideale (0,017 dopo 32 incontri) mostra quanto manca ancora |
-| **Caso, Q tabellare, SARSA(λ) lineare, memoria episodica** | E9 | Memoria episodica migliore (0,89 nel mondo con la lava); fungo 0,69 senza dolore, 0,00 con la paura da un solo evento |
-| **Profilo testuale riscritto ogni notte** | previsto | Secondo la letteratura il rivale più duro; non ancora provato |
+| **Caso, Q tabellare, SARSA(λ) lineare, memoria episodica** | E9 | Memoria episodica 0,89 nel mondo con la lava, corpo a fungo 0,69; l'arbitro ippocampo + fungo 1,00 |
+| **Mappa lineare con le stesse coppie, SigLIP2** | E10 | La mappa lineare batte l'hub hebbiano dei concetti (AUC 0,74 contro 0,61 con 4 coppie); SigLIP2 0,54 su testo italiano e disegni |
+| **Nessun sonno, replay identico, replay riordinato** | E10 | Senza sonno 0,298 sulle parafrasi mai viste; nessun braccio con sonno fa meglio |
+| **Profilo testuale riscritto ogni notte** | E11 | 0,15 / 0,73 (due semi) su 40 argomenti mai visti, 0,13-0,20 in contesto lungo, contro **0,88-0,93 / 0,78** della LoRA della notte |
+| **RAG delle risposte votate, miglior consegna di stile generica** | E11 | 0-0,20 e 0-0,03 contro 0,78-0,93 della LoRA della notte; la regola scritta nel prompt (oracolo) 0,90-1,00 |
 
 <p align="center">
   <img src="docs/figures/e4_relive_variants.png" width="70%" alt="E4 varianti del rivivere">
@@ -186,6 +200,11 @@ Gran parte del valore di questo diario sta nei risultati negativi. L'elenco comp
 - **Un ensemble di piccole reti come Sistema 1.** Fa quanto il suo controllo rimescolato: la paura sparsa nei pesi non funziona, quella in un'uscita dedicata sì (E8).
 - **La paura da un solo evento, in due modi.** Osservando soltanto, nessun apprendista impara una paura da un unico evento forte (E8). Agendo, la paura legata a tutta la scena si impara subito ma si allarga anche al varco sicuro e paralizza l'agente: una fobia (E9). Estinzione e segnale di sicurezza da soli non la curano.
 - **Un criterio mal posto.** Il primo criterio sulla lava misurava episodi che cadevano ancora nell'esplorazione casuale, quindi tutti gli agenti sembravano uguali; è stato corretto nel secondo giro (E9).
+- **L'ippocampo come premio per lo striato.** Dare al corpo a fungo la stima dell'obiettivo dell'ippocampo come ricompensa lo ha ingannato (da 0,69 a 0,19). Nemmeno guardare l'ippocampo agire, o rivivere i suoi successi nel sonno, ha creato un'abitudine; la linea è stata chiusa dopo tre tentativi (E9).
+- **Memoria episodica senza senso della direzione.** Sui pixel di DINOv2, in una stanza vuota molte direzioni danno la stessa immagine e l'ippocampo gira in tondo (0,60); aggiungere la direzione della testa lo risolve (E9).
+- **Il significato da spazi già pronti o da varietà superficiale.** Un hub dei concetti sopra encoder congelati, gli stati interni del 2B e il sonno con riformulazioni non portano una regola alle parafrasi mai viste (E10).
+- **Addestramento supervisionato sulle risposte piaciute.** Ha insegnato la *forma* delle risposte corte e ha fatto collassare il modello (cultura generale da 0,75 a ~0) in poche notti (E11, B5).
+- **Un cancello con troppa poca potenza.** La prima corsa sulle preferenze si è fermata a una soglia di 0,10 misurata su 96 campioni; è stata sostituita da un cancello a conteggio (E11).
 - **Scorciatoia rifiutata.** Addestrare i cassetti a dire "no" avrebbe superato il test senza risolvere il problema, e non è stato fatto.
 
 ---
@@ -198,6 +217,7 @@ Gran parte del valore di questo diario sta nei risultati negativi. L'elenco comp
 - **Spazio per ricordo.** Un cassetto di rank 16 sul 2B occupa 42 MB su disco per circa 1 KB di testo. Su larga scala non è accettabile; ogni affermazione sulla scalabilità va prima misurata (test di scala progettato, non ancora lanciato).
 - **Dettagli esatti.** I pesi tengono il senso, non il numero preciso; il testo originale resta sullo scaffale.
 - **Dimenticare un ricordo** dentro pesi condivisi è ancora un problema di ricerca; i cassetti per episodio rendono la cancellazione banale ma costano spazio.
+- **La prima vittoria dei pesi sul testo è stretta.** Un solo gusto regolare, un utente simulato con il 5% di rumore, 2 semi, 40 prompt di test; inoltre la notte supera il budget di 15 minuti man mano che il ripasso cresce (E11).
 
 ---
 
@@ -244,6 +264,7 @@ docs/it/                   la stessa documentazione in italiano
   LEZIONI.md               risultati negativi ed errori di metodo
   METODO.md                come si progettano, rivedono e giudicano gli esperimenti
   LETTERATURA.md           lavori precedenti e verifica della novità
+  SISTEMA_V0.md            il prototipo in funzione
   esperimenti/             un resoconto dettagliato per esperimento
 docs/figures/              generati da scripts/make_figures.py
 experiments/
@@ -255,10 +276,12 @@ experiments/
   e6_reinforcement_world/  mondi simulati, rivali, sonde, induzione di ipotesi, LoRA
   e7_layer_arbiter/        LoRA per fascia di strati (5 semi), mondo generico, arbitro guidato dall'errore
   e8_perception/           immagini sintetiche, occhio DINOv2, Sistemi 1 e 2, arbitro COVIS (CPU)
-  e9_body/                 corpo in MiniGrid: azione, dolore, sede della paura, memoria episodica (CPU)
+  e9_body/                 corpo in MiniGrid: paura, arbitro, occhio DINOv2, una vita di 10 giorni (CPU)
   unfinished/              progettati ma non lanciati: abitudini, lobi, test di scala
+  (il codice dell'E10 è in e8_perception/hub.py, q35.py ed e7_layer_arbiter/sonno_riform.py)
+brain_v0/                  il prototipo in funzione: pagina web, diario, notte, notte delle preferenze (codice E11 in b6/), terrario
 scripts/make_figures.py     grafici PNG per E2-E6
-scripts/make_svg_figures.py grafici SVG per E7-E9 (nessuna libreria grafica necessaria)
+scripts/make_svg_figures.py grafici SVG per E7-E11 (nessuna libreria grafica necessaria)
 tools/                     modello minuscolo casuale per le prove a secco su CPU
 ```
 
@@ -295,15 +318,15 @@ Il giudizio onesto è una novità moderata, di combinazione e di applicazione, s
 
 ## Stato e prossimi passi
 
-**Stato (dicembre 2026).** Il **filone della memoria** (E1-E5) è consolidato: cassetti per episodio, indice fuori dai pesi, sonno a indizi vari, ricostruzione cieca; il "non è successo" resta un limite noto a 0,6-4B. Ha anche mostrato che i pesi sono un cattivo archivio di dettagli (42 MB di adattatore per circa 1 KB di testo), e questo ha spostato l'obiettivo. Ora il centro è il **filone del comportamento** (E6-E9): carattere, preferenze, avversioni e riflessi devono nascere dagli esiti positivi e negativi, con un Sistema 1 veloce, un sistema a ipotesi più lento e un arbitro fra i due.
+**Stato (dicembre 2026).** Il **filone della memoria** (E1-E5) è consolidato: cassetti per episodio, indice fuori dai pesi, sonno a indizi vari, ricostruzione cieca; il "non è successo" resta un limite noto a 0,6-4B. Ha anche mostrato che i pesi sono un cattivo archivio di dettagli (42 MB di adattatore per circa 1 KB di testo), e questo ha spostato l'obiettivo. Ora il centro è il **filone del comportamento** (E6-E11). Un Sistema 1 per un corpo funziona (ippocampo + corpo a fungo + arbitro, E9); il significato tra parafrasi non si impara ancora (E10); e una preferenza imparata di notte dai 👍/👎 è il primo comportamento che i pesi tengono meglio dei rivali testuali (E11). Quella notte ora gira dentro il prototipo ([`docs/it/SISTEMA_V0.md`](docs/it/SISTEMA_V0.md)).
 
 **Prossimi passi** (nessuno ancora avviato)
-1. Dimensioni percettive imparate senza esiti ("colore" e "taglia" come assi separati), per sbloccare il Sistema 2.
-2. Una paura che discrimina: legarla in modo appreso all'oggetto toccato dall'azione, così che insegni senza paralizzare; poi gradiente di pericolo e paura legata al contesto.
-3. Prima l'ippocampo, poi l'abitudine: memoria episodica per i primi episodi, corpo a fungo per le abitudini, con un arbitro fra i due.
-4. **La prova decisiva:** pesi contro archivio RAG contro profilo testuale notturno, a parità di calcolo, su scelte fatte senza testo nel prompt, persistenza delle abitudini e costo in token.
+1. Ripetere l'E11 su 80 prompt con un tetto al ripasso, poi gusti più difficili e multipli, poi 👍/👎 veri di una persona.
+2. Far agire il prototipo nel suo terrario (prima un gioco), registrando le sue mosse e lasciando neutri gli errori di infrastruttura.
+3. Una paura che discrimina in modo appreso: attenzione all'oggetto toccato dall'azione, invece di una casella scelta a mano.
+4. Il significato tra le forme con un'idea nuova (consolidare un'etichetta di concetto invece del testo grezzo, o lasciare il significato al ragionamento esplicito).
 5. Vite simulate lunghe (60-100 giornate): due copie con storie diverse sviluppano caratteri diversi e stabili?
-6. Ricordi "sepolti ma recuperabili" sotto 1 MB, poi il rilascio per un workshop scientifico.
+6. Il rilascio per un workshop scientifico.
 
 ---
 

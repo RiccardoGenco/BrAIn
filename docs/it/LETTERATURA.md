@@ -36,6 +36,14 @@ All'inizio del progetto è stata fatta una ricerca su arXiv, ACL Anthology, bioR
 - **Pan, Hahami, Siegelmann e Sompolinsky (eLife, 2026):** LoRA sparso per episodio (rank 2 mascherato su una matrice MLP a circa un terzo della profondità), instradamento winner-take-all con un embedding separato, ricerca interna e replay a blocchi nel modello base. **È il lavoro più vicino** e rende non nuovi i cassetti per episodio (E3); qui è usato come progetto di riferimento. I loro problemi aperti (cosa ripassare, ritiro degli adattatori, tempo, falsi ricordi) coincidono con quelli di brAIn.
 - Diverse repository amatoriali fanno addestramento notturno su ricordi personali; nessuna misura l'ordine nel tempo o i falsi ricordi.
 
+## Comportamento, azione e preferenze (E9-E11)
+- **Episodic control** — Blundell e colleghi, 2016 ([1606.04460](https://arxiv.org/abs/1606.04460)): il miglior esito ricordato per ogni stato, l'agente simile a un ippocampo dell'E9.
+- **Controllo ippocampale, prefrontale e striatale:** Lengyel e Dayan (2007), "Hippocampal contributions to control: the third way"; Daw, Niv e Dayan (2005), arbitraggio fra sistemi in base all'incertezza. Motivano l'arbitro ippocampo → abitudine dell'E9.
+- **Cellule di direzione della testa** (Taube, Muller e Ranck, 1990): la chiave propriocettiva che ha risolto l'aliasing percettivo nell'E9.
+- **Cellule concetto** (Quian Quiroga e colleghi, 2005): l'ispirazione dell'hub dei concetti dell'E10.
+- **KTO** — Ethayarajh e colleghi, 2024 ([2402.01306](https://arxiv.org/abs/2402.01306)): la perdita di preferenza con singole etichette buono/cattivo usata nell'E11.
+- **L'allineamento personalizzato dal feedback individuale** è un campo attivo; l'E11 ne è un piccolo esempio. Il suo taglio specifico è consolidare ogni notte i 👍/👎 sulle risposte del modello stesso, confrontandoli direttamente con un profilo scritto ogni notte e con il RAG, anche in contesto lungo.
+
 ## Prodotti
 I prodotti di memoria (Mem0, Zep/Graphiti con un grafo bitemporale, Letta con un agente che lavora nel "sonno", la memoria di ChatGPT) tengono la memoria fuori dai pesi. I prodotti che aggiornano i pesi lo fanno per migliorare un compito, non per ricordare la vita di un utente. Il settore si sta muovendo verso "memoria esterna → pesi durante il riposo", che è dove si colloca brAIn.
 
@@ -52,4 +60,4 @@ I prodotti di memoria (Mem0, Zep/Graphiti con un grafo bitemporale, Letta con un
 4. La **ricostruzione cieca** misurata come difesa contro la contaminazione dei ricordi nei pesi da parte della domanda (E5).
 5. Un resoconto sistematico e controllato del perché i giudici sì/no falliscono sul "non è successo" per i ricordi nei pesi (E5).
 
-**Giudizio:** novità moderata, di combinazione e di applicazione, su prove piccole. Il rivale più vicino per l'uso pratico non è il semplice RAG ma un archivio datato più un profilo testuale riscritto ogni notte; batterlo in un confronto alla cieca è l'obiettivo concreto.
+**Giudizio:** novità moderata, di combinazione e di applicazione, su prove piccole. Il rivale più vicino per l'uso pratico non è il semplice RAG ma un archivio datato più un profilo testuale riscritto ogni notte. L'E11 ha battuto questo rivale su un gusto simulato (2 semi); batterlo con un utente vero, su più gusti, è l'obiettivo concreto.

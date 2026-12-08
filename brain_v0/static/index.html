@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>brAIn</title>
+<style>
+/* ---------- Token di design ---------- */
+:root{
+ --bg:#0c0f14;--bg2:#10141b;--card:#151a22;--card2:#1b212b;--li:#262e3a;--li2:#323b49;
+ --tx:#e8ebf1;--mu:#a0a9b8;--fa:#7d8797;
+ --ac:#8fa8ff;--ac-tx:#0b1022;--ac-soft:rgba(143,168,255,.14);--me:#232d4a;
+ --ok:#4fd1a5;--warn:#f5b14c;--warn-soft:rgba(245,177,76,.13);--rd:#c8322f;--rd-h:#d93c38;
+ --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;
+ --r1:8px;--r2:12px;--r3:18px;
+ --fs-xs:12px;--fs-s:13px;--fs:15px;--fs-l:18px;
+ --sh:0 1px 0 rgba(255,255,255,.03) inset,0 8px 24px rgba(0,0,0,.25);
+ --ease:cubic-bezier(.2,.7,.2,1);--hdr:64px;
+ --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+}
+@media (prefers-color-scheme:light){:root{
+ --bg:#f4f3ef;--bg2:#eceae4;--card:#fff;--card2:#f7f6f2;--li:#e2dfd7;--li2:#d3cfc5;
+ --tx:#1b1e24;--mu:#545b67;--fa:#6b7280;
+ --ac:#3a56c5;--ac-tx:#fff;--ac-soft:rgba(58,86,197,.10);--me:#e3e9fb;
+ --ok:#127a5a;--warn:#9a5b00;--warn-soft:rgba(214,140,20,.14);
+ --sh:0 1px 2px rgba(0,0,0,.04),0 8px 24px rgba(30,30,20,.06);
+}}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:radial-gradient(1200px 600px at 15% -10%,var(--ac-soft),transparent 60%),var(--bg);color:var(--tx);
+ font:var(--fs)/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased}
+.skip{position:absolute;left:-999px;top:var(--s2);z-index:100;background:var(--ac);color:var(--ac-tx);padding:var(--s2) var(--s3);border-radius:var(--r1)}
+.skip:focus{left:var(--s2)}
+
+/* ---------- Controlli ---------- */
+button,select{background:var(--card2);color:var(--tx);border:1px solid var(--li2);border-radius:var(--r1);padding:7px 12px;cursor:pointer;
+ font:inherit;font-size:var(--fs-s);line-height:1.2;transition:background .15s var(--ease),border-color .15s var(--ease),transform .1s var(--ease)}
+button:hover:not(:disabled){border-color:var(--fa);background:var(--li)}
+button:active:not(:disabled){transform:translateY(1px)}
+button.p{background:var(--ac);color:var(--ac-tx);border-color:var(--ac);font-weight:600}
+button.p:hover:not(:disabled){background:var(--ac);filter:brightness(1.08)}
+button:disabled{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.rosso{background:var(--rd)!important;color:#fff!important;border-color:var(--rd)!important;font-weight:600}
+.rosso:hover:not(:disabled){background:var(--rd-h)!important}
+select{padding:7px 10px;max-width:100%}
+input,select{accent-color:var(--ac)}
+
+/* ---------- Testata ---------- */
+header.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:var(--s3);flex-wrap:wrap;min-height:var(--hdr);
+ padding:var(--s2) var(--s5);background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--li)}
+.brand{display:flex;align-items:center;gap:var(--s3);margin-right:auto;min-width:0}
+.logo{width:38px;height:38px;flex:none;border-radius:11px;display:grid;place-items:center;
+ background:linear-gradient(145deg,var(--ac-soft),transparent),var(--card);border:1px solid var(--li2)}
+.logo svg{width:24px;height:24px;color:var(--ac)}
+.brand h1{margin:0;font-size:20px;letter-spacing:-.01em;line-height:1.1}
+.brand h1 em{font-style:normal;color:var(--ac)}
+.brand p{margin:0;font-size:var(--fs-xs);color:var(--mu)}
+.azioni{display:flex;gap:var(--s2);flex-wrap:wrap;align-items:center}
+.sepv{width:1px;align-self:stretch;background:var(--li);margin:0 var(--s1)}
+#bFerma{padding:8px 14px;box-shadow:0 0 0 0 transparent}
+#bFerma.rosso{box-shadow:0 4px 18px rgba(200,50,47,.35)}
+#bRiprendi{animation:pulsa 2s var(--ease) infinite}
+.att{display:none;align-items:center;gap:var(--s2);padding:6px 12px;border-radius:999px;background:var(--warn-soft);color:var(--warn);
+ border:1px solid color-mix(in srgb,var(--warn) 45%,transparent);font-size:var(--fs-s);font-weight:600;text-decoration:none}
+.att::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--warn);animation:pulsa 1.6s var(--ease) infinite}
+body:has(#nperm:not([hidden])) .att{display:inline-flex}
+
+/* ---------- Barra di stato ---------- */
+.stato{display:flex;align-items:center;gap:var(--s3);padding:7px var(--s5);font-size:var(--fs-s);color:var(--mu);border-bottom:1px solid var(--li);background:var(--bg2)}
+.stato .vivo{width:8px;height:8px;border-radius:50%;background:var(--ok);flex:none;box-shadow:0 0 0 0 var(--ok);animation:respiro 3s ease-in-out infinite}
+.stato .etic{font-weight:600;color:var(--tx);flex:none}
+#st{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body:has(#bRiprendi:not([hidden])) .stato{background:var(--warn-soft);color:var(--warn)}
+body:has(#bRiprendi:not([hidden])) .stato .vivo{background:var(--warn);animation:none}
+body:has(#bRiprendi:not([hidden])) .stato .etic::after{content:" · Guardiano in pausa"}
+
+/* ---------- Griglia ---------- */
+main{flex:1;min-height:0;display:grid;gap:var(--s4);padding:var(--s4) var(--s5) var(--s5);
+ grid-template-columns:minmax(0,1.3fr) minmax(340px,1fr) 320px;grid-template-areas:"schermo chat lato"}
+.colonna{grid-area:schermo;display:flex;flex-direction:column;gap:var(--s4);min-height:0;overflow:auto;padding-right:2px}
+#chat{grid-area:chat}
+aside{grid-area:lato;display:flex;flex-direction:column;gap:var(--s4);min-height:0;overflow:auto;padding-right:2px}
+
+/* ---------- Card ---------- */
+.c,#chat{background:var(--card);border:1px solid var(--li);border-radius:var(--r3);box-shadow:var(--sh)}
+.c{padding:var(--s4)}
+.c h2,.c h3,.ctit{margin:0 0 var(--s3);font-size:14px;font-weight:650;letter-spacing:.01em;display:flex;align-items:center;gap:var(--s2)}
+.c h3 small,.c h2 small,.ctit small{font-weight:400;color:var(--mu);font-size:var(--fs-xs);margin-left:auto}
+.nota{font-size:var(--fs-xs);color:var(--mu);margin-top:var(--s2)}
+.row{display:flex;gap:var(--s2);flex-wrap:wrap;align-items:center}
+
+/* ---------- Schermo live ---------- */
+#sch{display:flex;flex-direction:column}
+.schermo{position:relative;border-radius:var(--r2);overflow:hidden;background:#000;border:1px solid var(--li2);
+ box-shadow:0 0 0 4px var(--bg2),0 10px 40px rgba(0,0,0,.35)}
+.schermo::after{content:"LIVE";position:absolute;top:10px;left:10px;font:700 10px/1 var(--mono);letter-spacing:.12em;color:#fff;
+ background:rgba(200,50,47,.85);padding:4px 7px;border-radius:5px;pointer-events:none}
+#sch iframe{display:block;width:100%;aspect-ratio:16/10;border:0;background:#000}
+.barra{display:flex;gap:var(--s2);flex-wrap:wrap;align-items:center;margin-top:var(--s3)}
+.barra .gruppo{display:flex;gap:var(--s2);flex-wrap:wrap}
+.barra .gruppo+.gruppo{padding-left:var(--s2);border-left:1px solid var(--li)}
+#passo{font-size:var(--fs-s);margin-top:var(--s3);padding:var(--s2) var(--s3);border-radius:var(--r1);background:var(--ac-soft);color:var(--tx);
+ border-left:3px solid var(--ac);word-break:break-word}
+#passo:empty{display:none}
+#tst{font:12px/1.45 var(--mono);color:var(--mu);margin-top:var(--s2);word-break:break-all}
+#sch.grande{position:fixed;inset:calc(var(--hdr) + 44px) var(--s5) var(--s5);z-index:40;overflow:auto;
+ box-shadow:0 0 0 100vmax rgba(5,7,10,.72),0 20px 60px rgba(0,0,0,.6)}
+#sch.grande .schermo{flex:1;min-height:0}
+#sch.grande iframe{height:100%;aspect-ratio:auto}
+body:has(#sch.grande) .colonna{overflow:visible}
+
+/* ---------- Chat ---------- */
+#chat{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.chat-tit{display:flex;align-items:center;gap:var(--s2);padding:var(--s3) var(--s4);border-bottom:1px solid var(--li);font-size:14px;font-weight:650}
+.chat-tit small{margin-left:auto;font-weight:400;color:var(--mu);font-size:var(--fs-xs)}
+#log{flex:1;overflow:auto;padding:var(--s4);display:flex;flex-direction:column;gap:var(--s3);min-height:300px;scroll-behavior:smooth}
+.m{max-width:85%;padding:9px 13px;border-radius:14px;white-space:pre-wrap;word-wrap:break-word;animation:entra .25s var(--ease)}
+.r{align-self:flex-end;background:var(--me);border-bottom-right-radius:4px}
+.b{align-self:flex-start;background:var(--card2);border:1px solid var(--li);border-bottom-left-radius:4px}
+.m img{max-width:240px;display:block;border-radius:var(--r1);margin-bottom:6px}
+.fb{margin-top:var(--s2);display:flex;gap:6px;white-space:normal}
+.fb button{padding:3px 10px;font-size:var(--fs-xs);border-radius:999px;background:transparent}
+.fb .on,.fb .on:hover:not(:disabled){background:var(--ac);color:var(--ac-tx);border-color:var(--ac)}
+#prev{display:none;max-width:160px;max-height:120px;object-fit:cover;margin:0 var(--s4) var(--s2);border-radius:var(--r1);border:1px solid var(--li2)}
+#in{display:flex;gap:var(--s2);padding:var(--s3);border-top:1px solid var(--li);flex-wrap:wrap;align-items:center;background:var(--bg2)}
+#in label{display:contents}
+#t{flex:1;min-width:160px;padding:10px 12px;border-radius:var(--r2);border:1px solid var(--li2);background:var(--card);color:var(--tx);font:inherit}
+#t:focus-visible{outline:2px solid var(--ac);outline-offset:0;border-color:var(--ac)}
+#t::placeholder{color:var(--fa)}
+#in button{padding:9px 12px;border-radius:var(--r2)}
+#bMic{touch-action:none;user-select:none;-webkit-user-select:none}
+#bMic.rosso{animation:pulsa 1.2s var(--ease) infinite}
+#bInvia{padding:9px 18px}
+
+/* ---------- brAIn chiede ---------- */
+.badge{background:var(--warn);color:#1a1100;border-radius:999px;padding:1px 8px;font-size:var(--fs-xs);font-weight:700;margin-left:var(--s1)}
+#perm{transition:border-color .3s var(--ease),box-shadow .3s var(--ease)}
+#perm:has(#nperm:not([hidden])){border-color:color-mix(in srgb,var(--warn) 60%,transparent);
+ box-shadow:0 0 0 3px var(--warn-soft),var(--sh);background:linear-gradient(180deg,var(--warn-soft),transparent 140px),var(--card)}
+#rich{display:flex;flex-direction:column;gap:var(--s2)}
+#rich .d{font-size:var(--fs-s);color:var(--tx);border:1px solid var(--li);border-radius:var(--r2);padding:var(--s3);background:var(--card2)}
+#rich .d small{color:var(--mu)}
+#rich .d b{color:var(--tx)}
+#rich .d pre{font:12px/1.45 var(--mono);background:var(--bg);border:1px solid var(--li);border-radius:var(--r1);padding:var(--s2);margin:var(--s2) 0 0}
+#rich .d .row{margin-top:var(--s3)}
+#rich .d .row button:first-child:not(.rosso){background:var(--ac);color:var(--ac-tx);border-color:var(--ac);font-weight:600}
+#rich .d:only-child:not(:has(.row)){border-style:dashed;color:var(--mu);background:transparent;text-align:center}
+details{font-size:var(--fs-s);margin-top:var(--s3);border-top:1px solid var(--li);padding-top:var(--s2)}
+summary{cursor:pointer;color:var(--mu);padding:var(--s1) 0}
+summary:hover{color:var(--tx)}
+#siti{display:flex;flex-direction:column;gap:var(--s1);margin-top:var(--s2)}
+#siti>div{display:flex;align-items:center;justify-content:space-between;gap:var(--s2);font:12px/1.4 var(--mono);color:var(--mu);word-break:break-all}
+#siti button{padding:3px 9px;font:inherit;font-family:system-ui,sans-serif;font-size:var(--fs-xs);flex:none}
+#siti:empty::before{content:"Nessun sito permesso.";color:var(--fa);font-size:var(--fs-xs)}
+
+/* ---------- Scacchi ---------- */
+#scac .row{flex-wrap:nowrap}#scac select{flex:1;min-width:0}
+#curva{font-size:var(--fs-s);margin-top:var(--s3);color:var(--mu);line-height:1.6;padding:var(--s3);border-radius:var(--r2);background:var(--card2);border:1px solid var(--li)}
+#curva b{color:var(--tx)}
+#curva:empty{display:none}
+
+/* ---------- Occhi ---------- */
+video{width:100%;border-radius:var(--r2);background:#000;display:none;margin-bottom:var(--s3)}
+
+/* ---------- Diario ---------- */
+#ric{display:flex;flex-direction:column;position:relative;padding-left:var(--s3);border-left:2px solid var(--li)}
+.d{font-size:var(--fs-s);color:var(--mu);border-bottom:1px solid var(--li);padding:6px 0}
+#ric .d{border-bottom:0;padding:6px 0 6px var(--s2);color:var(--tx);position:relative}
+#ric .d::before{content:"";position:absolute;left:calc(-1 * var(--s3) - 5px);top:13px;width:8px;height:8px;border-radius:50%;background:var(--card);border:2px solid var(--ac)}
+.d.sep{opacity:.5}
+#ric .d.sep{color:var(--mu);text-decoration:line-through;text-decoration-color:var(--li2)}
+
+/* ---------- Animazioni ---------- */
+@keyframes entra{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@keyframes pulsa{0%,100%{box-shadow:0 0 0 0 rgba(200,50,47,.5)}50%{box-shadow:0 0 0 6px rgba(200,50,47,0)}}
+@keyframes respiro{0%,100%{opacity:1}50%{opacity:.45}}
+.att::before{animation-name:respiro}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1279px){
+ main{grid-template-columns:minmax(0,1.2fr) minmax(320px,1fr);grid-template-areas:"schermo chat" "lato lato";height:auto}
+ body{height:auto;min-height:100%}
+ .colonna,aside{overflow:visible}
+ #chat{height:calc(100vh - var(--hdr) - 80px);min-height:480px;position:sticky;top:calc(var(--hdr) + var(--s4))}
+ aside{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:start}
+}
+@media (max-width:860px){
+ :root{--hdr:108px}
+ header.top{padding:var(--s2) var(--s4)}
+ .brand p{display:none}
+ .stato{padding:7px var(--s4)}
+ main{grid-template-columns:1fr;grid-template-areas:"schermo" "chat" "lato";padding:var(--s3) var(--s4) var(--s4);gap:var(--s3)}
+ #chat{position:static;height:auto;min-height:0}
+ #log{max-height:65vh}
+ .sepv{display:none}
+ #sch.grande{inset:var(--s2);z-index:60}
+ .barra .gruppo+.gruppo{border-left:0;padding-left:0}
+}
+</style></head><body>
+<a class="skip" href="#t">Vai alla chat</a>
+
+<header class="top">
+ <div class="brand">
+  <div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M9 4.5a3 3 0 0 0-3 3v.2A3 3 0 0 0 4 10.5a3 3 0 0 0 1 2.2A3 3 0 0 0 6 17.5a3 3 0 0 0 3 2.5 2.5 2.5 0 0 0 3-1V5.5a2.5 2.5 0 0 0-3-1Z"/>
+   <path d="M15 4.5a3 3 0 0 1 3 3v.2a3 3 0 0 1 2 2.8 3 3 0 0 1-1 2.2 3 3 0 0 1-1 4.8 3 3 0 0 1-3 2.5 2.5 2.5 0 0 1-3-1"/>
+   <circle cx="8.5" cy="10" r=".9" fill="currentColor"/><circle cx="15.5" cy="13" r=".9" fill="currentColor"/><path d="M12 9h2.2M9.5 14H12"/></svg></div>
+  <div><h1>br<em>AI</em>n</h1><p>un piccolo cervello che impara dall'esperienza</p></div>
+ </div>
+ <a class="att" href="#perm">🙋 brAIn ti chiede qualcosa</a>
+ <div class="azioni" role="toolbar" aria-label="Comandi di brAIn">
+  <button id="bRiprendi" class="rosso" hidden title="brAIn si e' fermato perche' giochi: riparte solo con il tuo via">▶ Riprendi</button>
+  <button id="bVoce" title="Fa leggere a voce le risposte di brAIn">🔇 Voce spenta</button>
+  <button id="bNotte" title="Mandalo a dormire: riassume la giornata e consolida i ricordi">🌙 Notte</button>
+  <button id="bGpu" title="Libera la GPU (o risveglia la corteccia)">Libera GPU</button>
+  <span class="sepv" aria-hidden="true"></span>
+  <button id="bFerma" class="rosso" title="Ferma subito brAIn e chiude il suo browser">■ Ferma brAIn</button>
+ </div>
+</header>
+
+<div class="stato"><span class="vivo" aria-hidden="true"></span><span class="etic">Stato</span><span id="st">...</span></div>
+
+<main>
+<div class="colonna">
+ <section class="c" id="sch" aria-labelledby="tSch">
+  <h2 class="ctit" id="tSch">🖥 Il suo schermo <small>il terrario, dal vivo</small></h2>
+  <div class="schermo"><iframe id="vnc" title="schermo di brAIn"></iframe></div>
+  <div class="barra">
+   <div class="gruppo">
+    <button id="bUsa" class="p" title="Scrivi nella chat cosa deve cercare, poi premi qui">🌐 Usa il browser</button>
+    <button id="bLeggi" title="Legge a pezzi la pagina aperta, con una nota dopo ogni pezzo e il segnalibro">📖 Leggi</button>
+    <button id="bVideo" title="Guarda e ascolta il video della pagina aperta (avvialo prima)">🎬 Guarda video</button>
+   </div>
+   <div class="gruppo">
+    <button id="bCtrl">Prendi il controllo</button>
+    <button id="bGrande">Ingrandisci</button>
+    <button id="bSenti" title="Senti l'audio del suo browser (in diretta, qualche secondo di ritardo)">🔈 Senti il suo browser</button><audio id="aud" hidden></audio>
+   </div>
+  </div>
+  <div id="passo" aria-live="polite"></div>
+  <div id="tst">...</div>
+ </section>
+
+ <section class="c" id="scac" aria-labelledby="tScac">
+  <h3 id="tScac">♟ Scacchi contro il computer <small>la sua curva di crescita</small></h3>
+  <div class="row"><select id="sLiv" title="livello del computer" aria-label="Livello del computer"></select>
+  <button id="bScacchi" class="p">♟ Gioca a scacchi</button></div>
+  <div id="curva"></div>
+ </section>
+</div>
+
+<section id="chat" aria-label="Conversazione con brAIn">
+ <div class="chat-tit">💬 Conversazione <small>👍 bravo / 👎 no: così impara</small></div>
+ <div id="log" role="log" aria-live="polite" aria-label="Messaggi"></div>
+ <img id="prev" alt="Anteprima dell'immagine da inviare">
+ <div id="in"><input id="t" placeholder="Scrivi a brAIn..." autocomplete="off" aria-label="Messaggio per brAIn">
+ <label><button onclick="f.click()" type="button" aria-label="Allega un'immagine" title="Allega un'immagine">📎</button></label><input type="file" id="f" accept="image/*" hidden>
+ <button id="bMic" type="button" title="Tieni premuto e parla" aria-label="Tieni premuto e parla">🎤</button>
+ <button class="p" id="bInvia">Invia</button></div>
+</section>
+
+<aside aria-label="Pannelli di brAIn">
+ <section class="c" id="perm" aria-labelledby="tPerm">
+  <h3 id="tPerm">🙋 brAIn chiede <span id="nperm" class="badge" hidden></span></h3>
+  <div id="rich" aria-live="polite"></div>
+  <details><summary>Siti permessi</summary><div id="siti"></div></details>
+ </section>
+
+ <section class="c" aria-labelledby="tRic">
+  <h3 id="tRic">📔 Ricordi <small>dal diario, dopo ogni notte</small></h3>
+  <div id="ric"></div>
+ </section>
+
+ <section class="c" aria-labelledby="tOcchi">
+  <h3 id="tOcchi">👁 Occhi</h3>
+  <video id="v" autoplay muted playsinline></video>
+  <div class="row"><button id="bSch">Condividi schermo</button><button id="bCam">Webcam</button>
+  <button id="bGuarda" class="p" disabled>👁 Guarda</button><button id="bStop" disabled>Chiudi</button></div>
+  <div class="nota">brAIn vede solo il fotogramma che scatti con Guarda.</div>
+ </section>
+</aside>
+</main>
+<canvas id="cv" hidden></canvas>
+<script>
+const T=new URLSearchParams(location.search).get('t');
+const api=(p,b)=>fetch(p+(p.includes('?')?'&':'?')+'t='+T,b?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}:{}).then(r=>r.json());
+const $=id=>document.getElementById(id);let img=null,fonte='immagine',stream=null;
+function msg(chi,testo,src,eid){const d=document.createElement('div');d.className='m '+(chi=='brain'?'b':'r');
+ if(src){const i=new Image();i.src=src;d.append(i)}d.append(document.createTextNode(testo));
+ if(chi=='brain'&&eid){const f=document.createElement('div');f.className='fb';
+  [['👍 bravo',1],['👎 no',-1]].forEach(([l,v])=>{const b=document.createElement('button');b.textContent=l;
+   b.onclick=()=>{api('/api/feedback',{evento_id:eid,valenza:v});[...f.children].forEach(x=>x.classList.remove('on'));b.classList.add('on')};f.append(b)});d.append(f)}
+ $('log').append(d);$('log').scrollTop=1e9;return d}
+async function invia(){const t=$('t').value.trim();if(!t&&!img)return;$('t').value='';msg('r',t,img);
+ const corpo={testo:t,fonte};if(img)corpo.immagine_b64=img;img=null;$('prev').style.display='none';fonte='immagine';
+ $('bInvia').disabled=true;const w=msg('brain','…');
+ try{const r=await api('/api/chat',corpo);w.remove();msg('brain',r.risposta||r.errore,null,r.evento_id);if(r.risposta&&r.evento_id)parla(r.risposta)}catch(e){w.textContent='errore: '+e}
+ $('bInvia').disabled=false;stato()}
+$('bInvia').onclick=invia;$('t').onkeydown=e=>{if(e.key=='Enter')invia()};
+$('f').onchange=()=>{const r=new FileReader();r.onload=()=>{img=r.result;fonte='immagine';$('prev').src=img;$('prev').style.display='block'};r.readAsDataURL($('f').files[0])};
+async function apri(tipo){chiudi();try{stream=tipo=='schermo'?await navigator.mediaDevices.getDisplayMedia({video:true}):await navigator.mediaDevices.getUserMedia({video:true})}catch(e){return}
+ fonte=tipo;$('v').srcObject=stream;$('v').style.display='block';$('bGuarda').disabled=$('bStop').disabled=false;stream.getTracks()[0].onended=chiudi}
+function chiudi(){if(stream)stream.getTracks().forEach(t=>t.stop());stream=null;$('v').style.display='none';$('bGuarda').disabled=$('bStop').disabled=true}
+$('bSch').onclick=()=>apri('schermo');$('bCam').onclick=()=>apri('webcam');$('bStop').onclick=chiudi;
+$('bGuarda').onclick=()=>{const v=$('v'),c=$('cv'),k=Math.min(1,1280/v.videoWidth);c.width=v.videoWidth*k;c.height=v.videoHeight*k;
+ c.getContext('2d').drawImage(v,0,0,c.width,c.height);img=c.toDataURL('image/jpeg',.85);$('prev').src=img;$('prev').style.display='block';
+ if(!$('t').value)$('t').value='Guarda: cosa vedi?';$('t').focus()};
+$('bNotte').onclick=async()=>{if(!confirm('Mandarlo a dormire? Riassume la giornata e la consolida.'))return;$('bNotte').disabled=true;$('st').textContent='dorme...';
+ const r=await api('/api/notte',{});$('bNotte').disabled=false;msg('brain',r.errore||`🌙 Notte finita: ${r.episodi} episodi, ${r.lezioni} lezioni, ${r.sepolti} sepolti (${r.secondi}s).`);stato()};
+$('bGpu').onclick=async()=>{const lib=$('bGpu').textContent.startsWith('Libera');$('bGpu').disabled=true;await api('/api/gpu',{azione:lib?'libera':'carica'});$('bGpu').disabled=false;stato()};
+// --- Voce (T4): 🎤 tieni premuto = registra, al rilascio trascrive (voce.py) e invia come se scritto; 🔊 legge le risposte
+let voce=localStorage.getItem('voce')=='1',rec=null,pezzi=[];
+function vbtn(){$('bVoce').textContent=voce?'🔊 Voce accesa':'🔇 Voce spenta'}vbtn();
+$('bVoce').onclick=()=>{voce=!voce;localStorage.setItem('voce',voce?'1':'0');vbtn()};
+async function parla(t){if(!voce)return;try{const r=await fetch('/api/parla?t='+T,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({testo:t})});
+ if(r.ok&&(r.headers.get('Content-Type')||'').includes('audio'))new Audio(URL.createObjectURL(await r.blob())).play()}catch(e){}}
+$('bMic').onpointerdown=async e=>{e.preventDefault();try{const s=await navigator.mediaDevices.getUserMedia({audio:true});pezzi=[];
+ rec=new MediaRecorder(s);rec.ondataavailable=d=>pezzi.push(d.data);rec.onstop=async()=>{s.getTracks().forEach(x=>x.stop());
+  const b=new Blob(pezzi,{type:rec.mimeType});if(b.size<2000)return;$('bMic').textContent='…';
+  const r=await new Promise(ok=>{const f=new FileReader();f.onload=()=>ok(f.result);f.readAsDataURL(b)});
+  const x=await api('/api/ascolta',{audio_b64:r});$('bMic').textContent='🎤';$('bMic').classList.remove('rosso');
+  if(x.testo){$('t').value=x.testo;invia()}else if(x.errore)msg('brain','(voce: '+x.errore+')')};
+ rec.start();$('bMic').classList.add('rosso')}catch(err){msg('brain','(microfono non disponibile: '+err+')')}};
+$('bMic').onpointerup=$('bMic').onpointerleave=()=>{if(rec&&rec.state=='recording')rec.stop()};
+$('bRiprendi').onclick=async()=>{await api('/api/riprendi',{});stato()};
+setInterval(stato,10000);
+async function stato(){const s=await api('/api/stato');$('bRiprendi').hidden=!s.gioco;if(s.gioco){$('st').textContent=`⏸ pausa: l'utente gioca (${s.gioco}) · premi Riprendi quando hai finito`;return}$('st').textContent=`${s.fase}${s.finto?' (modello finto)':''} · oggi ${s.eventi_oggi} eventi · ${s.ricordi} ricordi, ${s.lezioni} lezioni, ${s.sepolti} sepolti · da consolidare ${s.da_consolidare}`;
+ $('bGpu').textContent=s.corteccia_in_gpu?'Libera GPU':'Sveglia corteccia';
+ const d=await api('/api/diario?n=15');$('ric').innerHTML='';d.ricordi.forEach(([id,g,tipo,r,imp,sep,ri])=>{const e=document.createElement('div');e.className='d'+(sep?' sep':'');e.textContent=`${tipo=='lezione'?'📌':'🗂'} ${r}`;$('ric').append(e)});
+ if(!d.ricordi.length)$('ric').innerHTML='<div class="d">Ancora nessun ricordo: arriveranno dopo la prima notte.</div>'}
+const VNC=v=>'http://127.0.0.1:6080/vnc.html?autoconnect=1&resize=scale&reconnect=1&password='+T.slice(0,8)+'&view_only='+v;let ctrl=false;$('vnc').src=VNC(1);
+$('bCtrl').onclick=async()=>{ctrl=!ctrl;await api('/api/terrario/pausa',{on:ctrl});$('vnc').src=VNC(ctrl?0:1);
+ $('bCtrl').textContent=ctrl?'Restituisci il controllo':'Prendi il controllo';tstato()};
+$('bGrande').onclick=()=>{$('sch').classList.toggle('grande');$('bGrande').textContent=$('sch').classList.contains('grande')?'Riduci':'Ingrandisci'};
+// --- Permessi: brAIn chiede, l'utente concede (il server scrive le liste come root nella distro)
+const PSCELTE={naviga:[['ora','Permetti per 1 ora'],['sempre','Permetti sempre'],['no','No']],risorse:[['ora','Permetti per 1 ora'],['sempre','Permetti sempre'],['no','No']],
+ invio:[['si','Permetti QUESTO invio'],['no','No']],download:[['ok','Visto (i download restano vietati)']]};
+const pvisti=new Set();let pprimo=true;
+function pdescr(r){if(r.cosa=='naviga')return`vuole andare su <b>${esc(r.dominio)}</b>`+(r.perche?`<br>perche': ${esc(r.perche)}`:'')+`<br><small>${esc(r.url||'')}</small>`;
+ if(r.cosa=='risorse')return`la pagina <b>${esc(r.pagina)}</b> vuole caricare anche da: <b>${esc((r.domini||[]).join(', '))}</b>`;
+ if(r.cosa=='invio')return`vuole <b>inviare</b> a <b>${esc(r.dominio)}</b> (${esc(r.metodo)} ${esc(r.url)})<pre style="white-space:pre-wrap;max-height:120px;overflow:auto">${esc(r.testo||'(vuoto)')}</pre>`;
+ return`una pagina ha provato a scaricare <b>${esc(r.file||r.url)}</b> (vietato)`}
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+async function permessi(){let p;try{p=await api('/api/permessi')}catch(e){return}const L=p.richieste||[];
+ $('nperm').hidden=!L.length;$('nperm').textContent=L.length;document.title=(L.length?`(${L.length}) `:'')+'brAIn';
+ $('rich').innerHTML=L.length?'':`<div class="d">${p.errore?'terrario spento':'Nessuna richiesta.'}</div>`;
+ L.forEach(r=>{const d=document.createElement('div');d.className='d';d.innerHTML=`<small>${esc(r.quando)}</small> brAIn ${pdescr(r)}`;
+  const row=document.createElement('div');row.className='row';(PSCELTE[r.cosa]||[]).forEach(([s,l])=>{const b=document.createElement('button');b.textContent=l;if(s=='no')b.className='rosso';
+   b.onclick=async()=>{row.querySelectorAll('button').forEach(x=>x.disabled=true);const x=await api('/api/permessi/rispondi',{id:r.id,scelta:s});if(!x.ok)alert(x.motivo||x.errore);permessi();tstato()};row.append(b)});
+  d.append(row);$('rich').append(d);
+  if(!pvisti.has(r.id)){pvisti.add(r.id);if(!pprimo&&r.cosa!='download')parla(r.cosa=='invio'?`posso inviare dati a ${r.dominio}?`:`posso andare su ${r.cosa=='risorse'?(r.domini||[]).join(', '):r.dominio}?`)}});
+ pprimo=false;
+ const S=[...(p.siti||[]).map(s=>[s,'sempre']),...Object.entries(p.temporanei||{}).map(([s,t])=>[s,'fino alle '+new Date(t*1000).toLocaleTimeString().slice(0,5)])];
+ $('siti').innerHTML='';S.forEach(([s,q])=>{const d=document.createElement('div');d.textContent=`${s} (${q}) `;const b=document.createElement('button');b.textContent='Revoca';
+  b.onclick=async()=>{if(!confirm('Togliere il permesso per '+s+'?'))return;await api('/api/permessi/revoca',{dominio:s});permessi();tstato()};d.append(b);$('siti').append(d)})}
+setInterval(permessi,3000);permessi();
+$('bFerma').onclick=async()=>{const aperto=$('bFerma').textContent.includes('Ferma');if(aperto)await api('/api/browser/ferma',{});await api('/api/terrario/'+(aperto?'ferma':'apri'),{});tstato()};
+$('bUsa').onclick=async()=>{const o=$('t').value.trim();if(!o){$('passo').textContent='Scrivi nella chat il compito (es. cerca chi era Golgi), poi premi 🌐';return}
+ $('t').value='';msg('r','🌐 '+o);const r=await api('/api/browser',{obiettivo:o});if(!r.ok)msg('brain',r.motivo||r.risposta||'non posso adesso');bstato()};
+$('bLeggi').onclick=async()=>{msg('r','📖 leggi la pagina aperta');const r=await api('/api/browser',{obiettivo:'leggere la pagina aperta',modo:'leggi'});if(!r.ok)msg('brain',r.motivo||r.risposta||'non posso adesso');bstato()};
+$('bVideo').onclick=async()=>{msg('r','🎬 guarda il video');const r=await api('/api/browser',{obiettivo:$('t').value.trim()||'guardare il video della pagina',modo:'guarda'});$('t').value='';if(!r.ok)msg('brain',r.motivo||r.risposta||'non posso adesso');bstato()};
+$('bSenti').onclick=()=>{const a=$('aud'),on=!a.src||a.paused;if(on){a.src='/api/terrario/audio?t='+T+'&x='+Date.now();a.play().catch(e=>msg('brain','(audio: '+e+')'))}
+ else{a.pause();a.removeAttribute('src');a.load()}$('bSenti').textContent=on?'🔇 Smetti di sentire':'🔈 Senti il suo browser'};
+$('bScacchi').onclick=async()=>{const v=$('sLiv').value;msg('r','♟ gioca a scacchi'+(v!==''?' (livello '+v+')':''));
+ const r=await api('/api/scacchi',v!==''?{livello:+v}:{});if(!r.ok)msg('brain',r.motivo||r.risposta||'non posso adesso');bstato()};
+async function curva(){let c;try{c=await api('/api/scacchi/curva')}catch(e){return}const sel=$('sLiv'),v=sel.value;
+ sel.innerHTML=`<option value="">livello consigliato (${c.consigliato})</option>`+[0,1,2,3,4,5,6,7,8].map(l=>`<option value="${l}">livello ${l}${l==0?' (mosse a caso)':''}</option>`).join('');sel.value=v;
+ const G=Object.entries(c.giorni||{}).slice(-7).map(([g,d])=>`${g.slice(5)}: ${d.partite} partite, ${Math.round(d.media*100)}%`).join(' · ');
+ const L=Object.entries(c.livelli||{}).map(([l,d])=>`liv ${l}: ${d.partite} partite, ${Math.round(d.media*100)}% punti`).join(' · ');
+ const U=(c.ultime||[]).map(p=>({vinta:'✅',patta:'🤝',persa:'❌',interrotta:'⏹'}[p.esito]||'?')).join('');
+ $('curva').innerHTML=c.errore&&!G?esc(c.errore):`<b>Curva</b> ${esc(G)}<br>${esc(L)}<br>ultime: ${U}`}
+setInterval(curva,15000);curva();
+let bera=false;async function bstato(){try{const b=await api('/api/browser/stato');
+ if(b.attivo){$('passo').textContent=`${{leggi:'📖 pezzo',guarda:'🎬 audio',scacchi:'♟ azione'}[b.modo]||'🌐 passo'} ${b.passo}${{giro:'/12',scacchi:'/300'}[b.modo||'giro']||''} · ${b.obiettivo} · ${JSON.stringify(b.ultima||{})}`}
+ else if(bera&&b.esito){$('passo').textContent='🌐 '+b.esito;msg('brain','🌐 '+b.esito);if(b.modo=='scacchi')curva()}
+ bera=b.attivo}catch(e){}}setInterval(bstato,2000);
+async function tstato(){try{const s=await api('/api/terrario/stato');if(s.errore){$('tst').textContent='Terrario spento: '+s.errore;return}
+ $('bFerma').textContent=s.aperto?'■ Ferma brAIn':'▶ Riapri il browser';$('bFerma').classList.toggle('rosso',s.aperto);
+ $('tst').textContent=`${s.pausa?'⏸ in pausa · ':''}${s.url||'browser chiuso'} · siti: ${s.siti.concat(Object.keys(s.temporanei||{})).join(', ')}${s.bloccati.length?' · bloccati: '+s.bloccati.slice(-2).join(' | '):''}`}catch(e){$('tst').textContent='Terrario non raggiungibile'}}
+setInterval(tstato,5000);tstato();
+(async()=>{const d=await api('/api/diario?n=20');d.eventi.reverse().filter(e=>e[3]!=='x').forEach(([id,ts,chi,tipo,t,f])=>msg(chi,t,f?(f.includes('/')?'/':'/doni/')+f+'?t='+T:null,chi=='brain'?id:null));stato()})();
+</script></body></html>

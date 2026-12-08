@@ -54,3 +54,13 @@ Negative results are first-class results in this project. This page collects the
 - **Fear belongs in a dedicated site.** A System 1 made of an ensemble of small networks equalled its shuffled control; a sparse "mushroom body" code with one dedicated danger output was the best learner.
 - **A good eye is not enough.** With DINOv2 every learner matched perfect perception, yet all stayed near base rate: what was missing was a prior for simple hypotheses, as an ideal Bayesian learner showed.
 - **Hypotheses need the right axes.** A System 2 on PCA/ICA axes of the eye got worse with more data, because the true features are not separate axes there.
+
+## Behaviour track, December 2026 (E9-E11)
+- **Where a signal enters matters more than the signal.** The hippocampus's goal estimate given as a reward misled the striatum; the same hippocampus *acting*, with an arbiter, beat both parts. Fear bound to the whole scene paralysed the agent; bound to the touched object it taught.
+- **Perceptual aliasing is a memory problem.** On pixels, an episodic memory without a sense of direction confused different headings; proprioception in the key fixed it, as head-direction cells do in the brain.
+- **Variety protects, it does not teach.** Replaying an episode in several forms removed the damage of identical repetition but gave no generalisation to new paraphrases; reordering sentences did as much as reformulating them.
+- **Teach the preference, not the form.** Supervised training on liked replies collapsed the model; a preference loss on the model's own replies, with a KL anchor, rollback and mixed replay, learned the taste with no damage.
+- **Gates need power.** A rate threshold measured on 96 samples stopped a run that a count-based gate later passed.
+- **Estimate time from measured steps.** Generation ran about three times slower than the first estimate; the long run was planned again from the pilot's timings.
+- **Do not insist.** Habit transfer (three tries) and meaning from surface variety (two steps) were closed and documented instead of repeated with more seeds.
+

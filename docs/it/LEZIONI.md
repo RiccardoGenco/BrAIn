@@ -54,3 +54,13 @@ In questo progetto i risultati negativi valgono quanto quelli positivi. Questa p
 - **La paura sta in una sede dedicata.** Un Sistema 1 fatto di un ensemble di piccole reti fa quanto il suo controllo rimescolato; un codice sparso a "corpo di fungo" con un'unica uscita "pericolo" è il migliore.
 - **Un buon occhio non basta.** Con DINOv2 ogni apprendista eguaglia la percezione perfetta, ma tutti restano vicini alla sola frequenza: mancava un priore per le ipotesi semplici, come mostra l'apprendista bayesiano ideale.
 - **Le ipotesi hanno bisogno degli assi giusti.** Un Sistema 2 sugli assi PCA/ICA dell'occhio peggiora con più dati, perché lì le caratteristiche vere non sono assi separati.
+
+## Filone del comportamento, dicembre 2026 (E9-E11)
+- **Conta dove entra un segnale, più del segnale.** La stima dell'obiettivo dell'ippocampo data come premio ha ingannato lo striato; lo stesso ippocampo che *agisce*, con un arbitro, ha battuto entrambe le parti. La paura legata a tutta la scena ha paralizzato l'agente; legata all'oggetto toccato ha insegnato.
+- **L'aliasing percettivo è un problema di memoria.** Sui pixel, una memoria episodica senza senso della direzione confondeva direzioni diverse; la propriocezione nella chiave lo ha risolto, come fanno nel cervello le cellule di direzione della testa.
+- **La varietà protegge, non insegna.** Rivivere un episodio in più forme ha tolto il danno della ripetizione identica ma non ha dato generalizzazione alle parafrasi nuove; riordinare le frasi ha fatto quanto riformularle.
+- **Insegnare la preferenza, non la forma.** L'addestramento supervisionato sulle risposte piaciute ha fatto collassare il modello; una perdita di preferenza sulle risposte del modello stesso, con ancora KL, rollback e ripasso misto, ha imparato il gusto senza danni.
+- **I cancelli devono avere potenza.** Una soglia su un tasso misurato su 96 campioni ha fermato una corsa che un cancello a conteggio ha poi fatto passare.
+- **Stimare i tempi dai passi misurati.** La generazione è stata circa tre volte più lenta della prima stima; la corsa lunga è stata ripianificata con i tempi della prova pilota.
+- **Non insistere.** Il passaggio all'abitudine (tre tentativi) e il significato dalla varietà superficiale (due passi) sono stati chiusi e documentati invece di ripeterli con più semi.
+

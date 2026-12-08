@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Copyright (C) 2026 Riccardo Genco
-"""Ricordo multi-fascia con ARBITRAGGIO PER ERRORE sul mondo generico (mondo4.py). 2/12, dopo il concilio 8.
+"""Ricordo multi-fascia con ARBITRAGGIO PER ERRORE sul mondo generico (mondo4.py). 2/12, dopo la revisione di progetto 8.
 
 Domanda: un algoritmo GENERALE (che non sa in anticipo che tipo di stimolo conta) sa mettere il ricordo nel posto giusto?
 Cervello: l'esperienza si scrive in piu' aree; un arbitro si fida del sistema che predice meglio (arbitraggio per
@@ -21,8 +21,8 @@ CRITERI FISSATI PRIMA (20 mondi = 5 tipi x 4 semi; semi a coppie 1-2, 3-4: stess
      "arbitraggio non testabile"): Brier medio ARB <= fascia migliore a posteriori + 0,01 E ARB < TUTTI E
      ARB < MEDIA - 0,005 (pesi uguali: la sola media abbassa il Brier) E ARB < ARB_CASO (errori cv rimescolati fra fasce).
   C3 generale: per tipo di regola ARB entro 0,02 dalla fascia migliore del tipo e < MEDIA, in >= 4/5 tipi (se testabile).
-  C1 riportato anche per forma (parola / parafrasi). Critica: concilio8/CRITICA_MONDO4.md (B1-B3 corretti in mondo4.py).
-  Descrittivo (domanda del concilio 8, parola vs significato): per forma della regola (parola/parafrasi) x fascia, Brier medio.
+  C1 riportato anche per forma (parola / parafrasi). Critica della revisione 8 (B1-B3 corretti in mondo4.py).
+  Descrittivo (domanda della revisione 8, parola vs significato): per forma della regola (parola/parafrasi) x fascia, Brier medio.
 Uscita risultati_lora_mondo4.json; log a righe. Solo GPU (2B). Prova a secco su CPU: BRAIN_FINTO=1 (nessun modello).
 """
 import json
